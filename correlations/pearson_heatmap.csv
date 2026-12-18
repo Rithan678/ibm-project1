@@ -1,0 +1,5 @@
+,result_margin,target_runs,target_overs,season_year
+result_margin,1.0,0.3951,0.031,0.0017
+target_runs,0.3951,1.0,0.3424,0.2481
+target_overs,0.031,0.3424,1.0,0.0668
+season_year,0.0017,0.2481,0.0668,1.0

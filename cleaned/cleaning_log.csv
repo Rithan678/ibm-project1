@@ -1,0 +1,20 @@
+table,problem,fix,rows_affected,reason
+matches,Exact duplicate match rows,No rows removed,0,No exact duplicates were found.
+deliveries,Exact duplicate delivery rows,No rows removed,0,No exact duplicates were found.
+matches,Text whitespace and display spelling,Strip surrounding whitespace and trim text fields,15290,Standardizes text boundaries without guessing values.
+matches,Date stored as text,Converted date to pandas datetime64,1095,Enables year/month/weekday analysis and invalid-date detection.
+matches,Changed franchise names and Pune synonym,Merged historical and current team names,1172,Keeps same franchise identity across seasons for consistent team analysis.
+matches,Season label format,Added numeric season_year; retained original season label,1095,Converts season labels such as 2007/08 into a comparable numeric year.
+matches,Venue name variants,Merged a small set of exact venue-name variants,83,Prevents the same venue from splitting across spelling variants.
+matches,Missing winner and match fields,Preserved missing values and added missing flags,67,No match outcome should be fabricated for ties/no-results or absent fields.
+matches,Invalid result_margin range,Kept values and added range flag,0,No observed values were found outside the validated range; keeping avoids silent deletion.
+matches,Invalid target_runs range,Kept values and added range flag,0,No observed values were found outside the validated range; keeping avoids silent deletion.
+matches,Invalid target_overs range,Kept values and added range flag,0,No observed values were found outside the validated range; keeping avoids silent deletion.
+deliveries,Extra and dismissal missing fields,Preserved missing values and added structural missing flags,260864,Missingness is structural for no-extra/no-wicket deliveries or dismissals without fielders.
+deliveries,Delivery inning range,Kept values and added range flag,161,Values need cricket-context review; Super Overs and extra-ball notation can explain some maxima.
+deliveries,Delivery over range,Kept values and added range flag,0,Values need cricket-context review; Super Overs and extra-ball notation can explain some maxima.
+deliveries,Delivery ball range,Kept values and added range flag,0,Values need cricket-context review; Super Overs and extra-ball notation can explain some maxima.
+deliveries,Delivery batsman_runs range,Kept values and added range flag,0,Values need cricket-context review; Super Overs and extra-ball notation can explain some maxima.
+deliveries,Delivery extra_runs range,Kept values and added range flag,0,Values need cricket-context review; Super Overs and extra-ball notation can explain some maxima.
+deliveries,Delivery total_runs range,Kept values and added range flag,0,Values need cricket-context review; Super Overs and extra-ball notation can explain some maxima.
+deliveries,Delivery is_wicket range,Kept values and added range flag,0,Values need cricket-context review; Super Overs and extra-ball notation can explain some maxima.

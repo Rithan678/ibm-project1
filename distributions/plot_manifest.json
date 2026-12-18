@@ -1,0 +1,394 @@
+{
+  "plots": [
+    {
+      "source": "matches",
+      "column": "result_margin",
+      "type": "histogram_boxplot",
+      "path": "distributions/plots/matches_result_margin_histogram_boxplot.png"
+    },
+    {
+      "source": "matches",
+      "column": "result_margin",
+      "type": "qq",
+      "path": "distributions/plots/matches_result_margin_qq.png"
+    },
+    {
+      "source": "matches",
+      "column": "result_margin",
+      "type": "log_transform",
+      "path": "distributions/plots/matches_result_margin_log_transformed.png"
+    },
+    {
+      "source": "matches",
+      "column": "target_runs",
+      "type": "histogram_boxplot",
+      "path": "distributions/plots/matches_target_runs_histogram_boxplot.png"
+    },
+    {
+      "source": "matches",
+      "column": "target_runs",
+      "type": "qq",
+      "path": "distributions/plots/matches_target_runs_qq.png"
+    },
+    {
+      "source": "matches",
+      "column": "target_overs",
+      "type": "histogram_boxplot",
+      "path": "distributions/plots/matches_target_overs_histogram_boxplot.png"
+    },
+    {
+      "source": "matches",
+      "column": "target_overs",
+      "type": "qq",
+      "path": "distributions/plots/matches_target_overs_qq.png"
+    },
+    {
+      "source": "matches",
+      "column": "target_overs",
+      "type": "log_transform",
+      "path": "distributions/plots/matches_target_overs_log_transformed.png"
+    },
+    {
+      "source": "matches",
+      "column": "season_year",
+      "type": "histogram_boxplot",
+      "path": "distributions/plots/matches_season_year_histogram_boxplot.png"
+    },
+    {
+      "source": "matches",
+      "column": "season_year",
+      "type": "qq",
+      "path": "distributions/plots/matches_season_year_qq.png"
+    },
+    {
+      "source": "deliveries",
+      "column": "inning",
+      "type": "histogram_boxplot",
+      "path": "distributions/plots/deliveries_inning_histogram_boxplot.png"
+    },
+    {
+      "source": "deliveries",
+      "column": "inning",
+      "type": "qq",
+      "path": "distributions/plots/deliveries_inning_qq.png"
+    },
+    {
+      "source": "deliveries",
+      "column": "over",
+      "type": "histogram_boxplot",
+      "path": "distributions/plots/deliveries_over_histogram_boxplot.png"
+    },
+    {
+      "source": "deliveries",
+      "column": "over",
+      "type": "qq",
+      "path": "distributions/plots/deliveries_over_qq.png"
+    },
+    {
+      "source": "deliveries",
+      "column": "ball",
+      "type": "histogram_boxplot",
+      "path": "distributions/plots/deliveries_ball_histogram_boxplot.png"
+    },
+    {
+      "source": "deliveries",
+      "column": "ball",
+      "type": "qq",
+      "path": "distributions/plots/deliveries_ball_qq.png"
+    },
+    {
+      "source": "deliveries",
+      "column": "batsman_runs",
+      "type": "histogram_boxplot",
+      "path": "distributions/plots/deliveries_batsman_runs_histogram_boxplot.png"
+    },
+    {
+      "source": "deliveries",
+      "column": "batsman_runs",
+      "type": "qq",
+      "path": "distributions/plots/deliveries_batsman_runs_qq.png"
+    },
+    {
+      "source": "deliveries",
+      "column": "extra_runs",
+      "type": "histogram_boxplot",
+      "path": "distributions/plots/deliveries_extra_runs_histogram_boxplot.png"
+    },
+    {
+      "source": "deliveries",
+      "column": "extra_runs",
+      "type": "qq",
+      "path": "distributions/plots/deliveries_extra_runs_qq.png"
+    },
+    {
+      "source": "deliveries",
+      "column": "total_runs",
+      "type": "histogram_boxplot",
+      "path": "distributions/plots/deliveries_total_runs_histogram_boxplot.png"
+    },
+    {
+      "source": "deliveries",
+      "column": "total_runs",
+      "type": "qq",
+      "path": "distributions/plots/deliveries_total_runs_qq.png"
+    },
+    {
+      "source": "deliveries",
+      "column": "is_wicket",
+      "type": "histogram_boxplot",
+      "path": "distributions/plots/deliveries_is_wicket_histogram_boxplot.png"
+    },
+    {
+      "source": "deliveries",
+      "column": "is_wicket",
+      "type": "qq",
+      "path": "distributions/plots/deliveries_is_wicket_qq.png"
+    },
+    {
+      "source": "per_batter",
+      "column": "balls",
+      "type": "histogram_boxplot",
+      "path": "distributions/plots/per_batter_balls_histogram_boxplot.png"
+    },
+    {
+      "source": "per_batter",
+      "column": "balls",
+      "type": "qq",
+      "path": "distributions/plots/per_batter_balls_qq.png"
+    },
+    {
+      "source": "per_batter",
+      "column": "balls",
+      "type": "log_transform",
+      "path": "distributions/plots/per_batter_balls_log_transformed.png"
+    },
+    {
+      "source": "per_batter",
+      "column": "runs",
+      "type": "histogram_boxplot",
+      "path": "distributions/plots/per_batter_runs_histogram_boxplot.png"
+    },
+    {
+      "source": "per_batter",
+      "column": "runs",
+      "type": "qq",
+      "path": "distributions/plots/per_batter_runs_qq.png"
+    },
+    {
+      "source": "per_batter",
+      "column": "fours",
+      "type": "histogram_boxplot",
+      "path": "distributions/plots/per_batter_fours_histogram_boxplot.png"
+    },
+    {
+      "source": "per_batter",
+      "column": "fours",
+      "type": "qq",
+      "path": "distributions/plots/per_batter_fours_qq.png"
+    },
+    {
+      "source": "per_batter",
+      "column": "sixes",
+      "type": "histogram_boxplot",
+      "path": "distributions/plots/per_batter_sixes_histogram_boxplot.png"
+    },
+    {
+      "source": "per_batter",
+      "column": "sixes",
+      "type": "qq",
+      "path": "distributions/plots/per_batter_sixes_qq.png"
+    },
+    {
+      "source": "per_batter",
+      "column": "dismissals",
+      "type": "histogram_boxplot",
+      "path": "distributions/plots/per_batter_dismissals_histogram_boxplot.png"
+    },
+    {
+      "source": "per_batter",
+      "column": "dismissals",
+      "type": "qq",
+      "path": "distributions/plots/per_batter_dismissals_qq.png"
+    },
+    {
+      "source": "per_batter",
+      "column": "matches",
+      "type": "histogram_boxplot",
+      "path": "distributions/plots/per_batter_matches_histogram_boxplot.png"
+    },
+    {
+      "source": "per_batter",
+      "column": "matches",
+      "type": "qq",
+      "path": "distributions/plots/per_batter_matches_qq.png"
+    },
+    {
+      "source": "per_batter",
+      "column": "matches",
+      "type": "log_transform",
+      "path": "distributions/plots/per_batter_matches_log_transformed.png"
+    },
+    {
+      "source": "per_batter",
+      "column": "strike_rate",
+      "type": "histogram_boxplot",
+      "path": "distributions/plots/per_batter_strike_rate_histogram_boxplot.png"
+    },
+    {
+      "source": "per_batter",
+      "column": "strike_rate",
+      "type": "qq",
+      "path": "distributions/plots/per_batter_strike_rate_qq.png"
+    },
+    {
+      "source": "per_batter",
+      "column": "average",
+      "type": "histogram_boxplot",
+      "path": "distributions/plots/per_batter_average_histogram_boxplot.png"
+    },
+    {
+      "source": "per_batter",
+      "column": "average",
+      "type": "qq",
+      "path": "distributions/plots/per_batter_average_qq.png"
+    },
+    {
+      "source": "per_batter",
+      "column": "boundary_pct",
+      "type": "histogram_boxplot",
+      "path": "distributions/plots/per_batter_boundary_pct_histogram_boxplot.png"
+    },
+    {
+      "source": "per_batter",
+      "column": "boundary_pct",
+      "type": "qq",
+      "path": "distributions/plots/per_batter_boundary_pct_qq.png"
+    },
+    {
+      "source": "first_innings",
+      "column": "first_innings_total",
+      "type": "histogram_boxplot",
+      "path": "distributions/plots/first_innings_first_innings_total_histogram_boxplot.png"
+    },
+    {
+      "source": "first_innings",
+      "column": "first_innings_total",
+      "type": "qq",
+      "path": "distributions/plots/first_innings_first_innings_total_qq.png"
+    },
+    {
+      "source": "matches",
+      "column": "season",
+      "type": "categorical",
+      "path": "distributions/plots/matches_season_categorical.png"
+    },
+    {
+      "source": "matches",
+      "column": "city",
+      "type": "categorical",
+      "path": "distributions/plots/matches_city_categorical.png"
+    },
+    {
+      "source": "matches",
+      "column": "match_type",
+      "type": "categorical",
+      "path": "distributions/plots/matches_match_type_categorical.png"
+    },
+    {
+      "source": "matches",
+      "column": "toss_decision",
+      "type": "categorical",
+      "path": "distributions/plots/matches_toss_decision_categorical.png"
+    },
+    {
+      "source": "matches",
+      "column": "toss_winner",
+      "type": "categorical",
+      "path": "distributions/plots/matches_toss_winner_categorical.png"
+    },
+    {
+      "source": "matches",
+      "column": "winner",
+      "type": "categorical",
+      "path": "distributions/plots/matches_winner_categorical.png"
+    },
+    {
+      "source": "matches",
+      "column": "result",
+      "type": "categorical",
+      "path": "distributions/plots/matches_result_categorical.png"
+    },
+    {
+      "source": "matches",
+      "column": "super_over",
+      "type": "categorical",
+      "path": "distributions/plots/matches_super_over_categorical.png"
+    },
+    {
+      "source": "deliveries",
+      "column": "batting_team",
+      "type": "categorical",
+      "path": "distributions/plots/deliveries_batting_team_categorical.png"
+    },
+    {
+      "source": "deliveries",
+      "column": "bowling_team",
+      "type": "categorical",
+      "path": "distributions/plots/deliveries_bowling_team_categorical.png"
+    },
+    {
+      "source": "deliveries",
+      "column": "batter",
+      "type": "categorical",
+      "path": "distributions/plots/deliveries_batter_categorical.png"
+    },
+    {
+      "source": "deliveries",
+      "column": "bowler",
+      "type": "categorical",
+      "path": "distributions/plots/deliveries_bowler_categorical.png"
+    },
+    {
+      "source": "deliveries",
+      "column": "extras_type",
+      "type": "categorical",
+      "path": "distributions/plots/deliveries_extras_type_categorical.png"
+    },
+    {
+      "source": "deliveries",
+      "column": "is_wicket",
+      "type": "categorical",
+      "path": "distributions/plots/deliveries_is_wicket_categorical.png"
+    },
+    {
+      "source": "deliveries",
+      "column": "dismissal_kind",
+      "type": "categorical",
+      "path": "distributions/plots/deliveries_dismissal_kind_categorical.png"
+    },
+    {
+      "source": "deliveries",
+      "column": "fielder",
+      "type": "categorical",
+      "path": "distributions/plots/deliveries_fielder_categorical.png"
+    },
+    {
+      "source": "target",
+      "column": "first_innings_total",
+      "type": "distribution",
+      "path": "distributions/plots/first_innings_distribution.png"
+    },
+    {
+      "source": "target",
+      "column": "batsman_runs",
+      "type": "runs_per_ball",
+      "path": "distributions/plots/runs_per_ball_distribution.png"
+    },
+    {
+      "source": "target",
+      "column": "first_innings_by_team",
+      "type": "group_comparison",
+      "path": "distributions/plots/first_innings_by_team_violin_alternative.png"
+    }
+  ]
+}

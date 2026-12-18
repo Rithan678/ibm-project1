@@ -1,0 +1,6841 @@
+{
+  "numericMetrics": {
+    "matches": [
+      {
+        "column": "result_margin",
+        "count": 1076,
+        "mean": 17.2593,
+        "median": 8.0,
+        "mode": 6.0,
+        "std": 21.7874,
+        "iqr": 14.0,
+        "min": 1.0,
+        "max": 146.0,
+        "skewness": 2.5675,
+        "kurtosis": 7.4791,
+        "skew_label": "right skewed",
+        "normaltest_p": 0.0,
+        "normal_label": "not normal",
+        "iqr_outlier_count": 121,
+        "z3_outlier_count": 27,
+        "log_transform_applied": true,
+        "sqrt_transform_applied": true
+      },
+      {
+        "column": "target_runs",
+        "count": 1092,
+        "mean": 165.6841,
+        "median": 166.0,
+        "mode": 166.0,
+        "std": 33.427,
+        "iqr": 41.0,
+        "min": 43.0,
+        "max": 288.0,
+        "skewness": -0.2435,
+        "kurtosis": 1.0182,
+        "skew_label": "symmetric",
+        "normaltest_p": 5e-08,
+        "normal_label": "not normal",
+        "iqr_outlier_count": 30,
+        "z3_outlier_count": 12,
+        "log_transform_applied": false,
+        "sqrt_transform_applied": false
+      },
+      {
+        "column": "target_overs",
+        "count": 1092,
+        "mean": 19.7593,
+        "median": 20.0,
+        "mode": 20.0,
+        "std": 1.5811,
+        "iqr": 0.0,
+        "min": 5.0,
+        "max": 20.0,
+        "skewness": -7.1553,
+        "kurtosis": 52.7169,
+        "skew_label": "left skewed",
+        "normaltest_p": 0.0,
+        "normal_label": "not normal",
+        "iqr_outlier_count": 30,
+        "z3_outlier_count": 23,
+        "log_transform_applied": true,
+        "sqrt_transform_applied": true
+      },
+      {
+        "column": "season_year",
+        "count": 1095,
+        "mean": 2016.1808,
+        "median": 2016.0,
+        "mode": 2021.0,
+        "std": 4.9949,
+        "iqr": 9.0,
+        "min": 2008.0,
+        "max": 2024.0,
+        "skewness": 0.0103,
+        "kurtosis": -1.2912,
+        "skew_label": "symmetric",
+        "normaltest_p": 0.0,
+        "normal_label": "not normal",
+        "iqr_outlier_count": 0,
+        "z3_outlier_count": 0,
+        "log_transform_applied": false,
+        "sqrt_transform_applied": false
+      }
+    ],
+    "deliveries": [
+      {
+        "column": "inning",
+        "count": 260920,
+        "mean": 1.4835,
+        "median": 1.0,
+        "mode": 1.0,
+        "std": 0.5026,
+        "iqr": 1.0,
+        "min": 1.0,
+        "max": 6.0,
+        "skewness": 0.1265,
+        "kurtosis": -1.6485,
+        "skew_label": "symmetric",
+        "normaltest_p": 0.0,
+        "normal_label": "not normal",
+        "iqr_outlier_count": 84,
+        "z3_outlier_count": 161,
+        "log_transform_applied": false,
+        "sqrt_transform_applied": false
+      },
+      {
+        "column": "over",
+        "count": 260920,
+        "mean": 9.1977,
+        "median": 9.0,
+        "mode": 0.0,
+        "std": 5.6835,
+        "iqr": 10.0,
+        "min": 0.0,
+        "max": 19.0,
+        "skewness": 0.0417,
+        "kurtosis": -1.1856,
+        "skew_label": "symmetric",
+        "normaltest_p": 0.0,
+        "normal_label": "not normal",
+        "iqr_outlier_count": 0,
+        "z3_outlier_count": 0,
+        "log_transform_applied": false,
+        "sqrt_transform_applied": false
+      },
+      {
+        "column": "ball",
+        "count": 260920,
+        "mean": 3.6245,
+        "median": 4.0,
+        "mode": 1.0,
+        "std": 1.8149,
+        "iqr": 3.0,
+        "min": 1.0,
+        "max": 11.0,
+        "skewness": 0.1071,
+        "kurtosis": -1.0537,
+        "skew_label": "symmetric",
+        "normaltest_p": 0.0,
+        "normal_label": "not normal",
+        "iqr_outlier_count": 32,
+        "z3_outlier_count": 32,
+        "log_transform_applied": false,
+        "sqrt_transform_applied": false
+      },
+      {
+        "column": "batsman_runs",
+        "count": 260920,
+        "mean": 1.265,
+        "median": 1.0,
+        "mode": 0.0,
+        "std": 1.6393,
+        "iqr": 1.0,
+        "min": 0.0,
+        "max": 6.0,
+        "skewness": 1.5643,
+        "kurtosis": 1.5227,
+        "skew_label": "right skewed",
+        "normaltest_p": 0.0,
+        "normal_label": "not normal",
+        "iqr_outlier_count": 43749,
+        "z3_outlier_count": 0,
+        "log_transform_applied": false,
+        "sqrt_transform_applied": true
+      },
+      {
+        "column": "extra_runs",
+        "count": 260920,
+        "mean": 0.0678,
+        "median": 0.0,
+        "mode": 0.0,
+        "std": 0.3433,
+        "iqr": 0.0,
+        "min": 0.0,
+        "max": 7.0,
+        "skewness": 8.1879,
+        "kurtosis": 90.5497,
+        "skew_label": "right skewed",
+        "normaltest_p": 0.0,
+        "normal_label": "not normal",
+        "iqr_outlier_count": 14125,
+        "z3_outlier_count": 1497,
+        "log_transform_applied": false,
+        "sqrt_transform_applied": true
+      },
+      {
+        "column": "total_runs",
+        "count": 260920,
+        "mean": 1.3328,
+        "median": 1.0,
+        "mode": 1.0,
+        "std": 1.6264,
+        "iqr": 1.0,
+        "min": 0.0,
+        "max": 7.0,
+        "skewness": 1.5363,
+        "kurtosis": 1.4715,
+        "skew_label": "right skewed",
+        "normaltest_p": 0.0,
+        "normal_label": "not normal",
+        "iqr_outlier_count": 44719,
+        "z3_outlier_count": 88,
+        "log_transform_applied": false,
+        "sqrt_transform_applied": true
+      },
+      {
+        "column": "is_wicket",
+        "count": 260920,
+        "mean": 0.0496,
+        "median": 0.0,
+        "mode": 0.0,
+        "std": 0.2172,
+        "iqr": 0.0,
+        "min": 0.0,
+        "max": 1.0,
+        "skewness": 4.1474,
+        "kurtosis": 15.2008,
+        "skew_label": "right skewed",
+        "normaltest_p": 0.0,
+        "normal_label": "not normal",
+        "iqr_outlier_count": 12950,
+        "z3_outlier_count": 12950,
+        "log_transform_applied": false,
+        "sqrt_transform_applied": true
+      }
+    ],
+    "per_batter": [
+      {
+        "column": "balls",
+        "count": 673,
+        "mean": 387.6969,
+        "median": 75.0,
+        "mode": 2.0,
+        "std": 799.3363,
+        "iqr": 291.0,
+        "min": 1.0,
+        "max": 6236.0,
+        "skewness": 3.4558,
+        "kurtosis": 14.1292,
+        "skew_label": "right skewed",
+        "normaltest_p": 0.0,
+        "normal_label": "not normal",
+        "iqr_outlier_count": 101,
+        "z3_outlier_count": 18,
+        "log_transform_applied": true,
+        "sqrt_transform_applied": true
+      },
+      {
+        "column": "runs",
+        "count": 673,
+        "mean": 490.4368,
+        "median": 75.0,
+        "mode": 0.0,
+        "std": 1041.0753,
+        "iqr": 345.0,
+        "min": 0.0,
+        "max": 8014.0,
+        "skewness": 3.4532,
+        "kurtosis": 13.9158,
+        "skew_label": "right skewed",
+        "normaltest_p": 0.0,
+        "normal_label": "not normal",
+        "iqr_outlier_count": 109,
+        "z3_outlier_count": 18,
+        "log_transform_applied": false,
+        "sqrt_transform_applied": true
+      },
+      {
+        "column": "fours",
+        "count": 673,
+        "mean": 44.3536,
+        "median": 6.0,
+        "mode": 0.0,
+        "std": 97.9909,
+        "iqr": 31.0,
+        "min": 0.0,
+        "max": 768.0,
+        "skewness": 3.5906,
+        "kurtosis": 15.3185,
+        "skew_label": "right skewed",
+        "normaltest_p": 0.0,
+        "normal_label": "not normal",
+        "iqr_outlier_count": 101,
+        "z3_outlier_count": 20,
+        "log_transform_applied": false,
+        "sqrt_transform_applied": true
+      },
+      {
+        "column": "sixes",
+        "count": 673,
+        "mean": 19.3923,
+        "median": 2.0,
+        "mode": 0.0,
+        "std": 43.0573,
+        "iqr": 16.0,
+        "min": 0.0,
+        "max": 359.0,
+        "skewness": 3.6622,
+        "kurtosis": 16.0396,
+        "skew_label": "right skewed",
+        "normaltest_p": 0.0,
+        "normal_label": "not normal",
+        "iqr_outlier_count": 92,
+        "z3_outlier_count": 22,
+        "log_transform_applied": false,
+        "sqrt_transform_applied": true
+      },
+      {
+        "column": "dismissals",
+        "count": 673,
+        "mean": 19.2422,
+        "median": 6.0,
+        "mode": 1.0,
+        "std": 33.2835,
+        "iqr": 18.0,
+        "min": 0.0,
+        "max": 232.0,
+        "skewness": 2.9674,
+        "kurtosis": 10.0796,
+        "skew_label": "right skewed",
+        "normaltest_p": 0.0,
+        "normal_label": "not normal",
+        "iqr_outlier_count": 84,
+        "z3_outlier_count": 20,
+        "log_transform_applied": false,
+        "sqrt_transform_applied": true
+      },
+      {
+        "column": "matches",
+        "count": 673,
+        "mean": 24.5394,
+        "median": 8.0,
+        "mode": 1.0,
+        "std": 39.3623,
+        "iqr": 22.0,
+        "min": 1.0,
+        "max": 251.0,
+        "skewness": 2.8152,
+        "kurtosis": 8.9348,
+        "skew_label": "right skewed",
+        "normaltest_p": 0.0,
+        "normal_label": "not normal",
+        "iqr_outlier_count": 84,
+        "z3_outlier_count": 18,
+        "log_transform_applied": true,
+        "sqrt_transform_applied": true
+      },
+      {
+        "column": "strike_rate",
+        "count": 673,
+        "mean": 102.9934,
+        "median": 109.0909,
+        "mode": 100.0,
+        "std": 39.088,
+        "iqr": 48.2556,
+        "min": 0.0,
+        "max": 300.0,
+        "skewness": -0.3371,
+        "kurtosis": 1.4638,
+        "skew_label": "symmetric",
+        "normaltest_p": 2e-08,
+        "normal_label": "not normal",
+        "iqr_outlier_count": 28,
+        "z3_outlier_count": 2,
+        "log_transform_applied": false,
+        "sqrt_transform_applied": false
+      },
+      {
+        "column": "average",
+        "count": 623,
+        "mean": 16.6231,
+        "median": 14.875,
+        "mode": 0.0,
+        "std": 11.1592,
+        "iqr": 15.8259,
+        "min": 0.0,
+        "max": 88.0,
+        "skewness": 1.0394,
+        "kurtosis": 2.8075,
+        "skew_label": "right skewed",
+        "normaltest_p": 0.0,
+        "normal_label": "not normal",
+        "iqr_outlier_count": 5,
+        "z3_outlier_count": 4,
+        "log_transform_applied": false,
+        "sqrt_transform_applied": true
+      },
+      {
+        "column": "boundary_pct",
+        "count": 673,
+        "mean": 12.1065,
+        "median": 13.0081,
+        "mode": 0.0,
+        "std": 7.7839,
+        "iqr": 9.975,
+        "min": 0.0,
+        "max": 50.0,
+        "skewness": 0.3343,
+        "kurtosis": 1.129,
+        "skew_label": "symmetric",
+        "normaltest_p": 4.9e-07,
+        "normal_label": "not normal",
+        "iqr_outlier_count": 9,
+        "z3_outlier_count": 3,
+        "log_transform_applied": false,
+        "sqrt_transform_applied": false
+      }
+    ],
+    "first_innings": [
+      {
+        "column": "first_innings_total",
+        "count": 1095,
+        "mean": 165.547,
+        "median": 165.0,
+        "mode": 165.0,
+        "std": 32.0628,
+        "iqr": 41.0,
+        "min": 56.0,
+        "max": 287.0,
+        "skewness": -0.0247,
+        "kurtosis": 0.6068,
+        "skew_label": "symmetric",
+        "normaltest_p": 0.00415021,
+        "normal_label": "not normal",
+        "iqr_outlier_count": 20,
+        "z3_outlier_count": 10,
+        "log_transform_applied": false,
+        "sqrt_transform_applied": false
+      }
+    ]
+  },
+  "categoricalSummaries": {
+    "matches": [
+      {
+        "column": "season",
+        "values": [
+          {
+            "value": "2013",
+            "count": 76,
+            "pct": 6.94
+          },
+          {
+            "value": "2012",
+            "count": 74,
+            "pct": 6.76
+          },
+          {
+            "value": "2022",
+            "count": 74,
+            "pct": 6.76
+          },
+          {
+            "value": "2023",
+            "count": 74,
+            "pct": 6.76
+          },
+          {
+            "value": "2011",
+            "count": 73,
+            "pct": 6.67
+          },
+          {
+            "value": "2024",
+            "count": 71,
+            "pct": 6.48
+          },
+          {
+            "value": "2009/10",
+            "count": 60,
+            "pct": 5.48
+          },
+          {
+            "value": "2014",
+            "count": 60,
+            "pct": 5.48
+          },
+          {
+            "value": "2016",
+            "count": 60,
+            "pct": 5.48
+          },
+          {
+            "value": "2018",
+            "count": 60,
+            "pct": 5.48
+          },
+          {
+            "value": "2019",
+            "count": 60,
+            "pct": 5.48
+          },
+          {
+            "value": "2020/21",
+            "count": 60,
+            "pct": 5.48
+          },
+          {
+            "value": "Other",
+            "count": 293,
+            "pct": 26.76
+          }
+        ]
+      },
+      {
+        "column": "city",
+        "values": [
+          {
+            "value": "Mumbai",
+            "count": 173,
+            "pct": 15.8
+          },
+          {
+            "value": "Kolkata",
+            "count": 93,
+            "pct": 8.49
+          },
+          {
+            "value": "Delhi",
+            "count": 90,
+            "pct": 8.22
+          },
+          {
+            "value": "Chennai",
+            "count": 85,
+            "pct": 7.76
+          },
+          {
+            "value": "Hyderabad",
+            "count": 77,
+            "pct": 7.03
+          },
+          {
+            "value": "Bangalore",
+            "count": 65,
+            "pct": 5.94
+          },
+          {
+            "value": "Chandigarh",
+            "count": 61,
+            "pct": 5.57
+          },
+          {
+            "value": "Jaipur",
+            "count": 57,
+            "pct": 5.21
+          },
+          {
+            "value": "Pune",
+            "count": 51,
+            "pct": 4.66
+          },
+          {
+            "value": "(Missing)",
+            "count": 51,
+            "pct": 4.66
+          },
+          {
+            "value": "Abu Dhabi",
+            "count": 37,
+            "pct": 3.38
+          },
+          {
+            "value": "Ahmedabad",
+            "count": 36,
+            "pct": 3.29
+          },
+          {
+            "value": "Other",
+            "count": 219,
+            "pct": 20.0
+          }
+        ]
+      },
+      {
+        "column": "match_type",
+        "values": [
+          {
+            "value": "League",
+            "count": 1029,
+            "pct": 93.97
+          },
+          {
+            "value": "Final",
+            "count": 17,
+            "pct": 1.55
+          },
+          {
+            "value": "Qualifier 1",
+            "count": 14,
+            "pct": 1.28
+          },
+          {
+            "value": "Qualifier 2",
+            "count": 14,
+            "pct": 1.28
+          },
+          {
+            "value": "Eliminator",
+            "count": 11,
+            "pct": 1.0
+          },
+          {
+            "value": "Semi Final",
+            "count": 6,
+            "pct": 0.55
+          },
+          {
+            "value": "Elimination Final",
+            "count": 3,
+            "pct": 0.27
+          },
+          {
+            "value": "3rd Place Play-Off",
+            "count": 1,
+            "pct": 0.09
+          }
+        ]
+      },
+      {
+        "column": "toss_decision",
+        "values": [
+          {
+            "value": "field",
+            "count": 704,
+            "pct": 64.29
+          },
+          {
+            "value": "bat",
+            "count": 391,
+            "pct": 35.71
+          }
+        ]
+      },
+      {
+        "column": "toss_winner",
+        "values": [
+          {
+            "value": "Mumbai Indians",
+            "count": 143,
+            "pct": 13.06
+          },
+          {
+            "value": "Delhi Capitals",
+            "count": 130,
+            "pct": 11.87
+          },
+          {
+            "value": "Chennai Super Kings",
+            "count": 122,
+            "pct": 11.14
+          },
+          {
+            "value": "Kolkata Knight Riders",
+            "count": 122,
+            "pct": 11.14
+          },
+          {
+            "value": "Royal Challengers Bengaluru",
+            "count": 121,
+            "pct": 11.05
+          },
+          {
+            "value": "Rajasthan Royals",
+            "count": 120,
+            "pct": 10.96
+          },
+          {
+            "value": "Punjab Kings",
+            "count": 109,
+            "pct": 9.95
+          },
+          {
+            "value": "Sunrisers Hyderabad",
+            "count": 88,
+            "pct": 8.04
+          },
+          {
+            "value": "Deccan Chargers",
+            "count": 43,
+            "pct": 3.93
+          },
+          {
+            "value": "Gujarat Titans",
+            "count": 22,
+            "pct": 2.01
+          },
+          {
+            "value": "Pune Warriors",
+            "count": 20,
+            "pct": 1.83
+          },
+          {
+            "value": "Lucknow Super Giants",
+            "count": 19,
+            "pct": 1.74
+          },
+          {
+            "value": "Other",
+            "count": 36,
+            "pct": 3.29
+          }
+        ]
+      },
+      {
+        "column": "winner",
+        "values": [
+          {
+            "value": "Mumbai Indians",
+            "count": 144,
+            "pct": 13.15
+          },
+          {
+            "value": "Chennai Super Kings",
+            "count": 138,
+            "pct": 12.6
+          },
+          {
+            "value": "Kolkata Knight Riders",
+            "count": 131,
+            "pct": 11.96
+          },
+          {
+            "value": "Royal Challengers Bengaluru",
+            "count": 123,
+            "pct": 11.23
+          },
+          {
+            "value": "Delhi Capitals",
+            "count": 115,
+            "pct": 10.5
+          },
+          {
+            "value": "Rajasthan Royals",
+            "count": 112,
+            "pct": 10.23
+          },
+          {
+            "value": "Punjab Kings",
+            "count": 112,
+            "pct": 10.23
+          },
+          {
+            "value": "Sunrisers Hyderabad",
+            "count": 88,
+            "pct": 8.04
+          },
+          {
+            "value": "Deccan Chargers",
+            "count": 29,
+            "pct": 2.65
+          },
+          {
+            "value": "Gujarat Titans",
+            "count": 28,
+            "pct": 2.56
+          },
+          {
+            "value": "Lucknow Super Giants",
+            "count": 24,
+            "pct": 2.19
+          },
+          {
+            "value": "Rising Pune Supergiants",
+            "count": 15,
+            "pct": 1.37
+          },
+          {
+            "value": "Other",
+            "count": 36,
+            "pct": 3.29
+          }
+        ]
+      },
+      {
+        "column": "result",
+        "values": [
+          {
+            "value": "wickets",
+            "count": 578,
+            "pct": 52.79
+          },
+          {
+            "value": "runs",
+            "count": 498,
+            "pct": 45.48
+          },
+          {
+            "value": "tie",
+            "count": 14,
+            "pct": 1.28
+          },
+          {
+            "value": "no result",
+            "count": 5,
+            "pct": 0.46
+          }
+        ]
+      },
+      {
+        "column": "super_over",
+        "values": [
+          {
+            "value": "N",
+            "count": 1081,
+            "pct": 98.72
+          },
+          {
+            "value": "Y",
+            "count": 14,
+            "pct": 1.28
+          }
+        ]
+      }
+    ],
+    "deliveries": [
+      {
+        "column": "batting_team",
+        "values": [
+          {
+            "value": "Mumbai Indians",
+            "count": 31437,
+            "pct": 12.05
+          },
+          {
+            "value": "Kolkata Knight Riders",
+            "count": 29514,
+            "pct": 11.31
+          },
+          {
+            "value": "Chennai Super Kings",
+            "count": 28651,
+            "pct": 10.98
+          },
+          {
+            "value": "Royal Challengers Bangalore",
+            "count": 28205,
+            "pct": 10.81
+          },
+          {
+            "value": "Rajasthan Royals",
+            "count": 26242,
+            "pct": 10.06
+          },
+          {
+            "value": "Kings XI Punjab",
+            "count": 22646,
+            "pct": 8.68
+          },
+          {
+            "value": "Sunrisers Hyderabad",
+            "count": 21843,
+            "pct": 8.37
+          },
+          {
+            "value": "Delhi Daredevils",
+            "count": 18786,
+            "pct": 7.2
+          },
+          {
+            "value": "Delhi Capitals",
+            "count": 10946,
+            "pct": 4.2
+          },
+          {
+            "value": "Deccan Chargers",
+            "count": 9034,
+            "pct": 3.46
+          },
+          {
+            "value": "Punjab Kings",
+            "count": 6833,
+            "pct": 2.62
+          },
+          {
+            "value": "Gujarat Titans",
+            "count": 5494,
+            "pct": 2.11
+          },
+          {
+            "value": "Other",
+            "count": 21289,
+            "pct": 8.16
+          }
+        ]
+      },
+      {
+        "column": "bowling_team",
+        "values": [
+          {
+            "value": "Mumbai Indians",
+            "count": 31505,
+            "pct": 12.07
+          },
+          {
+            "value": "Kolkata Knight Riders",
+            "count": 29663,
+            "pct": 11.37
+          },
+          {
+            "value": "Chennai Super Kings",
+            "count": 28576,
+            "pct": 10.95
+          },
+          {
+            "value": "Royal Challengers Bangalore",
+            "count": 28358,
+            "pct": 10.87
+          },
+          {
+            "value": "Rajasthan Royals",
+            "count": 26432,
+            "pct": 10.13
+          },
+          {
+            "value": "Kings XI Punjab",
+            "count": 22483,
+            "pct": 8.62
+          },
+          {
+            "value": "Sunrisers Hyderabad",
+            "count": 21717,
+            "pct": 8.32
+          },
+          {
+            "value": "Delhi Daredevils",
+            "count": 18725,
+            "pct": 7.18
+          },
+          {
+            "value": "Delhi Capitals",
+            "count": 11216,
+            "pct": 4.3
+          },
+          {
+            "value": "Deccan Chargers",
+            "count": 9039,
+            "pct": 3.46
+          },
+          {
+            "value": "Punjab Kings",
+            "count": 6719,
+            "pct": 2.58
+          },
+          {
+            "value": "Pune Warriors",
+            "count": 5457,
+            "pct": 2.09
+          },
+          {
+            "value": "Other",
+            "count": 21030,
+            "pct": 8.06
+          }
+        ]
+      },
+      {
+        "column": "batter",
+        "values": [
+          {
+            "value": "V Kohli",
+            "count": 6236,
+            "pct": 2.39
+          },
+          {
+            "value": "S Dhawan",
+            "count": 5483,
+            "pct": 2.1
+          },
+          {
+            "value": "RG Sharma",
+            "count": 5183,
+            "pct": 1.99
+          },
+          {
+            "value": "DA Warner",
+            "count": 4849,
+            "pct": 1.86
+          },
+          {
+            "value": "SK Raina",
+            "count": 4177,
+            "pct": 1.6
+          },
+          {
+            "value": "MS Dhoni",
+            "count": 3947,
+            "pct": 1.51
+          },
+          {
+            "value": "RV Uthappa",
+            "count": 3927,
+            "pct": 1.51
+          },
+          {
+            "value": "AM Rahane",
+            "count": 3858,
+            "pct": 1.48
+          },
+          {
+            "value": "KD Karthik",
+            "count": 3687,
+            "pct": 1.41
+          },
+          {
+            "value": "KL Rahul",
+            "count": 3578,
+            "pct": 1.37
+          },
+          {
+            "value": "G Gambhir",
+            "count": 3524,
+            "pct": 1.35
+          },
+          {
+            "value": "CH Gayle",
+            "count": 3516,
+            "pct": 1.35
+          },
+          {
+            "value": "Other",
+            "count": 208955,
+            "pct": 80.08
+          }
+        ]
+      },
+      {
+        "column": "bowler",
+        "values": [
+          {
+            "value": "R Ashwin",
+            "count": 4679,
+            "pct": 1.79
+          },
+          {
+            "value": "SP Narine",
+            "count": 4146,
+            "pct": 1.59
+          },
+          {
+            "value": "B Kumar",
+            "count": 4060,
+            "pct": 1.56
+          },
+          {
+            "value": "PP Chawla",
+            "count": 3895,
+            "pct": 1.49
+          },
+          {
+            "value": "RA Jadeja",
+            "count": 3895,
+            "pct": 1.49
+          },
+          {
+            "value": "YS Chahal",
+            "count": 3628,
+            "pct": 1.39
+          },
+          {
+            "value": "Harbhajan Singh",
+            "count": 3496,
+            "pct": 1.34
+          },
+          {
+            "value": "A Mishra",
+            "count": 3444,
+            "pct": 1.32
+          },
+          {
+            "value": "DJ Bravo",
+            "count": 3296,
+            "pct": 1.26
+          },
+          {
+            "value": "UT Yadav",
+            "count": 3190,
+            "pct": 1.22
+          },
+          {
+            "value": "JJ Bumrah",
+            "count": 3185,
+            "pct": 1.22
+          },
+          {
+            "value": "AR Patel",
+            "count": 3152,
+            "pct": 1.21
+          },
+          {
+            "value": "Other",
+            "count": 216854,
+            "pct": 83.11
+          }
+        ]
+      },
+      {
+        "column": "extras_type",
+        "values": [
+          {
+            "value": "(Missing)",
+            "count": 246795,
+            "pct": 94.59
+          },
+          {
+            "value": "wides",
+            "count": 8380,
+            "pct": 3.21
+          },
+          {
+            "value": "legbyes",
+            "count": 4001,
+            "pct": 1.53
+          },
+          {
+            "value": "noballs",
+            "count": 1069,
+            "pct": 0.41
+          },
+          {
+            "value": "byes",
+            "count": 673,
+            "pct": 0.26
+          },
+          {
+            "value": "penalty",
+            "count": 2,
+            "pct": 0.0
+          }
+        ]
+      },
+      {
+        "column": "is_wicket",
+        "values": [
+          {
+            "value": "0",
+            "count": 247970,
+            "pct": 95.04
+          },
+          {
+            "value": "1",
+            "count": 12950,
+            "pct": 4.96
+          }
+        ]
+      },
+      {
+        "column": "dismissal_kind",
+        "values": [
+          {
+            "value": "(Missing)",
+            "count": 247970,
+            "pct": 95.04
+          },
+          {
+            "value": "caught",
+            "count": 8063,
+            "pct": 3.09
+          },
+          {
+            "value": "bowled",
+            "count": 2212,
+            "pct": 0.85
+          },
+          {
+            "value": "run out",
+            "count": 1114,
+            "pct": 0.43
+          },
+          {
+            "value": "lbw",
+            "count": 800,
+            "pct": 0.31
+          },
+          {
+            "value": "caught and bowled",
+            "count": 367,
+            "pct": 0.14
+          },
+          {
+            "value": "stumped",
+            "count": 358,
+            "pct": 0.14
+          },
+          {
+            "value": "retired hurt",
+            "count": 15,
+            "pct": 0.01
+          },
+          {
+            "value": "hit wicket",
+            "count": 15,
+            "pct": 0.01
+          },
+          {
+            "value": "obstructing the field",
+            "count": 3,
+            "pct": 0.0
+          },
+          {
+            "value": "retired out",
+            "count": 3,
+            "pct": 0.0
+          }
+        ]
+      },
+      {
+        "column": "fielder",
+        "values": [
+          {
+            "value": "(Missing)",
+            "count": 251566,
+            "pct": 96.41
+          },
+          {
+            "value": "MS Dhoni",
+            "count": 220,
+            "pct": 0.08
+          },
+          {
+            "value": "KD Karthik",
+            "count": 199,
+            "pct": 0.08
+          },
+          {
+            "value": "AB de Villiers",
+            "count": 141,
+            "pct": 0.05
+          },
+          {
+            "value": "RV Uthappa",
+            "count": 133,
+            "pct": 0.05
+          },
+          {
+            "value": "WP Saha",
+            "count": 131,
+            "pct": 0.05
+          },
+          {
+            "value": "V Kohli",
+            "count": 131,
+            "pct": 0.05
+          },
+          {
+            "value": "SK Raina",
+            "count": 119,
+            "pct": 0.05
+          },
+          {
+            "value": "RA Jadeja",
+            "count": 116,
+            "pct": 0.04
+          },
+          {
+            "value": "SV Samson",
+            "count": 115,
+            "pct": 0.04
+          },
+          {
+            "value": "RG Sharma",
+            "count": 111,
+            "pct": 0.04
+          },
+          {
+            "value": "KA Pollard",
+            "count": 106,
+            "pct": 0.04
+          },
+          {
+            "value": "Other",
+            "count": 7832,
+            "pct": 3.0
+          }
+        ]
+      }
+    ]
+  },
+  "firstInnings": {
+    "summary": {
+      "column": "first_innings_total",
+      "count": 1095,
+      "mean": 165.547,
+      "median": 165.0,
+      "mode": 165.0,
+      "std": 32.0628,
+      "iqr": 41.0,
+      "min": 56.0,
+      "max": 287.0,
+      "skewness": -0.0247,
+      "kurtosis": 0.6068,
+      "skew_label": "symmetric",
+      "normaltest_p": 0.00415021,
+      "normal_label": "not normal",
+      "iqr_outlier_count": 20,
+      "z3_outlier_count": 10,
+      "log_transform_applied": false,
+      "sqrt_transform_applied": false
+    },
+    "histogram": {
+      "bin_count": 20,
+      "min": 56.0,
+      "max": 287.0
+    },
+    "values": [
+      {
+        "first_innings_total": 222,
+        "batting_team": "Kolkata Knight Riders",
+        "bowling_team": "Royal Challengers Bangalore"
+      },
+      {
+        "first_innings_total": 240,
+        "batting_team": "Chennai Super Kings",
+        "bowling_team": "Kings XI Punjab"
+      },
+      {
+        "first_innings_total": 129,
+        "batting_team": "Rajasthan Royals",
+        "bowling_team": "Delhi Daredevils"
+      },
+      {
+        "first_innings_total": 165,
+        "batting_team": "Mumbai Indians",
+        "bowling_team": "Royal Challengers Bangalore"
+      },
+      {
+        "first_innings_total": 110,
+        "batting_team": "Deccan Chargers",
+        "bowling_team": "Kolkata Knight Riders"
+      },
+      {
+        "first_innings_total": 166,
+        "batting_team": "Kings XI Punjab",
+        "bowling_team": "Rajasthan Royals"
+      },
+      {
+        "first_innings_total": 142,
+        "batting_team": "Deccan Chargers",
+        "bowling_team": "Delhi Daredevils"
+      },
+      {
+        "first_innings_total": 208,
+        "batting_team": "Chennai Super Kings",
+        "bowling_team": "Mumbai Indians"
+      },
+      {
+        "first_innings_total": 214,
+        "batting_team": "Deccan Chargers",
+        "bowling_team": "Rajasthan Royals"
+      },
+      {
+        "first_innings_total": 182,
+        "batting_team": "Kings XI Punjab",
+        "bowling_team": "Mumbai Indians"
+      },
+      {
+        "first_innings_total": 135,
+        "batting_team": "Royal Challengers Bangalore",
+        "bowling_team": "Rajasthan Royals"
+      },
+      {
+        "first_innings_total": 147,
+        "batting_team": "Kolkata Knight Riders",
+        "bowling_team": "Chennai Super Kings"
+      },
+      {
+        "first_innings_total": 154,
+        "batting_team": "Mumbai Indians",
+        "bowling_team": "Deccan Chargers"
+      },
+      {
+        "first_innings_total": 158,
+        "batting_team": "Delhi Daredevils",
+        "bowling_team": "Kings XI Punjab"
+      },
+      {
+        "first_innings_total": 178,
+        "batting_team": "Chennai Super Kings",
+        "bowling_team": "Royal Challengers Bangalore"
+      },
+      {
+        "first_innings_total": 137,
+        "batting_team": "Kolkata Knight Riders",
+        "bowling_team": "Mumbai Indians"
+      },
+      {
+        "first_innings_total": 191,
+        "batting_team": "Delhi Daredevils",
+        "bowling_team": "Royal Challengers Bangalore"
+      },
+      {
+        "first_innings_total": 164,
+        "batting_team": "Deccan Chargers",
+        "bowling_team": "Kings XI Punjab"
+      },
+      {
+        "first_innings_total": 196,
+        "batting_team": "Rajasthan Royals",
+        "bowling_team": "Kolkata Knight Riders"
+      },
+      {
+        "first_innings_total": 169,
+        "batting_team": "Chennai Super Kings",
+        "bowling_team": "Delhi Daredevils"
+      },
+      {
+        "first_innings_total": 165,
+        "batting_team": "Deccan Chargers",
+        "bowling_team": "Royal Challengers Bangalore"
+      },
+      {
+        "first_innings_total": 178,
+        "batting_team": "Kings XI Punjab",
+        "bowling_team": "Kolkata Knight Riders"
+      },
+      {
+        "first_innings_total": 162,
+        "batting_team": "Mumbai Indians",
+        "bowling_team": "Delhi Daredevils"
+      },
+      {
+        "first_innings_total": 109,
+        "batting_team": "Chennai Super Kings",
+        "bowling_team": "Rajasthan Royals"
+      },
+      {
+        "first_innings_total": 126,
+        "batting_team": "Royal Challengers Bangalore",
+        "bowling_team": "Kings XI Punjab"
+      },
+      {
+        "first_innings_total": 144,
+        "batting_team": "Chennai Super Kings",
+        "bowling_team": "Deccan Chargers"
+      },
+      {
+        "first_innings_total": 103,
+        "batting_team": "Rajasthan Royals",
+        "bowling_team": "Mumbai Indians"
+      },
+      {
+        "first_innings_total": 187,
+        "batting_team": "Delhi Daredevils",
+        "bowling_team": "Chennai Super Kings"
+      },
+      {
+        "first_innings_total": 129,
+        "batting_team": "Kolkata Knight Riders",
+        "bowling_team": "Royal Challengers Bangalore"
+      },
+      {
+        "first_innings_total": 140,
+        "batting_team": "Deccan Chargers",
+        "bowling_team": "Rajasthan Royals"
+      },
+      {
+        "first_innings_total": 122,
+        "batting_team": "Royal Challengers Bangalore",
+        "bowling_team": "Mumbai Indians"
+      },
+      {
+        "first_innings_total": 181,
+        "batting_team": "Chennai Super Kings",
+        "bowling_team": "Kings XI Punjab"
+      },
+      {
+        "first_innings_total": 204,
+        "batting_team": "Kolkata Knight Riders",
+        "bowling_team": "Deccan Chargers"
+      },
+      {
+        "first_innings_total": 156,
+        "batting_team": "Delhi Daredevils",
+        "bowling_team": "Rajasthan Royals"
+      },
+      {
+        "first_innings_total": 143,
+        "batting_team": "Royal Challengers Bangalore",
+        "bowling_team": "Kings XI Punjab"
+      },
+      {
+        "first_innings_total": 133,
+        "batting_team": "Kolkata Knight Riders",
+        "bowling_team": "Delhi Daredevils"
+      },
+      {
+        "first_innings_total": 156,
+        "batting_team": "Chennai Super Kings",
+        "bowling_team": "Mumbai Indians"
+      },
+      {
+        "first_innings_total": 221,
+        "batting_team": "Kings XI Punjab",
+        "bowling_team": "Rajasthan Royals"
+      },
+      {
+        "first_innings_total": 194,
+        "batting_team": "Delhi Daredevils",
+        "bowling_team": "Deccan Chargers"
+      },
+      {
+        "first_innings_total": 67,
+        "batting_team": "Kolkata Knight Riders",
+        "bowling_team": "Mumbai Indians"
+      },
+      {
+        "first_innings_total": 118,
+        "batting_team": "Delhi Daredevils",
+        "bowling_team": "Kings XI Punjab"
+      },
+      {
+        "first_innings_total": 197,
+        "batting_team": "Rajasthan Royals",
+        "bowling_team": "Royal Challengers Bangalore"
+      },
+      {
+        "first_innings_total": 178,
+        "batting_team": "Mumbai Indians",
+        "bowling_team": "Deccan Chargers"
+      },
+      {
+        "first_innings_total": 149,
+        "batting_team": "Kolkata Knight Riders",
+        "bowling_team": "Chennai Super Kings"
+      },
+      {
+        "first_innings_total": 154,
+        "batting_team": "Royal Challengers Bangalore",
+        "bowling_team": "Delhi Daredevils"
+      },
+      {
+        "first_innings_total": 147,
+        "batting_team": "Kolkata Knight Riders",
+        "bowling_team": "Rajasthan Royals"
+      },
+      {
+        "first_innings_total": 189,
+        "batting_team": "Kings XI Punjab",
+        "bowling_team": "Mumbai Indians"
+      },
+      {
+        "first_innings_total": 126,
+        "batting_team": "Royal Challengers Bangalore",
+        "bowling_team": "Chennai Super Kings"
+      },
+      {
+        "first_innings_total": 175,
+        "batting_team": "Deccan Chargers",
+        "bowling_team": "Kings XI Punjab"
+      },
+      {
+        "first_innings_total": 176,
+        "batting_team": "Mumbai Indians",
+        "bowling_team": "Delhi Daredevils"
+      },
+      {
+        "first_innings_total": 211,
+        "batting_team": "Rajasthan Royals",
+        "bowling_team": "Chennai Super Kings"
+      },
+      {
+        "first_innings_total": 156,
+        "batting_team": "Royal Challengers Bangalore",
+        "bowling_team": "Deccan Chargers"
+      },
+      {
+        "first_innings_total": 174,
+        "batting_team": "Kings XI Punjab",
+        "bowling_team": "Kolkata Knight Riders"
+      },
+      {
+        "first_innings_total": 145,
+        "batting_team": "Mumbai Indians",
+        "bowling_team": "Rajasthan Royals"
+      },
+      {
+        "first_innings_total": 147,
+        "batting_team": "Deccan Chargers",
+        "bowling_team": "Chennai Super Kings"
+      },
+      {
+        "first_innings_total": 192,
+        "batting_team": "Rajasthan Royals",
+        "bowling_team": "Delhi Daredevils"
+      },
+      {
+        "first_innings_total": 112,
+        "batting_team": "Kings XI Punjab",
+        "bowling_team": "Chennai Super Kings"
+      },
+      {
+        "first_innings_total": 163,
+        "batting_team": "Chennai Super Kings",
+        "bowling_team": "Rajasthan Royals"
+      },
+      {
+        "first_innings_total": 165,
+        "batting_team": "Mumbai Indians",
+        "bowling_team": "Chennai Super Kings"
+      },
+      {
+        "first_innings_total": 133,
+        "batting_team": "Royal Challengers Bangalore",
+        "bowling_team": "Rajasthan Royals"
+      },
+      {
+        "first_innings_total": 104,
+        "batting_team": "Kings XI Punjab",
+        "bowling_team": "Delhi Daredevils"
+      },
+      {
+        "first_innings_total": 101,
+        "batting_team": "Kolkata Knight Riders",
+        "bowling_team": "Deccan Chargers"
+      },
+      {
+        "first_innings_total": 179,
+        "batting_team": "Chennai Super Kings",
+        "bowling_team": "Royal Challengers Bangalore"
+      },
+      {
+        "first_innings_total": 158,
+        "batting_team": "Kings XI Punjab",
+        "bowling_team": "Kolkata Knight Riders"
+      },
+      {
+        "first_innings_total": 184,
+        "batting_team": "Deccan Chargers",
+        "bowling_team": "Royal Challengers Bangalore"
+      },
+      {
+        "first_innings_total": 189,
+        "batting_team": "Delhi Daredevils",
+        "bowling_team": "Chennai Super Kings"
+      },
+      {
+        "first_innings_total": 150,
+        "batting_team": "Rajasthan Royals",
+        "bowling_team": "Kolkata Knight Riders"
+      },
+      {
+        "first_innings_total": 168,
+        "batting_team": "Royal Challengers Bangalore",
+        "bowling_team": "Kings XI Punjab"
+      },
+      {
+        "first_innings_total": 168,
+        "batting_team": "Deccan Chargers",
+        "bowling_team": "Mumbai Indians"
+      },
+      {
+        "first_innings_total": 149,
+        "batting_team": "Royal Challengers Bangalore",
+        "bowling_team": "Delhi Daredevils"
+      },
+      {
+        "first_innings_total": 139,
+        "batting_team": "Kings XI Punjab",
+        "bowling_team": "Rajasthan Royals"
+      },
+      {
+        "first_innings_total": 165,
+        "batting_team": "Chennai Super Kings",
+        "bowling_team": "Deccan Chargers"
+      },
+      {
+        "first_innings_total": 187,
+        "batting_team": "Mumbai Indians",
+        "bowling_team": "Kolkata Knight Riders"
+      },
+      {
+        "first_innings_total": 143,
+        "batting_team": "Delhi Daredevils",
+        "bowling_team": "Rajasthan Royals"
+      },
+      {
+        "first_innings_total": 139,
+        "batting_team": "Kolkata Knight Riders",
+        "bowling_team": "Royal Challengers Bangalore"
+      },
+      {
+        "first_innings_total": 119,
+        "batting_team": "Kings XI Punjab",
+        "bowling_team": "Mumbai Indians"
+      },
+      {
+        "first_innings_total": 148,
+        "batting_team": "Deccan Chargers",
+        "bowling_team": "Delhi Daredevils"
+      },
+      {
+        "first_innings_total": 164,
+        "batting_team": "Chennai Super Kings",
+        "bowling_team": "Rajasthan Royals"
+      },
+      {
+        "first_innings_total": 148,
+        "batting_team": "Mumbai Indians",
+        "bowling_team": "Kolkata Knight Riders"
+      },
+      {
+        "first_innings_total": 145,
+        "batting_team": "Royal Challengers Bangalore",
+        "bowling_team": "Kings XI Punjab"
+      },
+      {
+        "first_innings_total": 141,
+        "batting_team": "Deccan Chargers",
+        "bowling_team": "Rajasthan Royals"
+      },
+      {
+        "first_innings_total": 163,
+        "batting_team": "Chennai Super Kings",
+        "bowling_team": "Delhi Daredevils"
+      },
+      {
+        "first_innings_total": 153,
+        "batting_team": "Kolkata Knight Riders",
+        "bowling_team": "Kings XI Punjab"
+      },
+      {
+        "first_innings_total": 149,
+        "batting_team": "Mumbai Indians",
+        "bowling_team": "Royal Challengers Bangalore"
+      },
+      {
+        "first_innings_total": 178,
+        "batting_team": "Chennai Super Kings",
+        "bowling_team": "Deccan Chargers"
+      },
+      {
+        "first_innings_total": 211,
+        "batting_team": "Rajasthan Royals",
+        "bowling_team": "Kings XI Punjab"
+      },
+      {
+        "first_innings_total": 154,
+        "batting_team": "Kolkata Knight Riders",
+        "bowling_team": "Delhi Daredevils"
+      },
+      {
+        "first_innings_total": 145,
+        "batting_team": "Deccan Chargers",
+        "bowling_team": "Mumbai Indians"
+      },
+      {
+        "first_innings_total": 105,
+        "batting_team": "Royal Challengers Bangalore",
+        "bowling_team": "Rajasthan Royals"
+      },
+      {
+        "first_innings_total": 185,
+        "batting_team": "Chennai Super Kings",
+        "bowling_team": "Kings XI Punjab"
+      },
+      {
+        "first_innings_total": 116,
+        "batting_team": "Mumbai Indians",
+        "bowling_team": "Delhi Daredevils"
+      },
+      {
+        "first_innings_total": 168,
+        "batting_team": "Deccan Chargers",
+        "bowling_team": "Kings XI Punjab"
+      },
+      {
+        "first_innings_total": 140,
+        "batting_team": "Rajasthan Royals",
+        "bowling_team": "Chennai Super Kings"
+      },
+      {
+        "first_innings_total": 157,
+        "batting_team": "Mumbai Indians",
+        "bowling_team": "Royal Challengers Bangalore"
+      },
+      {
+        "first_innings_total": 123,
+        "batting_team": "Kolkata Knight Riders",
+        "bowling_team": "Delhi Daredevils"
+      },
+      {
+        "first_innings_total": 166,
+        "batting_team": "Deccan Chargers",
+        "bowling_team": "Rajasthan Royals"
+      },
+      {
+        "first_innings_total": 173,
+        "batting_team": "Kolkata Knight Riders",
+        "bowling_team": "Royal Challengers Bangalore"
+      },
+      {
+        "first_innings_total": 119,
+        "batting_team": "Kings XI Punjab",
+        "bowling_team": "Mumbai Indians"
+      },
+      {
+        "first_innings_total": 173,
+        "batting_team": "Delhi Daredevils",
+        "bowling_team": "Deccan Chargers"
+      },
+      {
+        "first_innings_total": 129,
+        "batting_team": "Chennai Super Kings",
+        "bowling_team": "Royal Challengers Bangalore"
+      },
+      {
+        "first_innings_total": 145,
+        "batting_team": "Rajasthan Royals",
+        "bowling_team": "Mumbai Indians"
+      },
+      {
+        "first_innings_total": 120,
+        "batting_team": "Delhi Daredevils",
+        "bowling_team": "Kings XI Punjab"
+      },
+      {
+        "first_innings_total": 147,
+        "batting_team": "Mumbai Indians",
+        "bowling_team": "Chennai Super Kings"
+      },
+      {
+        "first_innings_total": 160,
+        "batting_team": "Kolkata Knight Riders",
+        "bowling_team": "Deccan Chargers"
+      },
+      {
+        "first_innings_total": 134,
+        "batting_team": "Kings XI Punjab",
+        "bowling_team": "Deccan Chargers"
+      },
+      {
+        "first_innings_total": 150,
+        "batting_team": "Delhi Daredevils",
+        "bowling_team": "Rajasthan Royals"
+      },
+      {
+        "first_innings_total": 188,
+        "batting_team": "Chennai Super Kings",
+        "bowling_team": "Kolkata Knight Riders"
+      },
+      {
+        "first_innings_total": 134,
+        "batting_team": "Delhi Daredevils",
+        "bowling_team": "Royal Challengers Bangalore"
+      },
+      {
+        "first_innings_total": 101,
+        "batting_team": "Rajasthan Royals",
+        "bowling_team": "Kolkata Knight Riders"
+      },
+      {
+        "first_innings_total": 116,
+        "batting_team": "Chennai Super Kings",
+        "bowling_team": "Kings XI Punjab"
+      },
+      {
+        "first_innings_total": 165,
+        "batting_team": "Mumbai Indians",
+        "bowling_team": "Delhi Daredevils"
+      },
+      {
+        "first_innings_total": 170,
+        "batting_team": "Royal Challengers Bangalore",
+        "bowling_team": "Deccan Chargers"
+      },
+      {
+        "first_innings_total": 153,
+        "batting_team": "Delhi Daredevils",
+        "bowling_team": "Deccan Chargers"
+      },
+      {
+        "first_innings_total": 146,
+        "batting_team": "Chennai Super Kings",
+        "bowling_team": "Royal Challengers Bangalore"
+      },
+      {
+        "first_innings_total": 143,
+        "batting_team": "Deccan Chargers",
+        "bowling_team": "Royal Challengers Bangalore"
+      },
+      {
+        "first_innings_total": 161,
+        "batting_team": "Kolkata Knight Riders",
+        "bowling_team": "Deccan Chargers"
+      },
+      {
+        "first_innings_total": 212,
+        "batting_team": "Mumbai Indians",
+        "bowling_team": "Rajasthan Royals"
+      },
+      {
+        "first_innings_total": 142,
+        "batting_team": "Kings XI Punjab",
+        "bowling_team": "Delhi Daredevils"
+      },
+      {
+        "first_innings_total": 135,
+        "batting_team": "Royal Challengers Bangalore",
+        "bowling_team": "Kolkata Knight Riders"
+      },
+      {
+        "first_innings_total": 190,
+        "batting_team": "Deccan Chargers",
+        "bowling_team": "Chennai Super Kings"
+      },
+      {
+        "first_innings_total": 141,
+        "batting_team": "Rajasthan Royals",
+        "bowling_team": "Delhi Daredevils"
+      },
+      {
+        "first_innings_total": 203,
+        "batting_team": "Kings XI Punjab",
+        "bowling_team": "Royal Challengers Bangalore"
+      },
+      {
+        "first_innings_total": 164,
+        "batting_team": "Chennai Super Kings",
+        "bowling_team": "Kolkata Knight Riders"
+      },
+      {
+        "first_innings_total": 218,
+        "batting_team": "Mumbai Indians",
+        "bowling_team": "Delhi Daredevils"
+      },
+      {
+        "first_innings_total": 92,
+        "batting_team": "Rajasthan Royals",
+        "bowling_team": "Royal Challengers Bangalore"
+      },
+      {
+        "first_innings_total": 185,
+        "batting_team": "Delhi Daredevils",
+        "bowling_team": "Chennai Super Kings"
+      },
+      {
+        "first_innings_total": 170,
+        "batting_team": "Deccan Chargers",
+        "bowling_team": "Kings XI Punjab"
+      },
+      {
+        "first_innings_total": 168,
+        "batting_team": "Rajasthan Royals",
+        "bowling_team": "Kolkata Knight Riders"
+      },
+      {
+        "first_innings_total": 151,
+        "batting_team": "Mumbai Indians",
+        "bowling_team": "Royal Challengers Bangalore"
+      },
+      {
+        "first_innings_total": 171,
+        "batting_team": "Deccan Chargers",
+        "bowling_team": "Delhi Daredevils"
+      },
+      {
+        "first_innings_total": 136,
+        "batting_team": "Kings XI Punjab",
+        "bowling_team": "Chennai Super Kings"
+      },
+      {
+        "first_innings_total": 155,
+        "batting_team": "Kolkata Knight Riders",
+        "bowling_team": "Mumbai Indians"
+      },
+      {
+        "first_innings_total": 171,
+        "batting_team": "Royal Challengers Bangalore",
+        "bowling_team": "Chennai Super Kings"
+      },
+      {
+        "first_innings_total": 183,
+        "batting_team": "Rajasthan Royals",
+        "bowling_team": "Kings XI Punjab"
+      },
+      {
+        "first_innings_total": 180,
+        "batting_team": "Chennai Super Kings",
+        "bowling_team": "Mumbai Indians"
+      },
+      {
+        "first_innings_total": 148,
+        "batting_team": "Deccan Chargers",
+        "bowling_team": "Rajasthan Royals"
+      },
+      {
+        "first_innings_total": 183,
+        "batting_team": "Kolkata Knight Riders",
+        "bowling_team": "Kings XI Punjab"
+      },
+      {
+        "first_innings_total": 183,
+        "batting_team": "Delhi Daredevils",
+        "bowling_team": "Royal Challengers Bangalore"
+      },
+      {
+        "first_innings_total": 177,
+        "batting_team": "Rajasthan Royals",
+        "bowling_team": "Chennai Super Kings"
+      },
+      {
+        "first_innings_total": 172,
+        "batting_team": "Mumbai Indians",
+        "bowling_team": "Deccan Chargers"
+      },
+      {
+        "first_innings_total": 177,
+        "batting_team": "Delhi Daredevils",
+        "bowling_team": "Kolkata Knight Riders"
+      },
+      {
+        "first_innings_total": 163,
+        "batting_team": "Kings XI Punjab",
+        "bowling_team": "Mumbai Indians"
+      },
+      {
+        "first_innings_total": 161,
+        "batting_team": "Royal Challengers Bangalore",
+        "bowling_team": "Chennai Super Kings"
+      },
+      {
+        "first_innings_total": 188,
+        "batting_team": "Delhi Daredevils",
+        "bowling_team": "Rajasthan Royals"
+      },
+      {
+        "first_innings_total": 181,
+        "batting_team": "Kolkata Knight Riders",
+        "bowling_team": "Deccan Chargers"
+      },
+      {
+        "first_innings_total": 181,
+        "batting_team": "Kings XI Punjab",
+        "bowling_team": "Royal Challengers Bangalore"
+      },
+      {
+        "first_innings_total": 246,
+        "batting_team": "Chennai Super Kings",
+        "bowling_team": "Rajasthan Royals"
+      },
+      {
+        "first_innings_total": 178,
+        "batting_team": "Mumbai Indians",
+        "bowling_team": "Deccan Chargers"
+      },
+      {
+        "first_innings_total": 200,
+        "batting_team": "Kolkata Knight Riders",
+        "bowling_team": "Kings XI Punjab"
+      },
+      {
+        "first_innings_total": 184,
+        "batting_team": "Delhi Daredevils",
+        "bowling_team": "Royal Challengers Bangalore"
+      },
+      {
+        "first_innings_total": 159,
+        "batting_team": "Rajasthan Royals",
+        "bowling_team": "Deccan Chargers"
+      },
+      {
+        "first_innings_total": 165,
+        "batting_team": "Chennai Super Kings",
+        "bowling_team": "Mumbai Indians"
+      },
+      {
+        "first_innings_total": 153,
+        "batting_team": "Kings XI Punjab",
+        "bowling_team": "Rajasthan Royals"
+      },
+      {
+        "first_innings_total": 181,
+        "batting_team": "Kolkata Knight Riders",
+        "bowling_team": "Delhi Daredevils"
+      },
+      {
+        "first_innings_total": 184,
+        "batting_team": "Royal Challengers Bangalore",
+        "bowling_team": "Deccan Chargers"
+      },
+      {
+        "first_innings_total": 154,
+        "batting_team": "Mumbai Indians",
+        "bowling_team": "Kings XI Punjab"
+      },
+      {
+        "first_innings_total": 138,
+        "batting_team": "Chennai Super Kings",
+        "bowling_team": "Deccan Chargers"
+      },
+      {
+        "first_innings_total": 160,
+        "batting_team": "Kolkata Knight Riders",
+        "bowling_team": "Royal Challengers Bangalore"
+      },
+      {
+        "first_innings_total": 111,
+        "batting_team": "Delhi Daredevils",
+        "bowling_team": "Kings XI Punjab"
+      },
+      {
+        "first_innings_total": 174,
+        "batting_team": "Mumbai Indians",
+        "bowling_team": "Rajasthan Royals"
+      },
+      {
+        "first_innings_total": 151,
+        "batting_team": "Deccan Chargers",
+        "bowling_team": "Royal Challengers Bangalore"
+      },
+      {
+        "first_innings_total": 183,
+        "batting_team": "Mumbai Indians",
+        "bowling_team": "Delhi Daredevils"
+      },
+      {
+        "first_innings_total": 139,
+        "batting_team": "Kolkata Knight Riders",
+        "bowling_team": "Chennai Super Kings"
+      },
+      {
+        "first_innings_total": 130,
+        "batting_team": "Rajasthan Royals",
+        "bowling_team": "Royal Challengers Bangalore"
+      },
+      {
+        "first_innings_total": 112,
+        "batting_team": "Chennai Super Kings",
+        "bowling_team": "Delhi Daredevils"
+      },
+      {
+        "first_innings_total": 174,
+        "batting_team": "Kings XI Punjab",
+        "bowling_team": "Deccan Chargers"
+      },
+      {
+        "first_innings_total": 191,
+        "batting_team": "Mumbai Indians",
+        "bowling_team": "Royal Challengers Bangalore"
+      },
+      {
+        "first_innings_total": 132,
+        "batting_team": "Rajasthan Royals",
+        "bowling_team": "Kolkata Knight Riders"
+      },
+      {
+        "first_innings_total": 192,
+        "batting_team": "Kings XI Punjab",
+        "bowling_team": "Chennai Super Kings"
+      },
+      {
+        "first_innings_total": 145,
+        "batting_team": "Deccan Chargers",
+        "bowling_team": "Delhi Daredevils"
+      },
+      {
+        "first_innings_total": 133,
+        "batting_team": "Mumbai Indians",
+        "bowling_team": "Kolkata Knight Riders"
+      },
+      {
+        "first_innings_total": 184,
+        "batting_team": "Mumbai Indians",
+        "bowling_team": "Royal Challengers Bangalore"
+      },
+      {
+        "first_innings_total": 142,
+        "batting_team": "Chennai Super Kings",
+        "bowling_team": "Deccan Chargers"
+      },
+      {
+        "first_innings_total": 82,
+        "batting_team": "Deccan Chargers",
+        "bowling_team": "Royal Challengers Bangalore"
+      },
+      {
+        "first_innings_total": 168,
+        "batting_team": "Chennai Super Kings",
+        "bowling_team": "Mumbai Indians"
+      },
+      {
+        "first_innings_total": 153,
+        "batting_team": "Chennai Super Kings",
+        "bowling_team": "Kolkata Knight Riders"
+      },
+      {
+        "first_innings_total": 137,
+        "batting_team": "Deccan Chargers",
+        "bowling_team": "Rajasthan Royals"
+      },
+      {
+        "first_innings_total": 161,
+        "batting_team": "Kochi Tuskers Kerala",
+        "bowling_team": "Royal Challengers Bangalore"
+      },
+      {
+        "first_innings_total": 95,
+        "batting_team": "Delhi Daredevils",
+        "bowling_team": "Mumbai Indians"
+      },
+      {
+        "first_innings_total": 112,
+        "batting_team": "Kings XI Punjab",
+        "bowling_team": "Pune Warriors"
+      },
+      {
+        "first_innings_total": 163,
+        "batting_team": "Kolkata Knight Riders",
+        "bowling_team": "Deccan Chargers"
+      },
+      {
+        "first_innings_total": 151,
+        "batting_team": "Delhi Daredevils",
+        "bowling_team": "Rajasthan Royals"
+      },
+      {
+        "first_innings_total": 140,
+        "batting_team": "Royal Challengers Bangalore",
+        "bowling_team": "Mumbai Indians"
+      },
+      {
+        "first_innings_total": 188,
+        "batting_team": "Chennai Super Kings",
+        "bowling_team": "Kings XI Punjab"
+      },
+      {
+        "first_innings_total": 148,
+        "batting_team": "Kochi Tuskers Kerala",
+        "bowling_team": "Pune Warriors"
+      },
+      {
+        "first_innings_total": 175,
+        "batting_team": "Deccan Chargers",
+        "bowling_team": "Royal Challengers Bangalore"
+      },
+      {
+        "first_innings_total": 159,
+        "batting_team": "Rajasthan Royals",
+        "bowling_team": "Kolkata Knight Riders"
+      },
+      {
+        "first_innings_total": 182,
+        "batting_team": "Mumbai Indians",
+        "bowling_team": "Kochi Tuskers Kerala"
+      },
+      {
+        "first_innings_total": 183,
+        "batting_team": "Chennai Super Kings",
+        "bowling_team": "Royal Challengers Bangalore"
+      },
+      {
+        "first_innings_total": 165,
+        "batting_team": "Deccan Chargers",
+        "bowling_team": "Kings XI Punjab"
+      },
+      {
+        "first_innings_total": 187,
+        "batting_team": "Pune Warriors",
+        "bowling_team": "Delhi Daredevils"
+      },
+      {
+        "first_innings_total": 81,
+        "batting_team": "Rajasthan Royals",
+        "bowling_team": "Kolkata Knight Riders"
+      },
+      {
+        "first_innings_total": 131,
+        "batting_team": "Chennai Super Kings",
+        "bowling_team": "Kochi Tuskers Kerala"
+      },
+      {
+        "first_innings_total": 168,
+        "batting_team": "Deccan Chargers",
+        "bowling_team": "Delhi Daredevils"
+      },
+      {
+        "first_innings_total": 118,
+        "batting_team": "Pune Warriors",
+        "bowling_team": "Mumbai Indians"
+      },
+      {
+        "first_innings_total": 132,
+        "batting_team": "Kochi Tuskers Kerala",
+        "bowling_team": "Kolkata Knight Riders"
+      },
+      {
+        "first_innings_total": 195,
+        "batting_team": "Kings XI Punjab",
+        "bowling_team": "Rajasthan Royals"
+      },
+      {
+        "first_innings_total": 164,
+        "batting_team": "Mumbai Indians",
+        "bowling_team": "Chennai Super Kings"
+      },
+      {
+        "first_innings_total": 171,
+        "batting_team": "Kolkata Knight Riders",
+        "bowling_team": "Royal Challengers Bangalore"
+      },
+      {
+        "first_innings_total": 231,
+        "batting_team": "Delhi Daredevils",
+        "bowling_team": "Kings XI Punjab"
+      },
+      {
+        "first_innings_total": 172,
+        "batting_team": "Mumbai Indians",
+        "bowling_team": "Deccan Chargers"
+      },
+      {
+        "first_innings_total": 109,
+        "batting_team": "Kochi Tuskers Kerala",
+        "bowling_team": "Rajasthan Royals"
+      },
+      {
+        "first_innings_total": 142,
+        "batting_team": "Chennai Super Kings",
+        "bowling_team": "Pune Warriors"
+      },
+      {
+        "first_innings_total": 160,
+        "batting_team": "Delhi Daredevils",
+        "bowling_team": "Royal Challengers Bangalore"
+      },
+      {
+        "first_innings_total": 141,
+        "batting_team": "Pune Warriors",
+        "bowling_team": "Chennai Super Kings"
+      },
+      {
+        "first_innings_total": 129,
+        "batting_team": "Deccan Chargers",
+        "bowling_team": "Kochi Tuskers Kerala"
+      },
+      {
+        "first_innings_total": 148,
+        "batting_team": "Kolkata Knight Riders",
+        "bowling_team": "Delhi Daredevils"
+      },
+      {
+        "first_innings_total": 94,
+        "batting_team": "Mumbai Indians",
+        "bowling_team": "Rajasthan Royals"
+      },
+      {
+        "first_innings_total": 181,
+        "batting_team": "Royal Challengers Bangalore",
+        "bowling_team": "Pune Warriors"
+      },
+      {
+        "first_innings_total": 157,
+        "batting_team": "Delhi Daredevils",
+        "bowling_team": "Kochi Tuskers Kerala"
+      },
+      {
+        "first_innings_total": 119,
+        "batting_team": "Kings XI Punjab",
+        "bowling_team": "Kolkata Knight Riders"
+      },
+      {
+        "first_innings_total": 143,
+        "batting_team": "Pune Warriors",
+        "bowling_team": "Rajasthan Royals"
+      },
+      {
+        "first_innings_total": 165,
+        "batting_team": "Chennai Super Kings",
+        "bowling_team": "Deccan Chargers"
+      },
+      {
+        "first_innings_total": 159,
+        "batting_team": "Mumbai Indians",
+        "bowling_team": "Kings XI Punjab"
+      },
+      {
+        "first_innings_total": 140,
+        "batting_team": "Delhi Daredevils",
+        "bowling_team": "Kochi Tuskers Kerala"
+      },
+      {
+        "first_innings_total": 169,
+        "batting_team": "Kolkata Knight Riders",
+        "bowling_team": "Deccan Chargers"
+      },
+      {
+        "first_innings_total": 147,
+        "batting_team": "Rajasthan Royals",
+        "bowling_team": "Chennai Super Kings"
+      },
+      {
+        "first_innings_total": 160,
+        "batting_team": "Mumbai Indians",
+        "bowling_team": "Pune Warriors"
+      },
+      {
+        "first_innings_total": 156,
+        "batting_team": "Kochi Tuskers Kerala",
+        "bowling_team": "Kolkata Knight Riders"
+      },
+      {
+        "first_innings_total": 175,
+        "batting_team": "Deccan Chargers",
+        "bowling_team": "Delhi Daredevils"
+      },
+      {
+        "first_innings_total": 205,
+        "batting_team": "Royal Challengers Bangalore",
+        "bowling_team": "Kings XI Punjab"
+      },
+      {
+        "first_innings_total": 114,
+        "batting_team": "Chennai Super Kings",
+        "bowling_team": "Kolkata Knight Riders"
+      },
+      {
+        "first_innings_total": 178,
+        "batting_team": "Mumbai Indians",
+        "bowling_team": "Delhi Daredevils"
+      },
+      {
+        "first_innings_total": 125,
+        "batting_team": "Kochi Tuskers Kerala",
+        "bowling_team": "Royal Challengers Bangalore"
+      },
+      {
+        "first_innings_total": 119,
+        "batting_team": "Kings XI Punjab",
+        "bowling_team": "Pune Warriors"
+      },
+      {
+        "first_innings_total": 196,
+        "batting_team": "Chennai Super Kings",
+        "bowling_team": "Rajasthan Royals"
+      },
+      {
+        "first_innings_total": 136,
+        "batting_team": "Deccan Chargers",
+        "bowling_team": "Pune Warriors"
+      },
+      {
+        "first_innings_total": 163,
+        "batting_team": "Kings XI Punjab",
+        "bowling_team": "Mumbai Indians"
+      },
+      {
+        "first_innings_total": 146,
+        "batting_team": "Rajasthan Royals",
+        "bowling_team": "Royal Challengers Bangalore"
+      },
+      {
+        "first_innings_total": 176,
+        "batting_team": "Chennai Super Kings",
+        "bowling_team": "Delhi Daredevils"
+      },
+      {
+        "first_innings_total": 178,
+        "batting_team": "Kochi Tuskers Kerala",
+        "bowling_team": "Kings XI Punjab"
+      },
+      {
+        "first_innings_total": 89,
+        "batting_team": "Kolkata Knight Riders",
+        "bowling_team": "Royal Challengers Bangalore"
+      },
+      {
+        "first_innings_total": 135,
+        "batting_team": "Deccan Chargers",
+        "bowling_team": "Mumbai Indians"
+      },
+      {
+        "first_innings_total": 170,
+        "batting_team": "Kings XI Punjab",
+        "bowling_team": "Delhi Daredevils"
+      },
+      {
+        "first_innings_total": 97,
+        "batting_team": "Rajasthan Royals",
+        "bowling_team": "Kochi Tuskers Kerala"
+      },
+      {
+        "first_innings_total": 136,
+        "batting_team": "Pune Warriors",
+        "bowling_team": "Deccan Chargers"
+      },
+      {
+        "first_innings_total": 232,
+        "batting_team": "Kings XI Punjab",
+        "bowling_team": "Royal Challengers Bangalore"
+      },
+      {
+        "first_innings_total": 152,
+        "batting_team": "Chennai Super Kings",
+        "bowling_team": "Kochi Tuskers Kerala"
+      },
+      {
+        "first_innings_total": 118,
+        "batting_team": "Pune Warriors",
+        "bowling_team": "Kolkata Knight Riders"
+      },
+      {
+        "first_innings_total": 133,
+        "batting_team": "Mumbai Indians",
+        "bowling_team": "Rajasthan Royals"
+      },
+      {
+        "first_innings_total": 198,
+        "batting_team": "Deccan Chargers",
+        "bowling_team": "Kings XI Punjab"
+      },
+      {
+        "first_innings_total": 56,
+        "batting_team": "Delhi Daredevils",
+        "bowling_team": "Pune Warriors"
+      },
+      {
+        "first_innings_total": 128,
+        "batting_team": "Chennai Super Kings",
+        "bowling_team": "Royal Challengers Bangalore"
+      },
+      {
+        "first_innings_total": 175,
+        "batting_team": "Kolkata Knight Riders",
+        "bowling_team": "Mumbai Indians"
+      },
+      {
+        "first_innings_total": 175,
+        "batting_team": "Royal Challengers Bangalore",
+        "bowling_team": "Chennai Super Kings"
+      },
+      {
+        "first_innings_total": 147,
+        "batting_team": "Kolkata Knight Riders",
+        "bowling_team": "Mumbai Indians"
+      },
+      {
+        "first_innings_total": 185,
+        "batting_team": "Royal Challengers Bangalore",
+        "bowling_team": "Mumbai Indians"
+      },
+      {
+        "first_innings_total": 205,
+        "batting_team": "Chennai Super Kings",
+        "bowling_team": "Royal Challengers Bangalore"
+      },
+      {
+        "first_innings_total": 112,
+        "batting_team": "Chennai Super Kings",
+        "bowling_team": "Mumbai Indians"
+      },
+      {
+        "first_innings_total": 97,
+        "batting_team": "Kolkata Knight Riders",
+        "bowling_team": "Delhi Daredevils"
+      },
+      {
+        "first_innings_total": 129,
+        "batting_team": "Pune Warriors",
+        "bowling_team": "Mumbai Indians"
+      },
+      {
+        "first_innings_total": 191,
+        "batting_team": "Rajasthan Royals",
+        "bowling_team": "Kings XI Punjab"
+      },
+      {
+        "first_innings_total": 157,
+        "batting_team": "Royal Challengers Bangalore",
+        "bowling_team": "Delhi Daredevils"
+      },
+      {
+        "first_innings_total": 193,
+        "batting_team": "Chennai Super Kings",
+        "bowling_team": "Deccan Chargers"
+      },
+      {
+        "first_innings_total": 164,
+        "batting_team": "Rajasthan Royals",
+        "bowling_team": "Kolkata Knight Riders"
+      },
+      {
+        "first_innings_total": 166,
+        "batting_team": "Pune Warriors",
+        "bowling_team": "Kings XI Punjab"
+      },
+      {
+        "first_innings_total": 138,
+        "batting_team": "Deccan Chargers",
+        "bowling_team": "Mumbai Indians"
+      },
+      {
+        "first_innings_total": 165,
+        "batting_team": "Kolkata Knight Riders",
+        "bowling_team": "Royal Challengers Bangalore"
+      },
+      {
+        "first_innings_total": 110,
+        "batting_team": "Chennai Super Kings",
+        "bowling_team": "Delhi Daredevils"
+      },
+      {
+        "first_innings_total": 197,
+        "batting_team": "Mumbai Indians",
+        "bowling_team": "Rajasthan Royals"
+      },
+      {
+        "first_innings_total": 205,
+        "batting_team": "Royal Challengers Bangalore",
+        "bowling_team": "Chennai Super Kings"
+      },
+      {
+        "first_innings_total": 115,
+        "batting_team": "Pune Warriors",
+        "bowling_team": "Kings XI Punjab"
+      },
+      {
+        "first_innings_total": 131,
+        "batting_team": "Rajasthan Royals",
+        "bowling_team": "Kolkata Knight Riders"
+      },
+      {
+        "first_innings_total": 157,
+        "batting_team": "Deccan Chargers",
+        "bowling_team": "Delhi Daredevils"
+      },
+      {
+        "first_innings_total": 155,
+        "batting_team": "Chennai Super Kings",
+        "bowling_team": "Pune Warriors"
+      },
+      {
+        "first_innings_total": 134,
+        "batting_team": "Kings XI Punjab",
+        "bowling_team": "Kolkata Knight Riders"
+      },
+      {
+        "first_innings_total": 195,
+        "batting_team": "Rajasthan Royals",
+        "bowling_team": "Royal Challengers Bangalore"
+      },
+      {
+        "first_innings_total": 92,
+        "batting_team": "Mumbai Indians",
+        "bowling_team": "Delhi Daredevils"
+      },
+      {
+        "first_innings_total": 196,
+        "batting_team": "Deccan Chargers",
+        "bowling_team": "Rajasthan Royals"
+      },
+      {
+        "first_innings_total": 182,
+        "batting_team": "Pune Warriors",
+        "bowling_team": "Royal Challengers Bangalore"
+      },
+      {
+        "first_innings_total": 124,
+        "batting_team": "Kings XI Punjab",
+        "bowling_team": "Kolkata Knight Riders"
+      },
+      {
+        "first_innings_total": 187,
+        "batting_team": "Deccan Chargers",
+        "bowling_team": "Delhi Daredevils"
+      },
+      {
+        "first_innings_total": 164,
+        "batting_team": "Chennai Super Kings",
+        "bowling_team": "Pune Warriors"
+      },
+      {
+        "first_innings_total": 163,
+        "batting_team": "Kings XI Punjab",
+        "bowling_team": "Royal Challengers Bangalore"
+      },
+      {
+        "first_innings_total": 146,
+        "batting_team": "Rajasthan Royals",
+        "bowling_team": "Chennai Super Kings"
+      },
+      {
+        "first_innings_total": 192,
+        "batting_team": "Pune Warriors",
+        "bowling_team": "Delhi Daredevils"
+      },
+      {
+        "first_innings_total": 163,
+        "batting_team": "Mumbai Indians",
+        "bowling_team": "Kings XI Punjab"
+      },
+      {
+        "first_innings_total": 126,
+        "batting_team": "Deccan Chargers",
+        "bowling_team": "Kolkata Knight Riders"
+      },
+      {
+        "first_innings_total": 189,
+        "batting_team": "Royal Challengers Bangalore",
+        "bowling_team": "Rajasthan Royals"
+      },
+      {
+        "first_innings_total": 146,
+        "batting_team": "Pune Warriors",
+        "bowling_team": "Delhi Daredevils"
+      },
+      {
+        "first_innings_total": 168,
+        "batting_team": "Kings XI Punjab",
+        "bowling_team": "Mumbai Indians"
+      },
+      {
+        "first_innings_total": 177,
+        "batting_team": "Deccan Chargers",
+        "bowling_team": "Pune Warriors"
+      },
+      {
+        "first_innings_total": 207,
+        "batting_team": "Delhi Daredevils",
+        "bowling_team": "Mumbai Indians"
+      },
+      {
+        "first_innings_total": 156,
+        "batting_team": "Kings XI Punjab",
+        "bowling_team": "Chennai Super Kings"
+      },
+      {
+        "first_innings_total": 190,
+        "batting_team": "Kolkata Knight Riders",
+        "bowling_team": "Royal Challengers Bangalore"
+      },
+      {
+        "first_innings_total": 152,
+        "batting_team": "Delhi Daredevils",
+        "bowling_team": "Rajasthan Royals"
+      },
+      {
+        "first_innings_total": 100,
+        "batting_team": "Deccan Chargers",
+        "bowling_team": "Mumbai Indians"
+      },
+      {
+        "first_innings_total": 139,
+        "batting_team": "Chennai Super Kings",
+        "bowling_team": "Kolkata Knight Riders"
+      },
+      {
+        "first_innings_total": 186,
+        "batting_team": "Deccan Chargers",
+        "bowling_team": "Pune Warriors"
+      },
+      {
+        "first_innings_total": 141,
+        "batting_team": "Rajasthan Royals",
+        "bowling_team": "Delhi Daredevils"
+      },
+      {
+        "first_innings_total": 158,
+        "batting_team": "Royal Challengers Bangalore",
+        "bowling_team": "Kings XI Punjab"
+      },
+      {
+        "first_innings_total": 120,
+        "batting_team": "Mumbai Indians",
+        "bowling_team": "Pune Warriors"
+      },
+      {
+        "first_innings_total": 160,
+        "batting_team": "Chennai Super Kings",
+        "bowling_team": "Deccan Chargers"
+      },
+      {
+        "first_innings_total": 150,
+        "batting_team": "Kolkata Knight Riders",
+        "bowling_team": "Pune Warriors"
+      },
+      {
+        "first_innings_total": 177,
+        "batting_team": "Rajasthan Royals",
+        "bowling_team": "Kings XI Punjab"
+      },
+      {
+        "first_innings_total": 173,
+        "batting_team": "Chennai Super Kings",
+        "bowling_team": "Mumbai Indians"
+      },
+      {
+        "first_innings_total": 181,
+        "batting_team": "Deccan Chargers",
+        "bowling_team": "Royal Challengers Bangalore"
+      },
+      {
+        "first_innings_total": 153,
+        "batting_team": "Delhi Daredevils",
+        "bowling_team": "Kolkata Knight Riders"
+      },
+      {
+        "first_innings_total": 125,
+        "batting_team": "Pune Warriors",
+        "bowling_team": "Rajasthan Royals"
+      },
+      {
+        "first_innings_total": 170,
+        "batting_team": "Kings XI Punjab",
+        "bowling_team": "Deccan Chargers"
+      },
+      {
+        "first_innings_total": 141,
+        "batting_team": "Mumbai Indians",
+        "bowling_team": "Royal Challengers Bangalore"
+      },
+      {
+        "first_innings_total": 126,
+        "batting_team": "Rajasthan Royals",
+        "bowling_team": "Chennai Super Kings"
+      },
+      {
+        "first_innings_total": 173,
+        "batting_team": "Royal Challengers Bangalore",
+        "bowling_team": "Pune Warriors"
+      },
+      {
+        "first_innings_total": 182,
+        "batting_team": "Mumbai Indians",
+        "bowling_team": "Kolkata Knight Riders"
+      },
+      {
+        "first_innings_total": 114,
+        "batting_team": "Delhi Daredevils",
+        "bowling_team": "Chennai Super Kings"
+      },
+      {
+        "first_innings_total": 170,
+        "batting_team": "Rajasthan Royals",
+        "bowling_team": "Pune Warriors"
+      },
+      {
+        "first_innings_total": 190,
+        "batting_team": "Deccan Chargers",
+        "bowling_team": "Kings XI Punjab"
+      },
+      {
+        "first_innings_total": 171,
+        "batting_team": "Royal Challengers Bangalore",
+        "bowling_team": "Mumbai Indians"
+      },
+      {
+        "first_innings_total": 158,
+        "batting_team": "Kolkata Knight Riders",
+        "bowling_team": "Chennai Super Kings"
+      },
+      {
+        "first_innings_total": 136,
+        "batting_team": "Kings XI Punjab",
+        "bowling_team": "Delhi Daredevils"
+      },
+      {
+        "first_innings_total": 140,
+        "batting_team": "Kolkata Knight Riders",
+        "bowling_team": "Mumbai Indians"
+      },
+      {
+        "first_innings_total": 120,
+        "batting_team": "Chennai Super Kings",
+        "bowling_team": "Kings XI Punjab"
+      },
+      {
+        "first_innings_total": 215,
+        "batting_team": "Royal Challengers Bangalore",
+        "bowling_team": "Delhi Daredevils"
+      },
+      {
+        "first_innings_total": 126,
+        "batting_team": "Rajasthan Royals",
+        "bowling_team": "Deccan Chargers"
+      },
+      {
+        "first_innings_total": 141,
+        "batting_team": "Kings XI Punjab",
+        "bowling_team": "Delhi Daredevils"
+      },
+      {
+        "first_innings_total": 136,
+        "batting_team": "Kolkata Knight Riders",
+        "bowling_team": "Pune Warriors"
+      },
+      {
+        "first_innings_total": 132,
+        "batting_team": "Deccan Chargers",
+        "bowling_team": "Royal Challengers Bangalore"
+      },
+      {
+        "first_innings_total": 162,
+        "batting_team": "Rajasthan Royals",
+        "bowling_team": "Mumbai Indians"
+      },
+      {
+        "first_innings_total": 162,
+        "batting_team": "Kolkata Knight Riders",
+        "bowling_team": "Delhi Daredevils"
+      },
+      {
+        "first_innings_total": 187,
+        "batting_team": "Chennai Super Kings",
+        "bowling_team": "Mumbai Indians"
+      },
+      {
+        "first_innings_total": 222,
+        "batting_team": "Chennai Super Kings",
+        "bowling_team": "Delhi Daredevils"
+      },
+      {
+        "first_innings_total": 190,
+        "batting_team": "Chennai Super Kings",
+        "bowling_team": "Kolkata Knight Riders"
+      },
+      {
+        "first_innings_total": 128,
+        "batting_team": "Delhi Daredevils",
+        "bowling_team": "Kolkata Knight Riders"
+      },
+      {
+        "first_innings_total": 156,
+        "batting_team": "Royal Challengers Bangalore",
+        "bowling_team": "Mumbai Indians"
+      },
+      {
+        "first_innings_total": 126,
+        "batting_team": "Sunrisers Hyderabad",
+        "bowling_team": "Pune Warriors"
+      },
+      {
+        "first_innings_total": 165,
+        "batting_team": "Rajasthan Royals",
+        "bowling_team": "Delhi Daredevils"
+      },
+      {
+        "first_innings_total": 148,
+        "batting_team": "Mumbai Indians",
+        "bowling_team": "Chennai Super Kings"
+      },
+      {
+        "first_innings_total": 99,
+        "batting_team": "Pune Warriors",
+        "bowling_team": "Kings XI Punjab"
+      },
+      {
+        "first_innings_total": 130,
+        "batting_team": "Royal Challengers Bangalore",
+        "bowling_team": "Sunrisers Hyderabad"
+      },
+      {
+        "first_innings_total": 144,
+        "batting_team": "Rajasthan Royals",
+        "bowling_team": "Kolkata Knight Riders"
+      },
+      {
+        "first_innings_total": 209,
+        "batting_team": "Mumbai Indians",
+        "bowling_team": "Delhi Daredevils"
+      },
+      {
+        "first_innings_total": 138,
+        "batting_team": "Kings XI Punjab",
+        "bowling_team": "Chennai Super Kings"
+      },
+      {
+        "first_innings_total": 154,
+        "batting_team": "Kolkata Knight Riders",
+        "bowling_team": "Royal Challengers Bangalore"
+      },
+      {
+        "first_innings_total": 145,
+        "batting_team": "Rajasthan Royals",
+        "bowling_team": "Pune Warriors"
+      },
+      {
+        "first_innings_total": 114,
+        "batting_team": "Delhi Daredevils",
+        "bowling_team": "Sunrisers Hyderabad"
+      },
+      {
+        "first_innings_total": 183,
+        "batting_team": "Mumbai Indians",
+        "bowling_team": "Pune Warriors"
+      },
+      {
+        "first_innings_total": 165,
+        "batting_team": "Royal Challengers Bangalore",
+        "bowling_team": "Chennai Super Kings"
+      },
+      {
+        "first_innings_total": 180,
+        "batting_team": "Kolkata Knight Riders",
+        "bowling_team": "Sunrisers Hyderabad"
+      },
+      {
+        "first_innings_total": 124,
+        "batting_team": "Kings XI Punjab",
+        "bowling_team": "Rajasthan Royals"
+      },
+      {
+        "first_innings_total": 159,
+        "batting_team": "Pune Warriors",
+        "bowling_team": "Chennai Super Kings"
+      },
+      {
+        "first_innings_total": 157,
+        "batting_team": "Kings XI Punjab",
+        "bowling_team": "Kolkata Knight Riders"
+      },
+      {
+        "first_innings_total": 152,
+        "batting_team": "Delhi Daredevils",
+        "bowling_team": "Royal Challengers Bangalore"
+      },
+      {
+        "first_innings_total": 119,
+        "batting_team": "Sunrisers Hyderabad",
+        "bowling_team": "Pune Warriors"
+      },
+      {
+        "first_innings_total": 179,
+        "batting_team": "Rajasthan Royals",
+        "bowling_team": "Mumbai Indians"
+      },
+      {
+        "first_innings_total": 169,
+        "batting_team": "Chennai Super Kings",
+        "bowling_team": "Delhi Daredevils"
+      },
+      {
+        "first_innings_total": 123,
+        "batting_team": "Kings XI Punjab",
+        "bowling_team": "Sunrisers Hyderabad"
+      },
+      {
+        "first_innings_total": 119,
+        "batting_team": "Kolkata Knight Riders",
+        "bowling_team": "Chennai Super Kings"
+      },
+      {
+        "first_innings_total": 117,
+        "batting_team": "Rajasthan Royals",
+        "bowling_team": "Royal Challengers Bangalore"
+      },
+      {
+        "first_innings_total": 161,
+        "batting_team": "Mumbai Indians",
+        "bowling_team": "Delhi Daredevils"
+      },
+      {
+        "first_innings_total": 185,
+        "batting_team": "Pune Warriors",
+        "bowling_team": "Kings XI Punjab"
+      },
+      {
+        "first_innings_total": 185,
+        "batting_team": "Rajasthan Royals",
+        "bowling_team": "Chennai Super Kings"
+      },
+      {
+        "first_innings_total": 263,
+        "batting_team": "Royal Challengers Bangalore",
+        "bowling_team": "Pune Warriors"
+      },
+      {
+        "first_innings_total": 171,
+        "batting_team": "Kings XI Punjab",
+        "bowling_team": "Delhi Daredevils"
+      },
+      {
+        "first_innings_total": 159,
+        "batting_team": "Kolkata Knight Riders",
+        "bowling_team": "Mumbai Indians"
+      },
+      {
+        "first_innings_total": 159,
+        "batting_team": "Sunrisers Hyderabad",
+        "bowling_team": "Chennai Super Kings"
+      },
+      {
+        "first_innings_total": 149,
+        "batting_team": "Kings XI Punjab",
+        "bowling_team": "Kolkata Knight Riders"
+      },
+      {
+        "first_innings_total": 144,
+        "batting_team": "Sunrisers Hyderabad",
+        "bowling_team": "Rajasthan Royals"
+      },
+      {
+        "first_innings_total": 194,
+        "batting_team": "Mumbai Indians",
+        "bowling_team": "Royal Challengers Bangalore"
+      },
+      {
+        "first_innings_total": 200,
+        "batting_team": "Chennai Super Kings",
+        "bowling_team": "Kolkata Knight Riders"
+      },
+      {
+        "first_innings_total": 164,
+        "batting_team": "Delhi Daredevils",
+        "bowling_team": "Pune Warriors"
+      },
+      {
+        "first_innings_total": 171,
+        "batting_team": "Royal Challengers Bangalore",
+        "bowling_team": "Rajasthan Royals"
+      },
+      {
+        "first_innings_total": 174,
+        "batting_team": "Mumbai Indians",
+        "bowling_team": "Kings XI Punjab"
+      },
+      {
+        "first_innings_total": 164,
+        "batting_team": "Chennai Super Kings",
+        "bowling_team": "Pune Warriors"
+      },
+      {
+        "first_innings_total": 129,
+        "batting_team": "Mumbai Indians",
+        "bowling_team": "Sunrisers Hyderabad"
+      },
+      {
+        "first_innings_total": 136,
+        "batting_team": "Kolkata Knight Riders",
+        "bowling_team": "Delhi Daredevils"
+      },
+      {
+        "first_innings_total": 186,
+        "batting_team": "Chennai Super Kings",
+        "bowling_team": "Kings XI Punjab"
+      },
+      {
+        "first_innings_total": 187,
+        "batting_team": "Royal Challengers Bangalore",
+        "bowling_team": "Pune Warriors"
+      },
+      {
+        "first_innings_total": 132,
+        "batting_team": "Rajasthan Royals",
+        "bowling_team": "Kolkata Knight Riders"
+      },
+      {
+        "first_innings_total": 80,
+        "batting_team": "Delhi Daredevils",
+        "bowling_team": "Sunrisers Hyderabad"
+      },
+      {
+        "first_innings_total": 174,
+        "batting_team": "Royal Challengers Bangalore",
+        "bowling_team": "Kings XI Punjab"
+      },
+      {
+        "first_innings_total": 139,
+        "batting_team": "Mumbai Indians",
+        "bowling_team": "Chennai Super Kings"
+      },
+      {
+        "first_innings_total": 178,
+        "batting_team": "Pune Warriors",
+        "bowling_team": "Rajasthan Royals"
+      },
+      {
+        "first_innings_total": 161,
+        "batting_team": "Sunrisers Hyderabad",
+        "bowling_team": "Royal Challengers Bangalore"
+      },
+      {
+        "first_innings_total": 154,
+        "batting_team": "Delhi Daredevils",
+        "bowling_team": "Rajasthan Royals"
+      },
+      {
+        "first_innings_total": 170,
+        "batting_team": "Mumbai Indians",
+        "bowling_team": "Kolkata Knight Riders"
+      },
+      {
+        "first_innings_total": 223,
+        "batting_team": "Chennai Super Kings",
+        "bowling_team": "Sunrisers Hyderabad"
+      },
+      {
+        "first_innings_total": 145,
+        "batting_team": "Kings XI Punjab",
+        "bowling_team": "Rajasthan Royals"
+      },
+      {
+        "first_innings_total": 152,
+        "batting_team": "Kolkata Knight Riders",
+        "bowling_team": "Pune Warriors"
+      },
+      {
+        "first_innings_total": 183,
+        "batting_team": "Royal Challengers Bangalore",
+        "bowling_team": "Delhi Daredevils"
+      },
+      {
+        "first_innings_total": 112,
+        "batting_team": "Pune Warriors",
+        "bowling_team": "Mumbai Indians"
+      },
+      {
+        "first_innings_total": 150,
+        "batting_team": "Sunrisers Hyderabad",
+        "bowling_team": "Kings XI Punjab"
+      },
+      {
+        "first_innings_total": 115,
+        "batting_team": "Royal Challengers Bangalore",
+        "bowling_team": "Kolkata Knight Riders"
+      },
+      {
+        "first_innings_total": 141,
+        "batting_team": "Chennai Super Kings",
+        "bowling_team": "Rajasthan Royals"
+      },
+      {
+        "first_innings_total": 120,
+        "batting_team": "Delhi Daredevils",
+        "bowling_team": "Kings XI Punjab"
+      },
+      {
+        "first_innings_total": 178,
+        "batting_team": "Sunrisers Hyderabad",
+        "bowling_team": "Mumbai Indians"
+      },
+      {
+        "first_innings_total": 170,
+        "batting_team": "Pune Warriors",
+        "bowling_team": "Kolkata Knight Riders"
+      },
+      {
+        "first_innings_total": 168,
+        "batting_team": "Chennai Super Kings",
+        "bowling_team": "Delhi Daredevils"
+      },
+      {
+        "first_innings_total": 166,
+        "batting_team": "Mumbai Indians",
+        "bowling_team": "Rajasthan Royals"
+      },
+      {
+        "first_innings_total": 190,
+        "batting_team": "Royal Challengers Bangalore",
+        "bowling_team": "Kings XI Punjab"
+      },
+      {
+        "first_innings_total": 136,
+        "batting_team": "Sunrisers Hyderabad",
+        "bowling_team": "Rajasthan Royals"
+      },
+      {
+        "first_innings_total": 183,
+        "batting_team": "Kings XI Punjab",
+        "bowling_team": "Mumbai Indians"
+      },
+      {
+        "first_innings_total": 172,
+        "batting_team": "Pune Warriors",
+        "bowling_team": "Delhi Daredevils"
+      },
+      {
+        "first_innings_total": 106,
+        "batting_team": "Royal Challengers Bangalore",
+        "bowling_team": "Chennai Super Kings"
+      },
+      {
+        "first_innings_total": 130,
+        "batting_team": "Kolkata Knight Riders",
+        "bowling_team": "Sunrisers Hyderabad"
+      },
+      {
+        "first_innings_total": 192,
+        "batting_team": "Chennai Super Kings",
+        "bowling_team": "Mumbai Indians"
+      },
+      {
+        "first_innings_total": 132,
+        "batting_team": "Sunrisers Hyderabad",
+        "bowling_team": "Rajasthan Royals"
+      },
+      {
+        "first_innings_total": 165,
+        "batting_team": "Rajasthan Royals",
+        "bowling_team": "Mumbai Indians"
+      },
+      {
+        "first_innings_total": 148,
+        "batting_team": "Mumbai Indians",
+        "bowling_team": "Chennai Super Kings"
+      },
+      {
+        "first_innings_total": 163,
+        "batting_team": "Kolkata Knight Riders",
+        "bowling_team": "Mumbai Indians"
+      },
+      {
+        "first_innings_total": 145,
+        "batting_team": "Delhi Daredevils",
+        "bowling_team": "Royal Challengers Bangalore"
+      },
+      {
+        "first_innings_total": 205,
+        "batting_team": "Chennai Super Kings",
+        "bowling_team": "Kings XI Punjab"
+      },
+      {
+        "first_innings_total": 133,
+        "batting_team": "Sunrisers Hyderabad",
+        "bowling_team": "Rajasthan Royals"
+      },
+      {
+        "first_innings_total": 115,
+        "batting_team": "Mumbai Indians",
+        "bowling_team": "Royal Challengers Bangalore"
+      },
+      {
+        "first_innings_total": 166,
+        "batting_team": "Kolkata Knight Riders",
+        "bowling_team": "Delhi Daredevils"
+      },
+      {
+        "first_innings_total": 191,
+        "batting_team": "Rajasthan Royals",
+        "bowling_team": "Kings XI Punjab"
+      },
+      {
+        "first_innings_total": 177,
+        "batting_team": "Chennai Super Kings",
+        "bowling_team": "Delhi Daredevils"
+      },
+      {
+        "first_innings_total": 193,
+        "batting_team": "Kings XI Punjab",
+        "bowling_team": "Sunrisers Hyderabad"
+      },
+      {
+        "first_innings_total": 140,
+        "batting_team": "Chennai Super Kings",
+        "bowling_team": "Rajasthan Royals"
+      },
+      {
+        "first_innings_total": 150,
+        "batting_team": "Kolkata Knight Riders",
+        "bowling_team": "Royal Challengers Bangalore"
+      },
+      {
+        "first_innings_total": 184,
+        "batting_team": "Sunrisers Hyderabad",
+        "bowling_team": "Delhi Daredevils"
+      },
+      {
+        "first_innings_total": 141,
+        "batting_team": "Mumbai Indians",
+        "bowling_team": "Chennai Super Kings"
+      },
+      {
+        "first_innings_total": 70,
+        "batting_team": "Royal Challengers Bangalore",
+        "bowling_team": "Rajasthan Royals"
+      },
+      {
+        "first_innings_total": 132,
+        "batting_team": "Kings XI Punjab",
+        "bowling_team": "Kolkata Knight Riders"
+      },
+      {
+        "first_innings_total": 125,
+        "batting_team": "Mumbai Indians",
+        "bowling_team": "Delhi Daredevils"
+      },
+      {
+        "first_innings_total": 145,
+        "batting_team": "Sunrisers Hyderabad",
+        "bowling_team": "Chennai Super Kings"
+      },
+      {
+        "first_innings_total": 124,
+        "batting_team": "Royal Challengers Bangalore",
+        "bowling_team": "Kings XI Punjab"
+      },
+      {
+        "first_innings_total": 152,
+        "batting_team": "Rajasthan Royals",
+        "bowling_team": "Kolkata Knight Riders"
+      },
+      {
+        "first_innings_total": 172,
+        "batting_team": "Sunrisers Hyderabad",
+        "bowling_team": "Mumbai Indians"
+      },
+      {
+        "first_innings_total": 148,
+        "batting_team": "Chennai Super Kings",
+        "bowling_team": "Kolkata Knight Riders"
+      },
+      {
+        "first_innings_total": 168,
+        "batting_team": "Kings XI Punjab",
+        "bowling_team": "Mumbai Indians"
+      },
+      {
+        "first_innings_total": 152,
+        "batting_team": "Delhi Daredevils",
+        "bowling_team": "Rajasthan Royals"
+      },
+      {
+        "first_innings_total": 155,
+        "batting_team": "Sunrisers Hyderabad",
+        "bowling_team": "Royal Challengers Bangalore"
+      },
+      {
+        "first_innings_total": 170,
+        "batting_team": "Rajasthan Royals",
+        "bowling_team": "Kolkata Knight Riders"
+      },
+      {
+        "first_innings_total": 178,
+        "batting_team": "Delhi Daredevils",
+        "bowling_team": "Chennai Super Kings"
+      },
+      {
+        "first_innings_total": 187,
+        "batting_team": "Mumbai Indians",
+        "bowling_team": "Royal Challengers Bangalore"
+      },
+      {
+        "first_innings_total": 160,
+        "batting_team": "Delhi Daredevils",
+        "bowling_team": "Kolkata Knight Riders"
+      },
+      {
+        "first_innings_total": 231,
+        "batting_team": "Kings XI Punjab",
+        "bowling_team": "Chennai Super Kings"
+      },
+      {
+        "first_innings_total": 134,
+        "batting_team": "Sunrisers Hyderabad",
+        "bowling_team": "Rajasthan Royals"
+      },
+      {
+        "first_innings_total": 198,
+        "batting_team": "Kings XI Punjab",
+        "bowling_team": "Royal Challengers Bangalore"
+      },
+      {
+        "first_innings_total": 143,
+        "batting_team": "Delhi Daredevils",
+        "bowling_team": "Sunrisers Hyderabad"
+      },
+      {
+        "first_innings_total": 157,
+        "batting_team": "Mumbai Indians",
+        "bowling_team": "Chennai Super Kings"
+      },
+      {
+        "first_innings_total": 149,
+        "batting_team": "Kings XI Punjab",
+        "bowling_team": "Kolkata Knight Riders"
+      },
+      {
+        "first_innings_total": 190,
+        "batting_team": "Royal Challengers Bangalore",
+        "bowling_team": "Rajasthan Royals"
+      },
+      {
+        "first_innings_total": 157,
+        "batting_team": "Sunrisers Hyderabad",
+        "bowling_team": "Mumbai Indians"
+      },
+      {
+        "first_innings_total": 148,
+        "batting_team": "Rajasthan Royals",
+        "bowling_team": "Chennai Super Kings"
+      },
+      {
+        "first_innings_total": 186,
+        "batting_team": "Royal Challengers Bangalore",
+        "bowling_team": "Delhi Daredevils"
+      },
+      {
+        "first_innings_total": 205,
+        "batting_team": "Sunrisers Hyderabad",
+        "bowling_team": "Kings XI Punjab"
+      },
+      {
+        "first_innings_total": 141,
+        "batting_team": "Mumbai Indians",
+        "bowling_team": "Kolkata Knight Riders"
+      },
+      {
+        "first_innings_total": 201,
+        "batting_team": "Rajasthan Royals",
+        "bowling_team": "Delhi Daredevils"
+      },
+      {
+        "first_innings_total": 138,
+        "batting_team": "Chennai Super Kings",
+        "bowling_team": "Royal Challengers Bangalore"
+      },
+      {
+        "first_innings_total": 142,
+        "batting_team": "Sunrisers Hyderabad",
+        "bowling_team": "Kolkata Knight Riders"
+      },
+      {
+        "first_innings_total": 178,
+        "batting_team": "Mumbai Indians",
+        "bowling_team": "Rajasthan Royals"
+      },
+      {
+        "first_innings_total": 164,
+        "batting_team": "Delhi Daredevils",
+        "bowling_team": "Kings XI Punjab"
+      },
+      {
+        "first_innings_total": 160,
+        "batting_team": "Royal Challengers Bangalore",
+        "bowling_team": "Sunrisers Hyderabad"
+      },
+      {
+        "first_innings_total": 154,
+        "batting_team": "Chennai Super Kings",
+        "bowling_team": "Kolkata Knight Riders"
+      },
+      {
+        "first_innings_total": 156,
+        "batting_team": "Kings XI Punjab",
+        "bowling_team": "Mumbai Indians"
+      },
+      {
+        "first_innings_total": 195,
+        "batting_team": "Kolkata Knight Riders",
+        "bowling_team": "Royal Challengers Bangalore"
+      },
+      {
+        "first_innings_total": 185,
+        "batting_team": "Chennai Super Kings",
+        "bowling_team": "Sunrisers Hyderabad"
+      },
+      {
+        "first_innings_total": 173,
+        "batting_team": "Mumbai Indians",
+        "bowling_team": "Delhi Daredevils"
+      },
+      {
+        "first_innings_total": 179,
+        "batting_team": "Kings XI Punjab",
+        "bowling_team": "Rajasthan Royals"
+      },
+      {
+        "first_innings_total": 154,
+        "batting_team": "Royal Challengers Bangalore",
+        "bowling_team": "Chennai Super Kings"
+      },
+      {
+        "first_innings_total": 160,
+        "batting_team": "Sunrisers Hyderabad",
+        "bowling_team": "Kolkata Knight Riders"
+      },
+      {
+        "first_innings_total": 115,
+        "batting_team": "Delhi Daredevils",
+        "bowling_team": "Kings XI Punjab"
+      },
+      {
+        "first_innings_total": 189,
+        "batting_team": "Rajasthan Royals",
+        "bowling_team": "Mumbai Indians"
+      },
+      {
+        "first_innings_total": 163,
+        "batting_team": "Kolkata Knight Riders",
+        "bowling_team": "Kings XI Punjab"
+      },
+      {
+        "first_innings_total": 173,
+        "batting_team": "Mumbai Indians",
+        "bowling_team": "Chennai Super Kings"
+      },
+      {
+        "first_innings_total": 226,
+        "batting_team": "Kings XI Punjab",
+        "bowling_team": "Chennai Super Kings"
+      },
+      {
+        "first_innings_total": 199,
+        "batting_team": "Kings XI Punjab",
+        "bowling_team": "Kolkata Knight Riders"
+      },
+      {
+        "first_innings_total": 168,
+        "batting_team": "Mumbai Indians",
+        "bowling_team": "Kolkata Knight Riders"
+      },
+      {
+        "first_innings_total": 150,
+        "batting_team": "Chennai Super Kings",
+        "bowling_team": "Delhi Daredevils"
+      },
+      {
+        "first_innings_total": 162,
+        "batting_team": "Rajasthan Royals",
+        "bowling_team": "Kings XI Punjab"
+      },
+      {
+        "first_innings_total": 209,
+        "batting_team": "Chennai Super Kings",
+        "bowling_team": "Sunrisers Hyderabad"
+      },
+      {
+        "first_innings_total": 177,
+        "batting_team": "Kolkata Knight Riders",
+        "bowling_team": "Royal Challengers Bangalore"
+      },
+      {
+        "first_innings_total": 184,
+        "batting_team": "Delhi Daredevils",
+        "bowling_team": "Rajasthan Royals"
+      },
+      {
+        "first_innings_total": 177,
+        "batting_team": "Kings XI Punjab",
+        "bowling_team": "Mumbai Indians"
+      },
+      {
+        "first_innings_total": 166,
+        "batting_team": "Royal Challengers Bangalore",
+        "bowling_team": "Sunrisers Hyderabad"
+      },
+      {
+        "first_innings_total": 164,
+        "batting_team": "Mumbai Indians",
+        "bowling_team": "Rajasthan Royals"
+      },
+      {
+        "first_innings_total": 165,
+        "batting_team": "Chennai Super Kings",
+        "bowling_team": "Kolkata Knight Riders"
+      },
+      {
+        "first_innings_total": 165,
+        "batting_team": "Kings XI Punjab",
+        "bowling_team": "Delhi Daredevils"
+      },
+      {
+        "first_innings_total": 127,
+        "batting_team": "Sunrisers Hyderabad",
+        "bowling_team": "Rajasthan Royals"
+      },
+      {
+        "first_innings_total": 183,
+        "batting_team": "Mumbai Indians",
+        "bowling_team": "Chennai Super Kings"
+      },
+      {
+        "first_innings_total": 167,
+        "batting_team": "Delhi Daredevils",
+        "bowling_team": "Sunrisers Hyderabad"
+      },
+      {
+        "first_innings_total": 155,
+        "batting_team": "Kings XI Punjab",
+        "bowling_team": "Kolkata Knight Riders"
+      },
+      {
+        "first_innings_total": 156,
+        "batting_team": "Chennai Super Kings",
+        "bowling_team": "Rajasthan Royals"
+      },
+      {
+        "first_innings_total": 209,
+        "batting_team": "Mumbai Indians",
+        "bowling_team": "Royal Challengers Bangalore"
+      },
+      {
+        "first_innings_total": 146,
+        "batting_team": "Delhi Daredevils",
+        "bowling_team": "Kolkata Knight Riders"
+      },
+      {
+        "first_innings_total": 191,
+        "batting_team": "Rajasthan Royals",
+        "bowling_team": "Kings XI Punjab"
+      },
+      {
+        "first_innings_total": 176,
+        "batting_team": "Sunrisers Hyderabad",
+        "bowling_team": "Kolkata Knight Riders"
+      },
+      {
+        "first_innings_total": 181,
+        "batting_team": "Chennai Super Kings",
+        "bowling_team": "Royal Challengers Bangalore"
+      },
+      {
+        "first_innings_total": 190,
+        "batting_team": "Delhi Daredevils",
+        "bowling_team": "Mumbai Indians"
+      },
+      {
+        "first_innings_total": 130,
+        "batting_team": "Rajasthan Royals",
+        "bowling_team": "Royal Challengers Bangalore"
+      },
+      {
+        "first_innings_total": 157,
+        "batting_team": "Mumbai Indians",
+        "bowling_team": "Sunrisers Hyderabad"
+      },
+      {
+        "first_innings_total": 192,
+        "batting_team": "Chennai Super Kings",
+        "bowling_team": "Kings XI Punjab"
+      },
+      {
+        "first_innings_total": 95,
+        "batting_team": "Delhi Daredevils",
+        "bowling_team": "Royal Challengers Bangalore"
+      },
+      {
+        "first_innings_total": 150,
+        "batting_team": "Sunrisers Hyderabad",
+        "bowling_team": "Kings XI Punjab"
+      },
+      {
+        "first_innings_total": 171,
+        "batting_team": "Kolkata Knight Riders",
+        "bowling_team": "Delhi Daredevils"
+      },
+      {
+        "first_innings_total": 200,
+        "batting_team": "Royal Challengers Bangalore",
+        "bowling_team": "Rajasthan Royals"
+      },
+      {
+        "first_innings_total": 134,
+        "batting_team": "Chennai Super Kings",
+        "bowling_team": "Kolkata Knight Riders"
+      },
+      {
+        "first_innings_total": 118,
+        "batting_team": "Kings XI Punjab",
+        "bowling_team": "Delhi Daredevils"
+      },
+      {
+        "first_innings_total": 187,
+        "batting_team": "Mumbai Indians",
+        "bowling_team": "Rajasthan Royals"
+      },
+      {
+        "first_innings_total": 111,
+        "batting_team": "Kolkata Knight Riders",
+        "bowling_team": "Royal Challengers Bangalore"
+      },
+      {
+        "first_innings_total": 192,
+        "batting_team": "Sunrisers Hyderabad",
+        "bowling_team": "Chennai Super Kings"
+      },
+      {
+        "first_innings_total": 172,
+        "batting_team": "Mumbai Indians",
+        "bowling_team": "Kings XI Punjab"
+      },
+      {
+        "first_innings_total": 189,
+        "batting_team": "Rajasthan Royals",
+        "bowling_team": "Delhi Daredevils"
+      },
+      {
+        "first_innings_total": 148,
+        "batting_team": "Chennai Super Kings",
+        "bowling_team": "Royal Challengers Bangalore"
+      },
+      {
+        "first_innings_total": 167,
+        "batting_team": "Kolkata Knight Riders",
+        "bowling_team": "Sunrisers Hyderabad"
+      },
+      {
+        "first_innings_total": 152,
+        "batting_team": "Delhi Daredevils",
+        "bowling_team": "Mumbai Indians"
+      },
+      {
+        "first_innings_total": 226,
+        "batting_team": "Royal Challengers Bangalore",
+        "bowling_team": "Kings XI Punjab"
+      },
+      {
+        "first_innings_total": 201,
+        "batting_team": "Sunrisers Hyderabad",
+        "bowling_team": "Rajasthan Royals"
+      },
+      {
+        "first_innings_total": 158,
+        "batting_team": "Chennai Super Kings",
+        "bowling_team": "Mumbai Indians"
+      },
+      {
+        "first_innings_total": 183,
+        "batting_team": "Kings XI Punjab",
+        "bowling_team": "Kolkata Knight Riders"
+      },
+      {
+        "first_innings_total": 163,
+        "batting_team": "Sunrisers Hyderabad",
+        "bowling_team": "Delhi Daredevils"
+      },
+      {
+        "first_innings_total": 235,
+        "batting_team": "Royal Challengers Bangalore",
+        "bowling_team": "Mumbai Indians"
+      },
+      {
+        "first_innings_total": 157,
+        "batting_team": "Chennai Super Kings",
+        "bowling_team": "Rajasthan Royals"
+      },
+      {
+        "first_innings_total": 185,
+        "batting_team": "Sunrisers Hyderabad",
+        "bowling_team": "Kings XI Punjab"
+      },
+      {
+        "first_innings_total": 119,
+        "batting_team": "Chennai Super Kings",
+        "bowling_team": "Delhi Daredevils"
+      },
+      {
+        "first_innings_total": 106,
+        "batting_team": "Kings XI Punjab",
+        "bowling_team": "Royal Challengers Bangalore"
+      },
+      {
+        "first_innings_total": 171,
+        "batting_team": "Mumbai Indians",
+        "bowling_team": "Kolkata Knight Riders"
+      },
+      {
+        "first_innings_total": 135,
+        "batting_team": "Sunrisers Hyderabad",
+        "bowling_team": "Royal Challengers Bangalore"
+      },
+      {
+        "first_innings_total": 130,
+        "batting_team": "Kings XI Punjab",
+        "bowling_team": "Chennai Super Kings"
+      },
+      {
+        "first_innings_total": 199,
+        "batting_team": "Rajasthan Royals",
+        "bowling_team": "Kolkata Knight Riders"
+      },
+      {
+        "first_innings_total": 187,
+        "batting_team": "Delhi Daredevils",
+        "bowling_team": "Royal Challengers Bangalore"
+      },
+      {
+        "first_innings_total": 113,
+        "batting_team": "Sunrisers Hyderabad",
+        "bowling_team": "Mumbai Indians"
+      },
+      {
+        "first_innings_total": 187,
+        "batting_team": "Mumbai Indians",
+        "bowling_team": "Chennai Super Kings"
+      },
+      {
+        "first_innings_total": 180,
+        "batting_team": "Royal Challengers Bangalore",
+        "bowling_team": "Rajasthan Royals"
+      },
+      {
+        "first_innings_total": 139,
+        "batting_team": "Royal Challengers Bangalore",
+        "bowling_team": "Chennai Super Kings"
+      },
+      {
+        "first_innings_total": 202,
+        "batting_team": "Mumbai Indians",
+        "bowling_team": "Chennai Super Kings"
+      },
+      {
+        "first_innings_total": 121,
+        "batting_team": "Mumbai Indians",
+        "bowling_team": "Rising Pune Supergiants"
+      },
+      {
+        "first_innings_total": 98,
+        "batting_team": "Delhi Daredevils",
+        "bowling_team": "Kolkata Knight Riders"
+      },
+      {
+        "first_innings_total": 161,
+        "batting_team": "Kings XI Punjab",
+        "bowling_team": "Gujarat Lions"
+      },
+      {
+        "first_innings_total": 227,
+        "batting_team": "Royal Challengers Bangalore",
+        "bowling_team": "Sunrisers Hyderabad"
+      },
+      {
+        "first_innings_total": 187,
+        "batting_team": "Kolkata Knight Riders",
+        "bowling_team": "Mumbai Indians"
+      },
+      {
+        "first_innings_total": 163,
+        "batting_team": "Rising Pune Supergiants",
+        "bowling_team": "Gujarat Lions"
+      },
+      {
+        "first_innings_total": 111,
+        "batting_team": "Kings XI Punjab",
+        "bowling_team": "Delhi Daredevils"
+      },
+      {
+        "first_innings_total": 142,
+        "batting_team": "Sunrisers Hyderabad",
+        "bowling_team": "Kolkata Knight Riders"
+      },
+      {
+        "first_innings_total": 143,
+        "batting_team": "Mumbai Indians",
+        "bowling_team": "Gujarat Lions"
+      },
+      {
+        "first_innings_total": 152,
+        "batting_team": "Rising Pune Supergiants",
+        "bowling_team": "Kings XI Punjab"
+      },
+      {
+        "first_innings_total": 191,
+        "batting_team": "Royal Challengers Bangalore",
+        "bowling_team": "Delhi Daredevils"
+      },
+      {
+        "first_innings_total": 142,
+        "batting_team": "Mumbai Indians",
+        "bowling_team": "Sunrisers Hyderabad"
+      },
+      {
+        "first_innings_total": 138,
+        "batting_team": "Kings XI Punjab",
+        "bowling_team": "Kolkata Knight Riders"
+      },
+      {
+        "first_innings_total": 170,
+        "batting_team": "Royal Challengers Bangalore",
+        "bowling_team": "Mumbai Indians"
+      },
+      {
+        "first_innings_total": 135,
+        "batting_team": "Gujarat Lions",
+        "bowling_team": "Sunrisers Hyderabad"
+      },
+      {
+        "first_innings_total": 185,
+        "batting_team": "Royal Challengers Bangalore",
+        "bowling_team": "Rising Pune Supergiants"
+      },
+      {
+        "first_innings_total": 164,
+        "batting_team": "Delhi Daredevils",
+        "bowling_team": "Mumbai Indians"
+      },
+      {
+        "first_innings_total": 143,
+        "batting_team": "Kings XI Punjab",
+        "bowling_team": "Sunrisers Hyderabad"
+      },
+      {
+        "first_innings_total": 180,
+        "batting_team": "Royal Challengers Bangalore",
+        "bowling_team": "Gujarat Lions"
+      },
+      {
+        "first_innings_total": 160,
+        "batting_team": "Rising Pune Supergiants",
+        "bowling_team": "Kolkata Knight Riders"
+      },
+      {
+        "first_innings_total": 189,
+        "batting_team": "Mumbai Indians",
+        "bowling_team": "Kings XI Punjab"
+      },
+      {
+        "first_innings_total": 118,
+        "batting_team": "Sunrisers Hyderabad",
+        "bowling_team": "Rising Pune Supergiants"
+      },
+      {
+        "first_innings_total": 172,
+        "batting_team": "Gujarat Lions",
+        "bowling_team": "Delhi Daredevils"
+      },
+      {
+        "first_innings_total": 174,
+        "batting_team": "Kolkata Knight Riders",
+        "bowling_team": "Mumbai Indians"
+      },
+      {
+        "first_innings_total": 195,
+        "batting_team": "Rising Pune Supergiants",
+        "bowling_team": "Gujarat Lions"
+      },
+      {
+        "first_innings_total": 186,
+        "batting_team": "Delhi Daredevils",
+        "bowling_team": "Kolkata Knight Riders"
+      },
+      {
+        "first_innings_total": 194,
+        "batting_team": "Sunrisers Hyderabad",
+        "bowling_team": "Royal Challengers Bangalore"
+      },
+      {
+        "first_innings_total": 154,
+        "batting_team": "Kings XI Punjab",
+        "bowling_team": "Gujarat Lions"
+      },
+      {
+        "first_innings_total": 159,
+        "batting_team": "Rising Pune Supergiants",
+        "bowling_team": "Mumbai Indians"
+      },
+      {
+        "first_innings_total": 185,
+        "batting_team": "Royal Challengers Bangalore",
+        "bowling_team": "Kolkata Knight Riders"
+      },
+      {
+        "first_innings_total": 149,
+        "batting_team": "Gujarat Lions",
+        "bowling_team": "Delhi Daredevils"
+      },
+      {
+        "first_innings_total": 164,
+        "batting_team": "Kolkata Knight Riders",
+        "bowling_team": "Kings XI Punjab"
+      },
+      {
+        "first_innings_total": 162,
+        "batting_team": "Delhi Daredevils",
+        "bowling_team": "Rising Pune Supergiants"
+      },
+      {
+        "first_innings_total": 126,
+        "batting_team": "Gujarat Lions",
+        "bowling_team": "Sunrisers Hyderabad"
+      },
+      {
+        "first_innings_total": 191,
+        "batting_team": "Rising Pune Supergiants",
+        "bowling_team": "Royal Challengers Bangalore"
+      },
+      {
+        "first_innings_total": 181,
+        "batting_team": "Kings XI Punjab",
+        "bowling_team": "Delhi Daredevils"
+      },
+      {
+        "first_innings_total": 177,
+        "batting_team": "Sunrisers Hyderabad",
+        "bowling_team": "Mumbai Indians"
+      },
+      {
+        "first_innings_total": 158,
+        "batting_team": "Kolkata Knight Riders",
+        "bowling_team": "Gujarat Lions"
+      },
+      {
+        "first_innings_total": 175,
+        "batting_team": "Royal Challengers Bangalore",
+        "bowling_team": "Kings XI Punjab"
+      },
+      {
+        "first_innings_total": 137,
+        "batting_team": "Sunrisers Hyderabad",
+        "bowling_team": "Rising Pune Supergiants"
+      },
+      {
+        "first_innings_total": 151,
+        "batting_team": "Royal Challengers Bangalore",
+        "bowling_team": "Mumbai Indians"
+      },
+      {
+        "first_innings_total": 146,
+        "batting_team": "Sunrisers Hyderabad",
+        "bowling_team": "Delhi Daredevils"
+      },
+      {
+        "first_innings_total": 124,
+        "batting_team": "Mumbai Indians",
+        "bowling_team": "Kings XI Punjab"
+      },
+      {
+        "first_innings_total": 248,
+        "batting_team": "Royal Challengers Bangalore",
+        "bowling_team": "Gujarat Lions"
+      },
+      {
+        "first_innings_total": 103,
+        "batting_team": "Rising Pune Supergiants",
+        "bowling_team": "Kolkata Knight Riders"
+      },
+      {
+        "first_innings_total": 179,
+        "batting_team": "Kings XI Punjab",
+        "bowling_team": "Sunrisers Hyderabad"
+      },
+      {
+        "first_innings_total": 206,
+        "batting_team": "Mumbai Indians",
+        "bowling_team": "Delhi Daredevils"
+      },
+      {
+        "first_innings_total": 183,
+        "batting_team": "Kolkata Knight Riders",
+        "bowling_team": "Royal Challengers Bangalore"
+      },
+      {
+        "first_innings_total": 121,
+        "batting_team": "Delhi Daredevils",
+        "bowling_team": "Rising Pune Supergiants"
+      },
+      {
+        "first_innings_total": 211,
+        "batting_team": "Royal Challengers Bangalore",
+        "bowling_team": "Kings XI Punjab"
+      },
+      {
+        "first_innings_total": 124,
+        "batting_team": "Kolkata Knight Riders",
+        "bowling_team": "Gujarat Lions"
+      },
+      {
+        "first_innings_total": 158,
+        "batting_team": "Sunrisers Hyderabad",
+        "bowling_team": "Delhi Daredevils"
+      },
+      {
+        "first_innings_total": 172,
+        "batting_team": "Kings XI Punjab",
+        "bowling_team": "Rising Pune Supergiants"
+      },
+      {
+        "first_innings_total": 172,
+        "batting_team": "Mumbai Indians",
+        "bowling_team": "Gujarat Lions"
+      },
+      {
+        "first_innings_total": 171,
+        "batting_team": "Kolkata Knight Riders",
+        "bowling_team": "Sunrisers Hyderabad"
+      },
+      {
+        "first_innings_total": 138,
+        "batting_team": "Delhi Daredevils",
+        "bowling_team": "Royal Challengers Bangalore"
+      },
+      {
+        "first_innings_total": 158,
+        "batting_team": "Gujarat Lions",
+        "bowling_team": "Royal Challengers Bangalore"
+      },
+      {
+        "first_innings_total": 162,
+        "batting_team": "Sunrisers Hyderabad",
+        "bowling_team": "Kolkata Knight Riders"
+      },
+      {
+        "first_innings_total": 162,
+        "batting_team": "Gujarat Lions",
+        "bowling_team": "Sunrisers Hyderabad"
+      },
+      {
+        "first_innings_total": 208,
+        "batting_team": "Sunrisers Hyderabad",
+        "bowling_team": "Royal Challengers Bangalore"
+      },
+      {
+        "first_innings_total": 207,
+        "batting_team": "Sunrisers Hyderabad",
+        "bowling_team": "Royal Challengers Bangalore"
+      },
+      {
+        "first_innings_total": 184,
+        "batting_team": "Mumbai Indians",
+        "bowling_team": "Rising Pune Supergiant"
+      },
+      {
+        "first_innings_total": 183,
+        "batting_team": "Gujarat Lions",
+        "bowling_team": "Kolkata Knight Riders"
+      },
+      {
+        "first_innings_total": 163,
+        "batting_team": "Rising Pune Supergiant",
+        "bowling_team": "Kings XI Punjab"
+      },
+      {
+        "first_innings_total": 157,
+        "batting_team": "Royal Challengers Bangalore",
+        "bowling_team": "Delhi Daredevils"
+      },
+      {
+        "first_innings_total": 135,
+        "batting_team": "Gujarat Lions",
+        "bowling_team": "Sunrisers Hyderabad"
+      },
+      {
+        "first_innings_total": 178,
+        "batting_team": "Kolkata Knight Riders",
+        "bowling_team": "Mumbai Indians"
+      },
+      {
+        "first_innings_total": 148,
+        "batting_team": "Royal Challengers Bangalore",
+        "bowling_team": "Kings XI Punjab"
+      },
+      {
+        "first_innings_total": 205,
+        "batting_team": "Delhi Daredevils",
+        "bowling_team": "Rising Pune Supergiant"
+      },
+      {
+        "first_innings_total": 158,
+        "batting_team": "Sunrisers Hyderabad",
+        "bowling_team": "Mumbai Indians"
+      },
+      {
+        "first_innings_total": 170,
+        "batting_team": "Kings XI Punjab",
+        "bowling_team": "Kolkata Knight Riders"
+      },
+      {
+        "first_innings_total": 142,
+        "batting_team": "Royal Challengers Bangalore",
+        "bowling_team": "Mumbai Indians"
+      },
+      {
+        "first_innings_total": 171,
+        "batting_team": "Rising Pune Supergiant",
+        "bowling_team": "Gujarat Lions"
+      },
+      {
+        "first_innings_total": 172,
+        "batting_team": "Kolkata Knight Riders",
+        "bowling_team": "Sunrisers Hyderabad"
+      },
+      {
+        "first_innings_total": 188,
+        "batting_team": "Delhi Daredevils",
+        "bowling_team": "Kings XI Punjab"
+      },
+      {
+        "first_innings_total": 176,
+        "batting_team": "Gujarat Lions",
+        "bowling_team": "Mumbai Indians"
+      },
+      {
+        "first_innings_total": 161,
+        "batting_team": "Rising Pune Supergiant",
+        "bowling_team": "Royal Challengers Bangalore"
+      },
+      {
+        "first_innings_total": 168,
+        "batting_team": "Delhi Daredevils",
+        "bowling_team": "Kolkata Knight Riders"
+      },
+      {
+        "first_innings_total": 159,
+        "batting_team": "Sunrisers Hyderabad",
+        "bowling_team": "Kings XI Punjab"
+      },
+      {
+        "first_innings_total": 213,
+        "batting_team": "Royal Challengers Bangalore",
+        "bowling_team": "Gujarat Lions"
+      },
+      {
+        "first_innings_total": 191,
+        "batting_team": "Sunrisers Hyderabad",
+        "bowling_team": "Delhi Daredevils"
+      },
+      {
+        "first_innings_total": 198,
+        "batting_team": "Kings XI Punjab",
+        "bowling_team": "Mumbai Indians"
+      },
+      {
+        "first_innings_total": 187,
+        "batting_team": "Kolkata Knight Riders",
+        "bowling_team": "Gujarat Lions"
+      },
+      {
+        "first_innings_total": 142,
+        "batting_team": "Mumbai Indians",
+        "bowling_team": "Delhi Daredevils"
+      },
+      {
+        "first_innings_total": 176,
+        "batting_team": "Sunrisers Hyderabad",
+        "bowling_team": "Rising Pune Supergiant"
+      },
+      {
+        "first_innings_total": 188,
+        "batting_team": "Kings XI Punjab",
+        "bowling_team": "Gujarat Lions"
+      },
+      {
+        "first_innings_total": 131,
+        "batting_team": "Kolkata Knight Riders",
+        "bowling_team": "Royal Challengers Bangalore"
+      },
+      {
+        "first_innings_total": 160,
+        "batting_team": "Rising Pune Supergiant",
+        "bowling_team": "Mumbai Indians"
+      },
+      {
+        "first_innings_total": 182,
+        "batting_team": "Rising Pune Supergiant",
+        "bowling_team": "Kolkata Knight Riders"
+      },
+      {
+        "first_innings_total": 134,
+        "batting_team": "Royal Challengers Bangalore",
+        "bowling_team": "Gujarat Lions"
+      },
+      {
+        "first_innings_total": 160,
+        "batting_team": "Delhi Daredevils",
+        "bowling_team": "Kolkata Knight Riders"
+      },
+      {
+        "first_innings_total": 207,
+        "batting_team": "Sunrisers Hyderabad",
+        "bowling_team": "Kings XI Punjab"
+      },
+      {
+        "first_innings_total": 157,
+        "batting_team": "Rising Pune Supergiant",
+        "bowling_team": "Royal Challengers Bangalore"
+      },
+      {
+        "first_innings_total": 153,
+        "batting_team": "Gujarat Lions",
+        "bowling_team": "Mumbai Indians"
+      },
+      {
+        "first_innings_total": 67,
+        "batting_team": "Delhi Daredevils",
+        "bowling_team": "Kings XI Punjab"
+      },
+      {
+        "first_innings_total": 209,
+        "batting_team": "Sunrisers Hyderabad",
+        "bowling_team": "Kolkata Knight Riders"
+      },
+      {
+        "first_innings_total": 162,
+        "batting_team": "Royal Challengers Bangalore",
+        "bowling_team": "Mumbai Indians"
+      },
+      {
+        "first_innings_total": 161,
+        "batting_team": "Gujarat Lions",
+        "bowling_team": "Rising Pune Supergiant"
+      },
+      {
+        "first_innings_total": 185,
+        "batting_team": "Sunrisers Hyderabad",
+        "bowling_team": "Delhi Daredevils"
+      },
+      {
+        "first_innings_total": 155,
+        "batting_team": "Kolkata Knight Riders",
+        "bowling_team": "Rising Pune Supergiant"
+      },
+      {
+        "first_innings_total": 208,
+        "batting_team": "Gujarat Lions",
+        "bowling_team": "Delhi Daredevils"
+      },
+      {
+        "first_innings_total": 138,
+        "batting_team": "Kings XI Punjab",
+        "bowling_team": "Royal Challengers Bangalore"
+      },
+      {
+        "first_innings_total": 148,
+        "batting_team": "Rising Pune Supergiant",
+        "bowling_team": "Sunrisers Hyderabad"
+      },
+      {
+        "first_innings_total": 212,
+        "batting_team": "Mumbai Indians",
+        "bowling_team": "Delhi Daredevils"
+      },
+      {
+        "first_innings_total": 158,
+        "batting_team": "Royal Challengers Bangalore",
+        "bowling_team": "Kolkata Knight Riders"
+      },
+      {
+        "first_innings_total": 189,
+        "batting_team": "Kings XI Punjab",
+        "bowling_team": "Gujarat Lions"
+      },
+      {
+        "first_innings_total": 138,
+        "batting_team": "Mumbai Indians",
+        "bowling_team": "Sunrisers Hyderabad"
+      },
+      {
+        "first_innings_total": 167,
+        "batting_team": "Kings XI Punjab",
+        "bowling_team": "Kolkata Knight Riders"
+      },
+      {
+        "first_innings_total": 195,
+        "batting_team": "Gujarat Lions",
+        "bowling_team": "Delhi Daredevils"
+      },
+      {
+        "first_innings_total": 230,
+        "batting_team": "Kings XI Punjab",
+        "bowling_team": "Mumbai Indians"
+      },
+      {
+        "first_innings_total": 168,
+        "batting_team": "Delhi Daredevils",
+        "bowling_team": "Rising Pune Supergiant"
+      },
+      {
+        "first_innings_total": 154,
+        "batting_team": "Gujarat Lions",
+        "bowling_team": "Sunrisers Hyderabad"
+      },
+      {
+        "first_innings_total": 173,
+        "batting_team": "Mumbai Indians",
+        "bowling_team": "Kolkata Knight Riders"
+      },
+      {
+        "first_innings_total": 73,
+        "batting_team": "Kings XI Punjab",
+        "bowling_team": "Rising Pune Supergiant"
+      },
+      {
+        "first_innings_total": 161,
+        "batting_team": "Royal Challengers Bangalore",
+        "bowling_team": "Delhi Daredevils"
+      },
+      {
+        "first_innings_total": 162,
+        "batting_team": "Rising Pune Supergiant",
+        "bowling_team": "Mumbai Indians"
+      },
+      {
+        "first_innings_total": 128,
+        "batting_team": "Sunrisers Hyderabad",
+        "bowling_team": "Kolkata Knight Riders"
+      },
+      {
+        "first_innings_total": 107,
+        "batting_team": "Kolkata Knight Riders",
+        "bowling_team": "Mumbai Indians"
+      },
+      {
+        "first_innings_total": 129,
+        "batting_team": "Mumbai Indians",
+        "bowling_team": "Rising Pune Supergiant"
+      },
+      {
+        "first_innings_total": 165,
+        "batting_team": "Mumbai Indians",
+        "bowling_team": "Chennai Super Kings"
+      },
+      {
+        "first_innings_total": 166,
+        "batting_team": "Delhi Daredevils",
+        "bowling_team": "Kings XI Punjab"
+      },
+      {
+        "first_innings_total": 176,
+        "batting_team": "Royal Challengers Bangalore",
+        "bowling_team": "Kolkata Knight Riders"
+      },
+      {
+        "first_innings_total": 125,
+        "batting_team": "Rajasthan Royals",
+        "bowling_team": "Sunrisers Hyderabad"
+      },
+      {
+        "first_innings_total": 202,
+        "batting_team": "Kolkata Knight Riders",
+        "bowling_team": "Chennai Super Kings"
+      },
+      {
+        "first_innings_total": 153,
+        "batting_team": "Rajasthan Royals",
+        "bowling_team": "Delhi Daredevils"
+      },
+      {
+        "first_innings_total": 147,
+        "batting_team": "Mumbai Indians",
+        "bowling_team": "Sunrisers Hyderabad"
+      },
+      {
+        "first_innings_total": 155,
+        "batting_team": "Kings XI Punjab",
+        "bowling_team": "Royal Challengers Bangalore"
+      },
+      {
+        "first_innings_total": 194,
+        "batting_team": "Mumbai Indians",
+        "bowling_team": "Delhi Daredevils"
+      },
+      {
+        "first_innings_total": 138,
+        "batting_team": "Kolkata Knight Riders",
+        "bowling_team": "Sunrisers Hyderabad"
+      },
+      {
+        "first_innings_total": 217,
+        "batting_team": "Rajasthan Royals",
+        "bowling_team": "Royal Challengers Bangalore"
+      },
+      {
+        "first_innings_total": 197,
+        "batting_team": "Kings XI Punjab",
+        "bowling_team": "Chennai Super Kings"
+      },
+      {
+        "first_innings_total": 200,
+        "batting_team": "Kolkata Knight Riders",
+        "bowling_team": "Delhi Daredevils"
+      },
+      {
+        "first_innings_total": 213,
+        "batting_team": "Mumbai Indians",
+        "bowling_team": "Royal Challengers Bangalore"
+      },
+      {
+        "first_innings_total": 160,
+        "batting_team": "Rajasthan Royals",
+        "bowling_team": "Kolkata Knight Riders"
+      },
+      {
+        "first_innings_total": 193,
+        "batting_team": "Kings XI Punjab",
+        "bowling_team": "Sunrisers Hyderabad"
+      },
+      {
+        "first_innings_total": 204,
+        "batting_team": "Chennai Super Kings",
+        "bowling_team": "Rajasthan Royals"
+      },
+      {
+        "first_innings_total": 191,
+        "batting_team": "Kolkata Knight Riders",
+        "bowling_team": "Kings XI Punjab"
+      },
+      {
+        "first_innings_total": 174,
+        "batting_team": "Delhi Daredevils",
+        "bowling_team": "Royal Challengers Bangalore"
+      },
+      {
+        "first_innings_total": 182,
+        "batting_team": "Chennai Super Kings",
+        "bowling_team": "Sunrisers Hyderabad"
+      },
+      {
+        "first_innings_total": 167,
+        "batting_team": "Mumbai Indians",
+        "bowling_team": "Rajasthan Royals"
+      },
+      {
+        "first_innings_total": 143,
+        "batting_team": "Kings XI Punjab",
+        "bowling_team": "Delhi Daredevils"
+      },
+      {
+        "first_innings_total": 118,
+        "batting_team": "Sunrisers Hyderabad",
+        "bowling_team": "Mumbai Indians"
+      },
+      {
+        "first_innings_total": 205,
+        "batting_team": "Royal Challengers Bangalore",
+        "bowling_team": "Chennai Super Kings"
+      },
+      {
+        "first_innings_total": 132,
+        "batting_team": "Sunrisers Hyderabad",
+        "bowling_team": "Kings XI Punjab"
+      },
+      {
+        "first_innings_total": 219,
+        "batting_team": "Delhi Daredevils",
+        "bowling_team": "Kolkata Knight Riders"
+      },
+      {
+        "first_innings_total": 169,
+        "batting_team": "Chennai Super Kings",
+        "bowling_team": "Mumbai Indians"
+      },
+      {
+        "first_innings_total": 151,
+        "batting_team": "Sunrisers Hyderabad",
+        "bowling_team": "Rajasthan Royals"
+      },
+      {
+        "first_innings_total": 175,
+        "batting_team": "Royal Challengers Bangalore",
+        "bowling_team": "Kolkata Knight Riders"
+      },
+      {
+        "first_innings_total": 211,
+        "batting_team": "Chennai Super Kings",
+        "bowling_team": "Delhi Daredevils"
+      },
+      {
+        "first_innings_total": 167,
+        "batting_team": "Royal Challengers Bangalore",
+        "bowling_team": "Mumbai Indians"
+      },
+      {
+        "first_innings_total": 196,
+        "batting_team": "Delhi Daredevils",
+        "bowling_team": "Rajasthan Royals"
+      },
+      {
+        "first_innings_total": 177,
+        "batting_team": "Chennai Super Kings",
+        "bowling_team": "Kolkata Knight Riders"
+      },
+      {
+        "first_innings_total": 174,
+        "batting_team": "Kings XI Punjab",
+        "bowling_team": "Mumbai Indians"
+      },
+      {
+        "first_innings_total": 127,
+        "batting_team": "Royal Challengers Bangalore",
+        "bowling_team": "Chennai Super Kings"
+      },
+      {
+        "first_innings_total": 163,
+        "batting_team": "Delhi Daredevils",
+        "bowling_team": "Sunrisers Hyderabad"
+      },
+      {
+        "first_innings_total": 181,
+        "batting_team": "Mumbai Indians",
+        "bowling_team": "Kolkata Knight Riders"
+      },
+      {
+        "first_innings_total": 152,
+        "batting_team": "Rajasthan Royals",
+        "bowling_team": "Kings XI Punjab"
+      },
+      {
+        "first_innings_total": 146,
+        "batting_team": "Sunrisers Hyderabad",
+        "bowling_team": "Royal Challengers Bangalore"
+      },
+      {
+        "first_innings_total": 158,
+        "batting_team": "Rajasthan Royals",
+        "bowling_team": "Kings XI Punjab"
+      },
+      {
+        "first_innings_total": 210,
+        "batting_team": "Mumbai Indians",
+        "bowling_team": "Kolkata Knight Riders"
+      },
+      {
+        "first_innings_total": 187,
+        "batting_team": "Delhi Daredevils",
+        "bowling_team": "Sunrisers Hyderabad"
+      },
+      {
+        "first_innings_total": 176,
+        "batting_team": "Chennai Super Kings",
+        "bowling_team": "Rajasthan Royals"
+      },
+      {
+        "first_innings_total": 245,
+        "batting_team": "Kolkata Knight Riders",
+        "bowling_team": "Kings XI Punjab"
+      },
+      {
+        "first_innings_total": 181,
+        "batting_team": "Delhi Daredevils",
+        "bowling_team": "Royal Challengers Bangalore"
+      },
+      {
+        "first_innings_total": 179,
+        "batting_team": "Sunrisers Hyderabad",
+        "bowling_team": "Chennai Super Kings"
+      },
+      {
+        "first_innings_total": 168,
+        "batting_team": "Mumbai Indians",
+        "bowling_team": "Rajasthan Royals"
+      },
+      {
+        "first_innings_total": 88,
+        "batting_team": "Kings XI Punjab",
+        "bowling_team": "Royal Challengers Bangalore"
+      },
+      {
+        "first_innings_total": 142,
+        "batting_team": "Rajasthan Royals",
+        "bowling_team": "Kolkata Knight Riders"
+      },
+      {
+        "first_innings_total": 186,
+        "batting_team": "Mumbai Indians",
+        "bowling_team": "Kings XI Punjab"
+      },
+      {
+        "first_innings_total": 218,
+        "batting_team": "Royal Challengers Bangalore",
+        "bowling_team": "Sunrisers Hyderabad"
+      },
+      {
+        "first_innings_total": 162,
+        "batting_team": "Delhi Daredevils",
+        "bowling_team": "Chennai Super Kings"
+      },
+      {
+        "first_innings_total": 164,
+        "batting_team": "Rajasthan Royals",
+        "bowling_team": "Royal Challengers Bangalore"
+      },
+      {
+        "first_innings_total": 172,
+        "batting_team": "Sunrisers Hyderabad",
+        "bowling_team": "Kolkata Knight Riders"
+      },
+      {
+        "first_innings_total": 174,
+        "batting_team": "Delhi Daredevils",
+        "bowling_team": "Mumbai Indians"
+      },
+      {
+        "first_innings_total": 153,
+        "batting_team": "Kings XI Punjab",
+        "bowling_team": "Chennai Super Kings"
+      },
+      {
+        "first_innings_total": 139,
+        "batting_team": "Sunrisers Hyderabad",
+        "bowling_team": "Chennai Super Kings"
+      },
+      {
+        "first_innings_total": 169,
+        "batting_team": "Kolkata Knight Riders",
+        "bowling_team": "Rajasthan Royals"
+      },
+      {
+        "first_innings_total": 174,
+        "batting_team": "Sunrisers Hyderabad",
+        "bowling_team": "Kolkata Knight Riders"
+      },
+      {
+        "first_innings_total": 178,
+        "batting_team": "Sunrisers Hyderabad",
+        "bowling_team": "Chennai Super Kings"
+      },
+      {
+        "first_innings_total": 70,
+        "batting_team": "Royal Challengers Bangalore",
+        "bowling_team": "Chennai Super Kings"
+      },
+      {
+        "first_innings_total": 181,
+        "batting_team": "Sunrisers Hyderabad",
+        "bowling_team": "Kolkata Knight Riders"
+      },
+      {
+        "first_innings_total": 213,
+        "batting_team": "Delhi Capitals",
+        "bowling_team": "Mumbai Indians"
+      },
+      {
+        "first_innings_total": 184,
+        "batting_team": "Kings XI Punjab",
+        "bowling_team": "Rajasthan Royals"
+      },
+      {
+        "first_innings_total": 147,
+        "batting_team": "Delhi Capitals",
+        "bowling_team": "Chennai Super Kings"
+      },
+      {
+        "first_innings_total": 218,
+        "batting_team": "Kolkata Knight Riders",
+        "bowling_team": "Kings XI Punjab"
+      },
+      {
+        "first_innings_total": 187,
+        "batting_team": "Mumbai Indians",
+        "bowling_team": "Royal Challengers Bangalore"
+      },
+      {
+        "first_innings_total": 198,
+        "batting_team": "Rajasthan Royals",
+        "bowling_team": "Sunrisers Hyderabad"
+      },
+      {
+        "first_innings_total": 176,
+        "batting_team": "Mumbai Indians",
+        "bowling_team": "Kings XI Punjab"
+      },
+      {
+        "first_innings_total": 185,
+        "batting_team": "Kolkata Knight Riders",
+        "bowling_team": "Delhi Capitals"
+      },
+      {
+        "first_innings_total": 231,
+        "batting_team": "Sunrisers Hyderabad",
+        "bowling_team": "Royal Challengers Bangalore"
+      },
+      {
+        "first_innings_total": 175,
+        "batting_team": "Chennai Super Kings",
+        "bowling_team": "Rajasthan Royals"
+      },
+      {
+        "first_innings_total": 166,
+        "batting_team": "Kings XI Punjab",
+        "bowling_team": "Delhi Capitals"
+      },
+      {
+        "first_innings_total": 158,
+        "batting_team": "Royal Challengers Bangalore",
+        "bowling_team": "Rajasthan Royals"
+      },
+      {
+        "first_innings_total": 170,
+        "batting_team": "Mumbai Indians",
+        "bowling_team": "Chennai Super Kings"
+      },
+      {
+        "first_innings_total": 129,
+        "batting_team": "Delhi Capitals",
+        "bowling_team": "Sunrisers Hyderabad"
+      },
+      {
+        "first_innings_total": 205,
+        "batting_team": "Royal Challengers Bangalore",
+        "bowling_team": "Kolkata Knight Riders"
+      },
+      {
+        "first_innings_total": 160,
+        "batting_team": "Chennai Super Kings",
+        "bowling_team": "Kings XI Punjab"
+      },
+      {
+        "first_innings_total": 136,
+        "batting_team": "Mumbai Indians",
+        "bowling_team": "Sunrisers Hyderabad"
+      },
+      {
+        "first_innings_total": 149,
+        "batting_team": "Royal Challengers Bangalore",
+        "bowling_team": "Delhi Capitals"
+      },
+      {
+        "first_innings_total": 139,
+        "batting_team": "Rajasthan Royals",
+        "bowling_team": "Kolkata Knight Riders"
+      },
+      {
+        "first_innings_total": 150,
+        "batting_team": "Sunrisers Hyderabad",
+        "bowling_team": "Kings XI Punjab"
+      },
+      {
+        "first_innings_total": 108,
+        "batting_team": "Kolkata Knight Riders",
+        "bowling_team": "Chennai Super Kings"
+      },
+      {
+        "first_innings_total": 197,
+        "batting_team": "Kings XI Punjab",
+        "bowling_team": "Mumbai Indians"
+      },
+      {
+        "first_innings_total": 151,
+        "batting_team": "Rajasthan Royals",
+        "bowling_team": "Chennai Super Kings"
+      },
+      {
+        "first_innings_total": 178,
+        "batting_team": "Kolkata Knight Riders",
+        "bowling_team": "Delhi Capitals"
+      },
+      {
+        "first_innings_total": 187,
+        "batting_team": "Mumbai Indians",
+        "bowling_team": "Rajasthan Royals"
+      },
+      {
+        "first_innings_total": 173,
+        "batting_team": "Kings XI Punjab",
+        "bowling_team": "Royal Challengers Bangalore"
+      },
+      {
+        "first_innings_total": 161,
+        "batting_team": "Kolkata Knight Riders",
+        "bowling_team": "Chennai Super Kings"
+      },
+      {
+        "first_innings_total": 155,
+        "batting_team": "Delhi Capitals",
+        "bowling_team": "Sunrisers Hyderabad"
+      },
+      {
+        "first_innings_total": 171,
+        "batting_team": "Royal Challengers Bangalore",
+        "bowling_team": "Mumbai Indians"
+      },
+      {
+        "first_innings_total": 182,
+        "batting_team": "Kings XI Punjab",
+        "bowling_team": "Rajasthan Royals"
+      },
+      {
+        "first_innings_total": 132,
+        "batting_team": "Chennai Super Kings",
+        "bowling_team": "Sunrisers Hyderabad"
+      },
+      {
+        "first_innings_total": 168,
+        "batting_team": "Mumbai Indians",
+        "bowling_team": "Delhi Capitals"
+      },
+      {
+        "first_innings_total": 213,
+        "batting_team": "Royal Challengers Bangalore",
+        "bowling_team": "Kolkata Knight Riders"
+      },
+      {
+        "first_innings_total": 161,
+        "batting_team": "Mumbai Indians",
+        "bowling_team": "Rajasthan Royals"
+      },
+      {
+        "first_innings_total": 163,
+        "batting_team": "Kings XI Punjab",
+        "bowling_team": "Delhi Capitals"
+      },
+      {
+        "first_innings_total": 159,
+        "batting_team": "Kolkata Knight Riders",
+        "bowling_team": "Sunrisers Hyderabad"
+      },
+      {
+        "first_innings_total": 161,
+        "batting_team": "Royal Challengers Bangalore",
+        "bowling_team": "Chennai Super Kings"
+      },
+      {
+        "first_innings_total": 191,
+        "batting_team": "Rajasthan Royals",
+        "bowling_team": "Delhi Capitals"
+      },
+      {
+        "first_innings_total": 175,
+        "batting_team": "Sunrisers Hyderabad",
+        "bowling_team": "Chennai Super Kings"
+      },
+      {
+        "first_innings_total": 202,
+        "batting_team": "Royal Challengers Bangalore",
+        "bowling_team": "Kings XI Punjab"
+      },
+      {
+        "first_innings_total": 175,
+        "batting_team": "Kolkata Knight Riders",
+        "bowling_team": "Rajasthan Royals"
+      },
+      {
+        "first_innings_total": 155,
+        "batting_team": "Mumbai Indians",
+        "bowling_team": "Chennai Super Kings"
+      },
+      {
+        "first_innings_total": 160,
+        "batting_team": "Sunrisers Hyderabad",
+        "bowling_team": "Rajasthan Royals"
+      },
+      {
+        "first_innings_total": 187,
+        "batting_team": "Delhi Capitals",
+        "bowling_team": "Royal Challengers Bangalore"
+      },
+      {
+        "first_innings_total": 232,
+        "batting_team": "Kolkata Knight Riders",
+        "bowling_team": "Mumbai Indians"
+      },
+      {
+        "first_innings_total": 212,
+        "batting_team": "Sunrisers Hyderabad",
+        "bowling_team": "Kings XI Punjab"
+      },
+      {
+        "first_innings_total": 62,
+        "batting_team": "Royal Challengers Bangalore",
+        "bowling_team": "Rajasthan Royals"
+      },
+      {
+        "first_innings_total": 179,
+        "batting_team": "Chennai Super Kings",
+        "bowling_team": "Delhi Capitals"
+      },
+      {
+        "first_innings_total": 162,
+        "batting_team": "Mumbai Indians",
+        "bowling_team": "Sunrisers Hyderabad"
+      },
+      {
+        "first_innings_total": 183,
+        "batting_team": "Kings XI Punjab",
+        "bowling_team": "Kolkata Knight Riders"
+      },
+      {
+        "first_innings_total": 115,
+        "batting_team": "Rajasthan Royals",
+        "bowling_team": "Delhi Capitals"
+      },
+      {
+        "first_innings_total": 175,
+        "batting_team": "Sunrisers Hyderabad",
+        "bowling_team": "Royal Challengers Bangalore"
+      },
+      {
+        "first_innings_total": 170,
+        "batting_team": "Chennai Super Kings",
+        "bowling_team": "Kings XI Punjab"
+      },
+      {
+        "first_innings_total": 133,
+        "batting_team": "Kolkata Knight Riders",
+        "bowling_team": "Mumbai Indians"
+      },
+      {
+        "first_innings_total": 131,
+        "batting_team": "Chennai Super Kings",
+        "bowling_team": "Mumbai Indians"
+      },
+      {
+        "first_innings_total": 162,
+        "batting_team": "Sunrisers Hyderabad",
+        "bowling_team": "Delhi Capitals"
+      },
+      {
+        "first_innings_total": 147,
+        "batting_team": "Delhi Capitals",
+        "bowling_team": "Chennai Super Kings"
+      },
+      {
+        "first_innings_total": 149,
+        "batting_team": "Mumbai Indians",
+        "bowling_team": "Chennai Super Kings"
+      },
+      {
+        "first_innings_total": 162,
+        "batting_team": "Mumbai Indians",
+        "bowling_team": "Chennai Super Kings"
+      },
+      {
+        "first_innings_total": 157,
+        "batting_team": "Delhi Capitals",
+        "bowling_team": "Kings XI Punjab"
+      },
+      {
+        "first_innings_total": 84,
+        "batting_team": "Kolkata Knight Riders",
+        "bowling_team": "Royal Challengers Bangalore"
+      },
+      {
+        "first_innings_total": 149,
+        "batting_team": "Mumbai Indians",
+        "bowling_team": "Sunrisers Hyderabad"
+      },
+      {
+        "first_innings_total": 216,
+        "batting_team": "Rajasthan Royals",
+        "bowling_team": "Chennai Super Kings"
+      },
+      {
+        "first_innings_total": 194,
+        "batting_team": "Kolkata Knight Riders",
+        "bowling_team": "Delhi Capitals"
+      },
+      {
+        "first_innings_total": 126,
+        "batting_team": "Kings XI Punjab",
+        "bowling_team": "Sunrisers Hyderabad"
+      },
+      {
+        "first_innings_total": 164,
+        "batting_team": "Royal Challengers Bangalore",
+        "bowling_team": "Mumbai Indians"
+      },
+      {
+        "first_innings_total": 184,
+        "batting_team": "Delhi Capitals",
+        "bowling_team": "Rajasthan Royals"
+      },
+      {
+        "first_innings_total": 167,
+        "batting_team": "Kolkata Knight Riders",
+        "bowling_team": "Chennai Super Kings"
+      },
+      {
+        "first_innings_total": 120,
+        "batting_team": "Royal Challengers Bangalore",
+        "bowling_team": "Sunrisers Hyderabad"
+      },
+      {
+        "first_innings_total": 191,
+        "batting_team": "Mumbai Indians",
+        "bowling_team": "Kings XI Punjab"
+      },
+      {
+        "first_innings_total": 174,
+        "batting_team": "Kolkata Knight Riders",
+        "bowling_team": "Rajasthan Royals"
+      },
+      {
+        "first_innings_total": 152,
+        "batting_team": "Royal Challengers Bangalore",
+        "bowling_team": "Delhi Capitals"
+      },
+      {
+        "first_innings_total": 153,
+        "batting_team": "Kings XI Punjab",
+        "bowling_team": "Chennai Super Kings"
+      },
+      {
+        "first_innings_total": 158,
+        "batting_team": "Sunrisers Hyderabad",
+        "bowling_team": "Rajasthan Royals"
+      },
+      {
+        "first_innings_total": 195,
+        "batting_team": "Mumbai Indians",
+        "bowling_team": "Kolkata Knight Riders"
+      },
+      {
+        "first_innings_total": 179,
+        "batting_team": "Chennai Super Kings",
+        "bowling_team": "Delhi Capitals"
+      },
+      {
+        "first_innings_total": 206,
+        "batting_team": "Kings XI Punjab",
+        "bowling_team": "Royal Challengers Bangalore"
+      },
+      {
+        "first_innings_total": 193,
+        "batting_team": "Mumbai Indians",
+        "bowling_team": "Rajasthan Royals"
+      },
+      {
+        "first_innings_total": 163,
+        "batting_team": "Kolkata Knight Riders",
+        "bowling_team": "Sunrisers Hyderabad"
+      },
+      {
+        "first_innings_total": 178,
+        "batting_team": "Kings XI Punjab",
+        "bowling_team": "Chennai Super Kings"
+      },
+      {
+        "first_innings_total": 154,
+        "batting_team": "Rajasthan Royals",
+        "bowling_team": "Royal Challengers Bangalore"
+      },
+      {
+        "first_innings_total": 228,
+        "batting_team": "Delhi Capitals",
+        "bowling_team": "Kolkata Knight Riders"
+      },
+      {
+        "first_innings_total": 164,
+        "batting_team": "Sunrisers Hyderabad",
+        "bowling_team": "Chennai Super Kings"
+      },
+      {
+        "first_innings_total": 176,
+        "batting_team": "Mumbai Indians",
+        "bowling_team": "Kings XI Punjab"
+      },
+      {
+        "first_innings_total": 154,
+        "batting_team": "Rajasthan Royals",
+        "bowling_team": "Sunrisers Hyderabad"
+      },
+      {
+        "first_innings_total": 196,
+        "batting_team": "Delhi Capitals",
+        "bowling_team": "Royal Challengers Bangalore"
+      },
+      {
+        "first_innings_total": 149,
+        "batting_team": "Kolkata Knight Riders",
+        "bowling_team": "Kings XI Punjab"
+      },
+      {
+        "first_innings_total": 114,
+        "batting_team": "Chennai Super Kings",
+        "bowling_team": "Mumbai Indians"
+      },
+      {
+        "first_innings_total": 177,
+        "batting_team": "Rajasthan Royals",
+        "bowling_team": "Royal Challengers Bangalore"
+      },
+      {
+        "first_innings_total": 164,
+        "batting_team": "Kolkata Knight Riders",
+        "bowling_team": "Kings XI Punjab"
+      },
+      {
+        "first_innings_total": 219,
+        "batting_team": "Sunrisers Hyderabad",
+        "bowling_team": "Delhi Capitals"
+      },
+      {
+        "first_innings_total": 169,
+        "batting_team": "Royal Challengers Bangalore",
+        "bowling_team": "Chennai Super Kings"
+      },
+      {
+        "first_innings_total": 148,
+        "batting_team": "Kolkata Knight Riders",
+        "bowling_team": "Mumbai Indians"
+      },
+      {
+        "first_innings_total": 223,
+        "batting_team": "Kings XI Punjab",
+        "bowling_team": "Rajasthan Royals"
+      },
+      {
+        "first_innings_total": 167,
+        "batting_team": "Chennai Super Kings",
+        "bowling_team": "Sunrisers Hyderabad"
+      },
+      {
+        "first_innings_total": 162,
+        "batting_team": "Delhi Capitals",
+        "bowling_team": "Mumbai Indians"
+      },
+      {
+        "first_innings_total": 191,
+        "batting_team": "Kolkata Knight Riders",
+        "bowling_team": "Rajasthan Royals"
+      },
+      {
+        "first_innings_total": 171,
+        "batting_team": "Royal Challengers Bangalore",
+        "bowling_team": "Kings XI Punjab"
+      },
+      {
+        "first_innings_total": 162,
+        "batting_team": "Sunrisers Hyderabad",
+        "bowling_team": "Delhi Capitals"
+      },
+      {
+        "first_innings_total": 125,
+        "batting_team": "Chennai Super Kings",
+        "bowling_team": "Rajasthan Royals"
+      },
+      {
+        "first_innings_total": 163,
+        "batting_team": "Royal Challengers Bangalore",
+        "bowling_team": "Sunrisers Hyderabad"
+      },
+      {
+        "first_innings_total": 110,
+        "batting_team": "Delhi Capitals",
+        "bowling_team": "Mumbai Indians"
+      },
+      {
+        "first_innings_total": 172,
+        "batting_team": "Kolkata Knight Riders",
+        "bowling_team": "Chennai Super Kings"
+      },
+      {
+        "first_innings_total": 185,
+        "batting_team": "Kings XI Punjab",
+        "bowling_team": "Rajasthan Royals"
+      },
+      {
+        "first_innings_total": 208,
+        "batting_team": "Mumbai Indians",
+        "bowling_team": "Sunrisers Hyderabad"
+      },
+      {
+        "first_innings_total": 175,
+        "batting_team": "Delhi Capitals",
+        "bowling_team": "Chennai Super Kings"
+      },
+      {
+        "first_innings_total": 194,
+        "batting_team": "Royal Challengers Bangalore",
+        "bowling_team": "Kolkata Knight Riders"
+      },
+      {
+        "first_innings_total": 195,
+        "batting_team": "Mumbai Indians",
+        "bowling_team": "Rajasthan Royals"
+      },
+      {
+        "first_innings_total": 201,
+        "batting_team": "Sunrisers Hyderabad",
+        "bowling_team": "Kings XI Punjab"
+      },
+      {
+        "first_innings_total": 161,
+        "batting_team": "Delhi Capitals",
+        "bowling_team": "Rajasthan Royals"
+      },
+      {
+        "first_innings_total": 145,
+        "batting_team": "Royal Challengers Bangalore",
+        "bowling_team": "Chennai Super Kings"
+      },
+      {
+        "first_innings_total": 142,
+        "batting_team": "Sunrisers Hyderabad",
+        "bowling_team": "Kolkata Knight Riders"
+      },
+      {
+        "first_innings_total": 164,
+        "batting_team": "Delhi Capitals",
+        "bowling_team": "Kings XI Punjab"
+      },
+      {
+        "first_innings_total": 201,
+        "batting_team": "Royal Challengers Bangalore",
+        "bowling_team": "Mumbai Indians"
+      },
+      {
+        "first_innings_total": 200,
+        "batting_team": "Mumbai Indians",
+        "bowling_team": "Delhi Capitals"
+      },
+      {
+        "first_innings_total": 131,
+        "batting_team": "Royal Challengers Bangalore",
+        "bowling_team": "Sunrisers Hyderabad"
+      },
+      {
+        "first_innings_total": 189,
+        "batting_team": "Delhi Capitals",
+        "bowling_team": "Sunrisers Hyderabad"
+      },
+      {
+        "first_innings_total": 156,
+        "batting_team": "Delhi Capitals",
+        "bowling_team": "Mumbai Indians"
+      },
+      {
+        "first_innings_total": 159,
+        "batting_team": "Mumbai Indians",
+        "bowling_team": "Royal Challengers Bangalore"
+      },
+      {
+        "first_innings_total": 188,
+        "batting_team": "Chennai Super Kings",
+        "bowling_team": "Delhi Capitals"
+      },
+      {
+        "first_innings_total": 187,
+        "batting_team": "Kolkata Knight Riders",
+        "bowling_team": "Sunrisers Hyderabad"
+      },
+      {
+        "first_innings_total": 221,
+        "batting_team": "Punjab Kings",
+        "bowling_team": "Rajasthan Royals"
+      },
+      {
+        "first_innings_total": 152,
+        "batting_team": "Mumbai Indians",
+        "bowling_team": "Kolkata Knight Riders"
+      },
+      {
+        "first_innings_total": 149,
+        "batting_team": "Royal Challengers Bangalore",
+        "bowling_team": "Sunrisers Hyderabad"
+      },
+      {
+        "first_innings_total": 147,
+        "batting_team": "Delhi Capitals",
+        "bowling_team": "Rajasthan Royals"
+      },
+      {
+        "first_innings_total": 106,
+        "batting_team": "Punjab Kings",
+        "bowling_team": "Chennai Super Kings"
+      },
+      {
+        "first_innings_total": 150,
+        "batting_team": "Mumbai Indians",
+        "bowling_team": "Sunrisers Hyderabad"
+      },
+      {
+        "first_innings_total": 204,
+        "batting_team": "Royal Challengers Bangalore",
+        "bowling_team": "Kolkata Knight Riders"
+      },
+      {
+        "first_innings_total": 195,
+        "batting_team": "Punjab Kings",
+        "bowling_team": "Delhi Capitals"
+      },
+      {
+        "first_innings_total": 188,
+        "batting_team": "Chennai Super Kings",
+        "bowling_team": "Rajasthan Royals"
+      },
+      {
+        "first_innings_total": 137,
+        "batting_team": "Mumbai Indians",
+        "bowling_team": "Delhi Capitals"
+      },
+      {
+        "first_innings_total": 120,
+        "batting_team": "Punjab Kings",
+        "bowling_team": "Sunrisers Hyderabad"
+      },
+      {
+        "first_innings_total": 220,
+        "batting_team": "Chennai Super Kings",
+        "bowling_team": "Kolkata Knight Riders"
+      },
+      {
+        "first_innings_total": 177,
+        "batting_team": "Rajasthan Royals",
+        "bowling_team": "Royal Challengers Bangalore"
+      },
+      {
+        "first_innings_total": 131,
+        "batting_team": "Mumbai Indians",
+        "bowling_team": "Punjab Kings"
+      },
+      {
+        "first_innings_total": 133,
+        "batting_team": "Kolkata Knight Riders",
+        "bowling_team": "Rajasthan Royals"
+      },
+      {
+        "first_innings_total": 191,
+        "batting_team": "Chennai Super Kings",
+        "bowling_team": "Royal Challengers Bangalore"
+      },
+      {
+        "first_innings_total": 159,
+        "batting_team": "Delhi Capitals",
+        "bowling_team": "Sunrisers Hyderabad"
+      },
+      {
+        "first_innings_total": 123,
+        "batting_team": "Punjab Kings",
+        "bowling_team": "Kolkata Knight Riders"
+      },
+      {
+        "first_innings_total": 171,
+        "batting_team": "Royal Challengers Bangalore",
+        "bowling_team": "Delhi Capitals"
+      },
+      {
+        "first_innings_total": 171,
+        "batting_team": "Sunrisers Hyderabad",
+        "bowling_team": "Chennai Super Kings"
+      },
+      {
+        "first_innings_total": 171,
+        "batting_team": "Rajasthan Royals",
+        "bowling_team": "Mumbai Indians"
+      },
+      {
+        "first_innings_total": 154,
+        "batting_team": "Kolkata Knight Riders",
+        "bowling_team": "Delhi Capitals"
+      },
+      {
+        "first_innings_total": 179,
+        "batting_team": "Punjab Kings",
+        "bowling_team": "Royal Challengers Bangalore"
+      },
+      {
+        "first_innings_total": 218,
+        "batting_team": "Chennai Super Kings",
+        "bowling_team": "Mumbai Indians"
+      },
+      {
+        "first_innings_total": 220,
+        "batting_team": "Rajasthan Royals",
+        "bowling_team": "Sunrisers Hyderabad"
+      },
+      {
+        "first_innings_total": 166,
+        "batting_team": "Punjab Kings",
+        "bowling_team": "Delhi Capitals"
+      },
+      {
+        "first_innings_total": 92,
+        "batting_team": "Royal Challengers Bangalore",
+        "bowling_team": "Kolkata Knight Riders"
+      },
+      {
+        "first_innings_total": 235,
+        "batting_team": "Mumbai Indians",
+        "bowling_team": "Sunrisers Hyderabad"
+      },
+      {
+        "first_innings_total": 189,
+        "batting_team": "Chennai Super Kings",
+        "bowling_team": "Rajasthan Royals"
+      },
+      {
+        "first_innings_total": 164,
+        "batting_team": "Royal Challengers Bangalore",
+        "bowling_team": "Punjab Kings"
+      },
+      {
+        "first_innings_total": 134,
+        "batting_team": "Sunrisers Hyderabad",
+        "bowling_team": "Chennai Super Kings"
+      },
+      {
+        "first_innings_total": 127,
+        "batting_team": "Delhi Capitals",
+        "bowling_team": "Kolkata Knight Riders"
+      },
+      {
+        "first_innings_total": 90,
+        "batting_team": "Rajasthan Royals",
+        "bowling_team": "Mumbai Indians"
+      },
+      {
+        "first_innings_total": 134,
+        "batting_team": "Chennai Super Kings",
+        "bowling_team": "Punjab Kings"
+      },
+      {
+        "first_innings_total": 141,
+        "batting_team": "Sunrisers Hyderabad",
+        "bowling_team": "Royal Challengers Bangalore"
+      },
+      {
+        "first_innings_total": 155,
+        "batting_team": "Mumbai Indians",
+        "bowling_team": "Kolkata Knight Riders"
+      },
+      {
+        "first_innings_total": 154,
+        "batting_team": "Delhi Capitals",
+        "bowling_team": "Rajasthan Royals"
+      },
+      {
+        "first_innings_total": 171,
+        "batting_team": "Kolkata Knight Riders",
+        "bowling_team": "Chennai Super Kings"
+      },
+      {
+        "first_innings_total": 135,
+        "batting_team": "Punjab Kings",
+        "bowling_team": "Mumbai Indians"
+      },
+      {
+        "first_innings_total": 164,
+        "batting_team": "Rajasthan Royals",
+        "bowling_team": "Sunrisers Hyderabad"
+      },
+      {
+        "first_innings_total": 164,
+        "batting_team": "Delhi Capitals",
+        "bowling_team": "Royal Challengers Bangalore"
+      },
+      {
+        "first_innings_total": 165,
+        "batting_team": "Kolkata Knight Riders",
+        "bowling_team": "Punjab Kings"
+      },
+      {
+        "first_innings_total": 149,
+        "batting_team": "Rajasthan Royals",
+        "bowling_team": "Royal Challengers Bangalore"
+      },
+      {
+        "first_innings_total": 156,
+        "batting_team": "Chennai Super Kings",
+        "bowling_team": "Mumbai Indians"
+      },
+      {
+        "first_innings_total": 134,
+        "batting_team": "Sunrisers Hyderabad",
+        "bowling_team": "Delhi Capitals"
+      },
+      {
+        "first_innings_total": 171,
+        "batting_team": "Kolkata Knight Riders",
+        "bowling_team": "Rajasthan Royals"
+      },
+      {
+        "first_innings_total": 125,
+        "batting_team": "Punjab Kings",
+        "bowling_team": "Sunrisers Hyderabad"
+      },
+      {
+        "first_innings_total": 165,
+        "batting_team": "Royal Challengers Bangalore",
+        "bowling_team": "Mumbai Indians"
+      },
+      {
+        "first_innings_total": 115,
+        "batting_team": "Sunrisers Hyderabad",
+        "bowling_team": "Kolkata Knight Riders"
+      },
+      {
+        "first_innings_total": 136,
+        "batting_team": "Chennai Super Kings",
+        "bowling_team": "Delhi Capitals"
+      },
+      {
+        "first_innings_total": 185,
+        "batting_team": "Rajasthan Royals",
+        "bowling_team": "Punjab Kings"
+      },
+      {
+        "first_innings_total": 129,
+        "batting_team": "Mumbai Indians",
+        "bowling_team": "Delhi Capitals"
+      },
+      {
+        "first_innings_total": 156,
+        "batting_team": "Royal Challengers Bangalore",
+        "bowling_team": "Chennai Super Kings"
+      },
+      {
+        "first_innings_total": 172,
+        "batting_team": "Delhi Capitals",
+        "bowling_team": "Chennai Super Kings"
+      },
+      {
+        "first_innings_total": 138,
+        "batting_team": "Royal Challengers Bangalore",
+        "bowling_team": "Kolkata Knight Riders"
+      },
+      {
+        "first_innings_total": 135,
+        "batting_team": "Delhi Capitals",
+        "bowling_team": "Kolkata Knight Riders"
+      },
+      {
+        "first_innings_total": 192,
+        "batting_team": "Chennai Super Kings",
+        "bowling_team": "Kolkata Knight Riders"
+      },
+      {
+        "first_innings_total": 131,
+        "batting_team": "Chennai Super Kings",
+        "bowling_team": "Kolkata Knight Riders"
+      },
+      {
+        "first_innings_total": 177,
+        "batting_team": "Mumbai Indians",
+        "bowling_team": "Delhi Capitals"
+      },
+      {
+        "first_innings_total": 205,
+        "batting_team": "Royal Challengers Bangalore",
+        "bowling_team": "Punjab Kings"
+      },
+      {
+        "first_innings_total": 158,
+        "batting_team": "Lucknow Super Giants",
+        "bowling_team": "Gujarat Titans"
+      },
+      {
+        "first_innings_total": 210,
+        "batting_team": "Rajasthan Royals",
+        "bowling_team": "Sunrisers Hyderabad"
+      },
+      {
+        "first_innings_total": 128,
+        "batting_team": "Kolkata Knight Riders",
+        "bowling_team": "Royal Challengers Bangalore"
+      },
+      {
+        "first_innings_total": 210,
+        "batting_team": "Chennai Super Kings",
+        "bowling_team": "Lucknow Super Giants"
+      },
+      {
+        "first_innings_total": 137,
+        "batting_team": "Punjab Kings",
+        "bowling_team": "Kolkata Knight Riders"
+      },
+      {
+        "first_innings_total": 193,
+        "batting_team": "Rajasthan Royals",
+        "bowling_team": "Mumbai Indians"
+      },
+      {
+        "first_innings_total": 171,
+        "batting_team": "Gujarat Titans",
+        "bowling_team": "Delhi Capitals"
+      },
+      {
+        "first_innings_total": 180,
+        "batting_team": "Punjab Kings",
+        "bowling_team": "Chennai Super Kings"
+      },
+      {
+        "first_innings_total": 169,
+        "batting_team": "Lucknow Super Giants",
+        "bowling_team": "Sunrisers Hyderabad"
+      },
+      {
+        "first_innings_total": 169,
+        "batting_team": "Rajasthan Royals",
+        "bowling_team": "Royal Challengers Bangalore"
+      },
+      {
+        "first_innings_total": 161,
+        "batting_team": "Mumbai Indians",
+        "bowling_team": "Kolkata Knight Riders"
+      },
+      {
+        "first_innings_total": 149,
+        "batting_team": "Delhi Capitals",
+        "bowling_team": "Lucknow Super Giants"
+      },
+      {
+        "first_innings_total": 189,
+        "batting_team": "Punjab Kings",
+        "bowling_team": "Gujarat Titans"
+      },
+      {
+        "first_innings_total": 154,
+        "batting_team": "Chennai Super Kings",
+        "bowling_team": "Sunrisers Hyderabad"
+      },
+      {
+        "first_innings_total": 151,
+        "batting_team": "Mumbai Indians",
+        "bowling_team": "Royal Challengers Bangalore"
+      },
+      {
+        "first_innings_total": 215,
+        "batting_team": "Delhi Capitals",
+        "bowling_team": "Kolkata Knight Riders"
+      },
+      {
+        "first_innings_total": 165,
+        "batting_team": "Rajasthan Royals",
+        "bowling_team": "Lucknow Super Giants"
+      },
+      {
+        "first_innings_total": 162,
+        "batting_team": "Gujarat Titans",
+        "bowling_team": "Sunrisers Hyderabad"
+      },
+      {
+        "first_innings_total": 216,
+        "batting_team": "Chennai Super Kings",
+        "bowling_team": "Royal Challengers Bangalore"
+      },
+      {
+        "first_innings_total": 198,
+        "batting_team": "Punjab Kings",
+        "bowling_team": "Mumbai Indians"
+      },
+      {
+        "first_innings_total": 192,
+        "batting_team": "Gujarat Titans",
+        "bowling_team": "Rajasthan Royals"
+      },
+      {
+        "first_innings_total": 175,
+        "batting_team": "Kolkata Knight Riders",
+        "bowling_team": "Sunrisers Hyderabad"
+      },
+      {
+        "first_innings_total": 199,
+        "batting_team": "Lucknow Super Giants",
+        "bowling_team": "Mumbai Indians"
+      },
+      {
+        "first_innings_total": 189,
+        "batting_team": "Royal Challengers Bangalore",
+        "bowling_team": "Delhi Capitals"
+      },
+      {
+        "first_innings_total": 151,
+        "batting_team": "Punjab Kings",
+        "bowling_team": "Sunrisers Hyderabad"
+      },
+      {
+        "first_innings_total": 169,
+        "batting_team": "Chennai Super Kings",
+        "bowling_team": "Gujarat Titans"
+      },
+      {
+        "first_innings_total": 217,
+        "batting_team": "Rajasthan Royals",
+        "bowling_team": "Kolkata Knight Riders"
+      },
+      {
+        "first_innings_total": 181,
+        "batting_team": "Royal Challengers Bangalore",
+        "bowling_team": "Lucknow Super Giants"
+      },
+      {
+        "first_innings_total": 115,
+        "batting_team": "Punjab Kings",
+        "bowling_team": "Delhi Capitals"
+      },
+      {
+        "first_innings_total": 155,
+        "batting_team": "Mumbai Indians",
+        "bowling_team": "Chennai Super Kings"
+      },
+      {
+        "first_innings_total": 222,
+        "batting_team": "Rajasthan Royals",
+        "bowling_team": "Delhi Capitals"
+      },
+      {
+        "first_innings_total": 156,
+        "batting_team": "Gujarat Titans",
+        "bowling_team": "Kolkata Knight Riders"
+      },
+      {
+        "first_innings_total": 68,
+        "batting_team": "Royal Challengers Bangalore",
+        "bowling_team": "Sunrisers Hyderabad"
+      },
+      {
+        "first_innings_total": 168,
+        "batting_team": "Lucknow Super Giants",
+        "bowling_team": "Mumbai Indians"
+      },
+      {
+        "first_innings_total": 187,
+        "batting_team": "Punjab Kings",
+        "bowling_team": "Chennai Super Kings"
+      },
+      {
+        "first_innings_total": 144,
+        "batting_team": "Rajasthan Royals",
+        "bowling_team": "Royal Challengers Bangalore"
+      },
+      {
+        "first_innings_total": 195,
+        "batting_team": "Sunrisers Hyderabad",
+        "bowling_team": "Gujarat Titans"
+      },
+      {
+        "first_innings_total": 146,
+        "batting_team": "Kolkata Knight Riders",
+        "bowling_team": "Delhi Capitals"
+      },
+      {
+        "first_innings_total": 153,
+        "batting_team": "Lucknow Super Giants",
+        "bowling_team": "Punjab Kings"
+      },
+      {
+        "first_innings_total": 170,
+        "batting_team": "Royal Challengers Bangalore",
+        "bowling_team": "Gujarat Titans"
+      },
+      {
+        "first_innings_total": 158,
+        "batting_team": "Rajasthan Royals",
+        "bowling_team": "Mumbai Indians"
+      },
+      {
+        "first_innings_total": 195,
+        "batting_team": "Lucknow Super Giants",
+        "bowling_team": "Delhi Capitals"
+      },
+      {
+        "first_innings_total": 202,
+        "batting_team": "Chennai Super Kings",
+        "bowling_team": "Sunrisers Hyderabad"
+      },
+      {
+        "first_innings_total": 152,
+        "batting_team": "Rajasthan Royals",
+        "bowling_team": "Kolkata Knight Riders"
+      },
+      {
+        "first_innings_total": 143,
+        "batting_team": "Gujarat Titans",
+        "bowling_team": "Punjab Kings"
+      },
+      {
+        "first_innings_total": 173,
+        "batting_team": "Royal Challengers Bangalore",
+        "bowling_team": "Chennai Super Kings"
+      },
+      {
+        "first_innings_total": 207,
+        "batting_team": "Delhi Capitals",
+        "bowling_team": "Sunrisers Hyderabad"
+      },
+      {
+        "first_innings_total": 177,
+        "batting_team": "Mumbai Indians",
+        "bowling_team": "Gujarat Titans"
+      },
+      {
+        "first_innings_total": 189,
+        "batting_team": "Punjab Kings",
+        "bowling_team": "Rajasthan Royals"
+      },
+      {
+        "first_innings_total": 176,
+        "batting_team": "Lucknow Super Giants",
+        "bowling_team": "Kolkata Knight Riders"
+      },
+      {
+        "first_innings_total": 192,
+        "batting_team": "Royal Challengers Bangalore",
+        "bowling_team": "Sunrisers Hyderabad"
+      },
+      {
+        "first_innings_total": 208,
+        "batting_team": "Chennai Super Kings",
+        "bowling_team": "Delhi Capitals"
+      },
+      {
+        "first_innings_total": 165,
+        "batting_team": "Kolkata Knight Riders",
+        "bowling_team": "Mumbai Indians"
+      },
+      {
+        "first_innings_total": 144,
+        "batting_team": "Gujarat Titans",
+        "bowling_team": "Lucknow Super Giants"
+      },
+      {
+        "first_innings_total": 160,
+        "batting_team": "Rajasthan Royals",
+        "bowling_team": "Delhi Capitals"
+      },
+      {
+        "first_innings_total": 97,
+        "batting_team": "Chennai Super Kings",
+        "bowling_team": "Mumbai Indians"
+      },
+      {
+        "first_innings_total": 209,
+        "batting_team": "Punjab Kings",
+        "bowling_team": "Royal Challengers Bangalore"
+      },
+      {
+        "first_innings_total": 177,
+        "batting_team": "Kolkata Knight Riders",
+        "bowling_team": "Sunrisers Hyderabad"
+      },
+      {
+        "first_innings_total": 133,
+        "batting_team": "Chennai Super Kings",
+        "bowling_team": "Gujarat Titans"
+      },
+      {
+        "first_innings_total": 178,
+        "batting_team": "Rajasthan Royals",
+        "bowling_team": "Lucknow Super Giants"
+      },
+      {
+        "first_innings_total": 159,
+        "batting_team": "Delhi Capitals",
+        "bowling_team": "Punjab Kings"
+      },
+      {
+        "first_innings_total": 193,
+        "batting_team": "Sunrisers Hyderabad",
+        "bowling_team": "Mumbai Indians"
+      },
+      {
+        "first_innings_total": 210,
+        "batting_team": "Lucknow Super Giants",
+        "bowling_team": "Kolkata Knight Riders"
+      },
+      {
+        "first_innings_total": 168,
+        "batting_team": "Gujarat Titans",
+        "bowling_team": "Royal Challengers Bangalore"
+      },
+      {
+        "first_innings_total": 150,
+        "batting_team": "Chennai Super Kings",
+        "bowling_team": "Rajasthan Royals"
+      },
+      {
+        "first_innings_total": 159,
+        "batting_team": "Delhi Capitals",
+        "bowling_team": "Mumbai Indians"
+      },
+      {
+        "first_innings_total": 157,
+        "batting_team": "Sunrisers Hyderabad",
+        "bowling_team": "Punjab Kings"
+      },
+      {
+        "first_innings_total": 188,
+        "batting_team": "Rajasthan Royals",
+        "bowling_team": "Gujarat Titans"
+      },
+      {
+        "first_innings_total": 207,
+        "batting_team": "Royal Challengers Bangalore",
+        "bowling_team": "Lucknow Super Giants"
+      },
+      {
+        "first_innings_total": 157,
+        "batting_team": "Royal Challengers Bangalore",
+        "bowling_team": "Rajasthan Royals"
+      },
+      {
+        "first_innings_total": 130,
+        "batting_team": "Rajasthan Royals",
+        "bowling_team": "Gujarat Titans"
+      },
+      {
+        "first_innings_total": 178,
+        "batting_team": "Chennai Super Kings",
+        "bowling_team": "Gujarat Titans"
+      },
+      {
+        "first_innings_total": 191,
+        "batting_team": "Punjab Kings",
+        "bowling_team": "Kolkata Knight Riders"
+      },
+      {
+        "first_innings_total": 193,
+        "batting_team": "Lucknow Super Giants",
+        "bowling_team": "Delhi Capitals"
+      },
+      {
+        "first_innings_total": 203,
+        "batting_team": "Rajasthan Royals",
+        "bowling_team": "Sunrisers Hyderabad"
+      },
+      {
+        "first_innings_total": 171,
+        "batting_team": "Mumbai Indians",
+        "bowling_team": "Royal Challengers Bangalore"
+      },
+      {
+        "first_innings_total": 217,
+        "batting_team": "Chennai Super Kings",
+        "bowling_team": "Lucknow Super Giants"
+      },
+      {
+        "first_innings_total": 162,
+        "batting_team": "Delhi Capitals",
+        "bowling_team": "Gujarat Titans"
+      },
+      {
+        "first_innings_total": 197,
+        "batting_team": "Punjab Kings",
+        "bowling_team": "Rajasthan Royals"
+      },
+      {
+        "first_innings_total": 204,
+        "batting_team": "Kolkata Knight Riders",
+        "bowling_team": "Royal Challengers Bangalore"
+      },
+      {
+        "first_innings_total": 121,
+        "batting_team": "Sunrisers Hyderabad",
+        "bowling_team": "Lucknow Super Giants"
+      },
+      {
+        "first_innings_total": 199,
+        "batting_team": "Rajasthan Royals",
+        "bowling_team": "Delhi Capitals"
+      },
+      {
+        "first_innings_total": 157,
+        "batting_team": "Mumbai Indians",
+        "bowling_team": "Chennai Super Kings"
+      },
+      {
+        "first_innings_total": 204,
+        "batting_team": "Gujarat Titans",
+        "bowling_team": "Kolkata Knight Riders"
+      },
+      {
+        "first_innings_total": 143,
+        "batting_team": "Punjab Kings",
+        "bowling_team": "Sunrisers Hyderabad"
+      },
+      {
+        "first_innings_total": 212,
+        "batting_team": "Royal Challengers Bangalore",
+        "bowling_team": "Lucknow Super Giants"
+      },
+      {
+        "first_innings_total": 172,
+        "batting_team": "Delhi Capitals",
+        "bowling_team": "Mumbai Indians"
+      },
+      {
+        "first_innings_total": 175,
+        "batting_team": "Rajasthan Royals",
+        "bowling_team": "Chennai Super Kings"
+      },
+      {
+        "first_innings_total": 153,
+        "batting_team": "Punjab Kings",
+        "bowling_team": "Gujarat Titans"
+      },
+      {
+        "first_innings_total": 228,
+        "batting_team": "Sunrisers Hyderabad",
+        "bowling_team": "Kolkata Knight Riders"
+      },
+      {
+        "first_innings_total": 174,
+        "batting_team": "Royal Challengers Bangalore",
+        "bowling_team": "Delhi Capitals"
+      },
+      {
+        "first_innings_total": 159,
+        "batting_team": "Lucknow Super Giants",
+        "bowling_team": "Punjab Kings"
+      },
+      {
+        "first_innings_total": 185,
+        "batting_team": "Kolkata Knight Riders",
+        "bowling_team": "Mumbai Indians"
+      },
+      {
+        "first_innings_total": 177,
+        "batting_team": "Gujarat Titans",
+        "bowling_team": "Rajasthan Royals"
+      },
+      {
+        "first_innings_total": 226,
+        "batting_team": "Chennai Super Kings",
+        "bowling_team": "Royal Challengers Bangalore"
+      },
+      {
+        "first_innings_total": 192,
+        "batting_team": "Mumbai Indians",
+        "bowling_team": "Sunrisers Hyderabad"
+      },
+      {
+        "first_innings_total": 154,
+        "batting_team": "Lucknow Super Giants",
+        "bowling_team": "Rajasthan Royals"
+      },
+      {
+        "first_innings_total": 174,
+        "batting_team": "Royal Challengers Bangalore",
+        "bowling_team": "Punjab Kings"
+      },
+      {
+        "first_innings_total": 127,
+        "batting_team": "Kolkata Knight Riders",
+        "bowling_team": "Delhi Capitals"
+      },
+      {
+        "first_innings_total": 134,
+        "batting_team": "Sunrisers Hyderabad",
+        "bowling_team": "Chennai Super Kings"
+      },
+      {
+        "first_innings_total": 135,
+        "batting_team": "Gujarat Titans",
+        "bowling_team": "Lucknow Super Giants"
+      },
+      {
+        "first_innings_total": 214,
+        "batting_team": "Punjab Kings",
+        "bowling_team": "Mumbai Indians"
+      },
+      {
+        "first_innings_total": 189,
+        "batting_team": "Royal Challengers Bangalore",
+        "bowling_team": "Rajasthan Royals"
+      },
+      {
+        "first_innings_total": 235,
+        "batting_team": "Chennai Super Kings",
+        "bowling_team": "Kolkata Knight Riders"
+      },
+      {
+        "first_innings_total": 144,
+        "batting_team": "Delhi Capitals",
+        "bowling_team": "Sunrisers Hyderabad"
+      },
+      {
+        "first_innings_total": 207,
+        "batting_team": "Gujarat Titans",
+        "bowling_team": "Mumbai Indians"
+      },
+      {
+        "first_innings_total": 200,
+        "batting_team": "Kolkata Knight Riders",
+        "bowling_team": "Royal Challengers Bangalore"
+      },
+      {
+        "first_innings_total": 202,
+        "batting_team": "Rajasthan Royals",
+        "bowling_team": "Chennai Super Kings"
+      },
+      {
+        "first_innings_total": 257,
+        "batting_team": "Lucknow Super Giants",
+        "bowling_team": "Punjab Kings"
+      },
+      {
+        "first_innings_total": 179,
+        "batting_team": "Kolkata Knight Riders",
+        "bowling_team": "Gujarat Titans"
+      },
+      {
+        "first_innings_total": 197,
+        "batting_team": "Sunrisers Hyderabad",
+        "bowling_team": "Delhi Capitals"
+      },
+      {
+        "first_innings_total": 200,
+        "batting_team": "Chennai Super Kings",
+        "bowling_team": "Punjab Kings"
+      },
+      {
+        "first_innings_total": 212,
+        "batting_team": "Rajasthan Royals",
+        "bowling_team": "Mumbai Indians"
+      },
+      {
+        "first_innings_total": 126,
+        "batting_team": "Royal Challengers Bangalore",
+        "bowling_team": "Lucknow Super Giants"
+      },
+      {
+        "first_innings_total": 130,
+        "batting_team": "Delhi Capitals",
+        "bowling_team": "Gujarat Titans"
+      },
+      {
+        "first_innings_total": 125,
+        "batting_team": "Lucknow Super Giants",
+        "bowling_team": "Chennai Super Kings"
+      },
+      {
+        "first_innings_total": 214,
+        "batting_team": "Punjab Kings",
+        "bowling_team": "Mumbai Indians"
+      },
+      {
+        "first_innings_total": 171,
+        "batting_team": "Kolkata Knight Riders",
+        "bowling_team": "Sunrisers Hyderabad"
+      },
+      {
+        "first_innings_total": 118,
+        "batting_team": "Rajasthan Royals",
+        "bowling_team": "Gujarat Titans"
+      },
+      {
+        "first_innings_total": 139,
+        "batting_team": "Mumbai Indians",
+        "bowling_team": "Chennai Super Kings"
+      },
+      {
+        "first_innings_total": 181,
+        "batting_team": "Royal Challengers Bangalore",
+        "bowling_team": "Delhi Capitals"
+      },
+      {
+        "first_innings_total": 227,
+        "batting_team": "Gujarat Titans",
+        "bowling_team": "Lucknow Super Giants"
+      },
+      {
+        "first_innings_total": 214,
+        "batting_team": "Rajasthan Royals",
+        "bowling_team": "Sunrisers Hyderabad"
+      },
+      {
+        "first_innings_total": 179,
+        "batting_team": "Punjab Kings",
+        "bowling_team": "Kolkata Knight Riders"
+      },
+      {
+        "first_innings_total": 199,
+        "batting_team": "Royal Challengers Bangalore",
+        "bowling_team": "Mumbai Indians"
+      },
+      {
+        "first_innings_total": 167,
+        "batting_team": "Chennai Super Kings",
+        "bowling_team": "Delhi Capitals"
+      },
+      {
+        "first_innings_total": 149,
+        "batting_team": "Kolkata Knight Riders",
+        "bowling_team": "Rajasthan Royals"
+      },
+      {
+        "first_innings_total": 218,
+        "batting_team": "Mumbai Indians",
+        "bowling_team": "Gujarat Titans"
+      },
+      {
+        "first_innings_total": 182,
+        "batting_team": "Sunrisers Hyderabad",
+        "bowling_team": "Lucknow Super Giants"
+      },
+      {
+        "first_innings_total": 167,
+        "batting_team": "Punjab Kings",
+        "bowling_team": "Delhi Capitals"
+      },
+      {
+        "first_innings_total": 171,
+        "batting_team": "Royal Challengers Bangalore",
+        "bowling_team": "Rajasthan Royals"
+      },
+      {
+        "first_innings_total": 144,
+        "batting_team": "Chennai Super Kings",
+        "bowling_team": "Kolkata Knight Riders"
+      },
+      {
+        "first_innings_total": 188,
+        "batting_team": "Gujarat Titans",
+        "bowling_team": "Sunrisers Hyderabad"
+      },
+      {
+        "first_innings_total": 177,
+        "batting_team": "Lucknow Super Giants",
+        "bowling_team": "Mumbai Indians"
+      },
+      {
+        "first_innings_total": 213,
+        "batting_team": "Delhi Capitals",
+        "bowling_team": "Punjab Kings"
+      },
+      {
+        "first_innings_total": 186,
+        "batting_team": "Sunrisers Hyderabad",
+        "bowling_team": "Royal Challengers Bangalore"
+      },
+      {
+        "first_innings_total": 187,
+        "batting_team": "Punjab Kings",
+        "bowling_team": "Rajasthan Royals"
+      },
+      {
+        "first_innings_total": 223,
+        "batting_team": "Chennai Super Kings",
+        "bowling_team": "Delhi Capitals"
+      },
+      {
+        "first_innings_total": 176,
+        "batting_team": "Lucknow Super Giants",
+        "bowling_team": "Kolkata Knight Riders"
+      },
+      {
+        "first_innings_total": 200,
+        "batting_team": "Sunrisers Hyderabad",
+        "bowling_team": "Mumbai Indians"
+      },
+      {
+        "first_innings_total": 197,
+        "batting_team": "Royal Challengers Bangalore",
+        "bowling_team": "Gujarat Titans"
+      },
+      {
+        "first_innings_total": 172,
+        "batting_team": "Chennai Super Kings",
+        "bowling_team": "Gujarat Titans"
+      },
+      {
+        "first_innings_total": 182,
+        "batting_team": "Mumbai Indians",
+        "bowling_team": "Lucknow Super Giants"
+      },
+      {
+        "first_innings_total": 233,
+        "batting_team": "Gujarat Titans",
+        "bowling_team": "Mumbai Indians"
+      },
+      {
+        "first_innings_total": 214,
+        "batting_team": "Gujarat Titans",
+        "bowling_team": "Chennai Super Kings"
+      },
+      {
+        "first_innings_total": 173,
+        "batting_team": "Royal Challengers Bengaluru",
+        "bowling_team": "Chennai Super Kings"
+      },
+      {
+        "first_innings_total": 174,
+        "batting_team": "Delhi Capitals",
+        "bowling_team": "Punjab Kings"
+      },
+      {
+        "first_innings_total": 208,
+        "batting_team": "Kolkata Knight Riders",
+        "bowling_team": "Sunrisers Hyderabad"
+      },
+      {
+        "first_innings_total": 193,
+        "batting_team": "Rajasthan Royals",
+        "bowling_team": "Lucknow Super Giants"
+      },
+      {
+        "first_innings_total": 168,
+        "batting_team": "Gujarat Titans",
+        "bowling_team": "Mumbai Indians"
+      },
+      {
+        "first_innings_total": 176,
+        "batting_team": "Punjab Kings",
+        "bowling_team": "Royal Challengers Bengaluru"
+      },
+      {
+        "first_innings_total": 206,
+        "batting_team": "Chennai Super Kings",
+        "bowling_team": "Gujarat Titans"
+      },
+      {
+        "first_innings_total": 277,
+        "batting_team": "Sunrisers Hyderabad",
+        "bowling_team": "Mumbai Indians"
+      },
+      {
+        "first_innings_total": 185,
+        "batting_team": "Rajasthan Royals",
+        "bowling_team": "Delhi Capitals"
+      },
+      {
+        "first_innings_total": 182,
+        "batting_team": "Royal Challengers Bengaluru",
+        "bowling_team": "Kolkata Knight Riders"
+      },
+      {
+        "first_innings_total": 199,
+        "batting_team": "Lucknow Super Giants",
+        "bowling_team": "Punjab Kings"
+      },
+      {
+        "first_innings_total": 162,
+        "batting_team": "Sunrisers Hyderabad",
+        "bowling_team": "Gujarat Titans"
+      },
+      {
+        "first_innings_total": 191,
+        "batting_team": "Delhi Capitals",
+        "bowling_team": "Chennai Super Kings"
+      },
+      {
+        "first_innings_total": 125,
+        "batting_team": "Mumbai Indians",
+        "bowling_team": "Rajasthan Royals"
+      },
+      {
+        "first_innings_total": 181,
+        "batting_team": "Lucknow Super Giants",
+        "bowling_team": "Royal Challengers Bengaluru"
+      },
+      {
+        "first_innings_total": 272,
+        "batting_team": "Kolkata Knight Riders",
+        "bowling_team": "Delhi Capitals"
+      },
+      {
+        "first_innings_total": 199,
+        "batting_team": "Gujarat Titans",
+        "bowling_team": "Punjab Kings"
+      },
+      {
+        "first_innings_total": 165,
+        "batting_team": "Chennai Super Kings",
+        "bowling_team": "Sunrisers Hyderabad"
+      },
+      {
+        "first_innings_total": 183,
+        "batting_team": "Royal Challengers Bengaluru",
+        "bowling_team": "Rajasthan Royals"
+      },
+      {
+        "first_innings_total": 234,
+        "batting_team": "Mumbai Indians",
+        "bowling_team": "Delhi Capitals"
+      },
+      {
+        "first_innings_total": 163,
+        "batting_team": "Lucknow Super Giants",
+        "bowling_team": "Gujarat Titans"
+      },
+      {
+        "first_innings_total": 137,
+        "batting_team": "Kolkata Knight Riders",
+        "bowling_team": "Chennai Super Kings"
+      },
+      {
+        "first_innings_total": 182,
+        "batting_team": "Sunrisers Hyderabad",
+        "bowling_team": "Punjab Kings"
+      },
+      {
+        "first_innings_total": 196,
+        "batting_team": "Rajasthan Royals",
+        "bowling_team": "Gujarat Titans"
+      },
+      {
+        "first_innings_total": 196,
+        "batting_team": "Royal Challengers Bengaluru",
+        "bowling_team": "Mumbai Indians"
+      },
+      {
+        "first_innings_total": 167,
+        "batting_team": "Lucknow Super Giants",
+        "bowling_team": "Delhi Capitals"
+      },
+      {
+        "first_innings_total": 147,
+        "batting_team": "Punjab Kings",
+        "bowling_team": "Rajasthan Royals"
+      },
+      {
+        "first_innings_total": 161,
+        "batting_team": "Lucknow Super Giants",
+        "bowling_team": "Kolkata Knight Riders"
+      },
+      {
+        "first_innings_total": 206,
+        "batting_team": "Chennai Super Kings",
+        "bowling_team": "Mumbai Indians"
+      },
+      {
+        "first_innings_total": 287,
+        "batting_team": "Sunrisers Hyderabad",
+        "bowling_team": "Royal Challengers Bengaluru"
+      },
+      {
+        "first_innings_total": 223,
+        "batting_team": "Kolkata Knight Riders",
+        "bowling_team": "Rajasthan Royals"
+      },
+      {
+        "first_innings_total": 89,
+        "batting_team": "Gujarat Titans",
+        "bowling_team": "Delhi Capitals"
+      },
+      {
+        "first_innings_total": 192,
+        "batting_team": "Mumbai Indians",
+        "bowling_team": "Punjab Kings"
+      },
+      {
+        "first_innings_total": 176,
+        "batting_team": "Chennai Super Kings",
+        "bowling_team": "Lucknow Super Giants"
+      },
+      {
+        "first_innings_total": 266,
+        "batting_team": "Sunrisers Hyderabad",
+        "bowling_team": "Delhi Capitals"
+      },
+      {
+        "first_innings_total": 222,
+        "batting_team": "Kolkata Knight Riders",
+        "bowling_team": "Royal Challengers Bengaluru"
+      },
+      {
+        "first_innings_total": 142,
+        "batting_team": "Punjab Kings",
+        "bowling_team": "Gujarat Titans"
+      },
+      {
+        "first_innings_total": 179,
+        "batting_team": "Mumbai Indians",
+        "bowling_team": "Rajasthan Royals"
+      },
+      {
+        "first_innings_total": 210,
+        "batting_team": "Chennai Super Kings",
+        "bowling_team": "Lucknow Super Giants"
+      },
+      {
+        "first_innings_total": 224,
+        "batting_team": "Delhi Capitals",
+        "bowling_team": "Gujarat Titans"
+      },
+      {
+        "first_innings_total": 206,
+        "batting_team": "Royal Challengers Bengaluru",
+        "bowling_team": "Sunrisers Hyderabad"
+      },
+      {
+        "first_innings_total": 261,
+        "batting_team": "Kolkata Knight Riders",
+        "bowling_team": "Punjab Kings"
+      },
+      {
+        "first_innings_total": 257,
+        "batting_team": "Delhi Capitals",
+        "bowling_team": "Mumbai Indians"
+      },
+      {
+        "first_innings_total": 196,
+        "batting_team": "Lucknow Super Giants",
+        "bowling_team": "Rajasthan Royals"
+      },
+      {
+        "first_innings_total": 200,
+        "batting_team": "Gujarat Titans",
+        "bowling_team": "Royal Challengers Bengaluru"
+      },
+      {
+        "first_innings_total": 212,
+        "batting_team": "Chennai Super Kings",
+        "bowling_team": "Sunrisers Hyderabad"
+      },
+      {
+        "first_innings_total": 153,
+        "batting_team": "Delhi Capitals",
+        "bowling_team": "Kolkata Knight Riders"
+      },
+      {
+        "first_innings_total": 144,
+        "batting_team": "Mumbai Indians",
+        "bowling_team": "Lucknow Super Giants"
+      },
+      {
+        "first_innings_total": 162,
+        "batting_team": "Chennai Super Kings",
+        "bowling_team": "Punjab Kings"
+      },
+      {
+        "first_innings_total": 201,
+        "batting_team": "Sunrisers Hyderabad",
+        "bowling_team": "Rajasthan Royals"
+      },
+      {
+        "first_innings_total": 169,
+        "batting_team": "Kolkata Knight Riders",
+        "bowling_team": "Mumbai Indians"
+      },
+      {
+        "first_innings_total": 147,
+        "batting_team": "Gujarat Titans",
+        "bowling_team": "Royal Challengers Bengaluru"
+      },
+      {
+        "first_innings_total": 167,
+        "batting_team": "Chennai Super Kings",
+        "bowling_team": "Punjab Kings"
+      },
+      {
+        "first_innings_total": 235,
+        "batting_team": "Kolkata Knight Riders",
+        "bowling_team": "Lucknow Super Giants"
+      },
+      {
+        "first_innings_total": 173,
+        "batting_team": "Sunrisers Hyderabad",
+        "bowling_team": "Mumbai Indians"
+      },
+      {
+        "first_innings_total": 221,
+        "batting_team": "Delhi Capitals",
+        "bowling_team": "Rajasthan Royals"
+      },
+      {
+        "first_innings_total": 165,
+        "batting_team": "Lucknow Super Giants",
+        "bowling_team": "Sunrisers Hyderabad"
+      },
+      {
+        "first_innings_total": 241,
+        "batting_team": "Royal Challengers Bengaluru",
+        "bowling_team": "Punjab Kings"
+      },
+      {
+        "first_innings_total": 231,
+        "batting_team": "Gujarat Titans",
+        "bowling_team": "Chennai Super Kings"
+      },
+      {
+        "first_innings_total": 157,
+        "batting_team": "Kolkata Knight Riders",
+        "bowling_team": "Mumbai Indians"
+      },
+      {
+        "first_innings_total": 141,
+        "batting_team": "Rajasthan Royals",
+        "bowling_team": "Chennai Super Kings"
+      },
+      {
+        "first_innings_total": 187,
+        "batting_team": "Royal Challengers Bengaluru",
+        "bowling_team": "Delhi Capitals"
+      },
+      {
+        "first_innings_total": 208,
+        "batting_team": "Delhi Capitals",
+        "bowling_team": "Lucknow Super Giants"
+      },
+      {
+        "first_innings_total": 144,
+        "batting_team": "Rajasthan Royals",
+        "bowling_team": "Punjab Kings"
+      },
+      {
+        "first_innings_total": 214,
+        "batting_team": "Lucknow Super Giants",
+        "bowling_team": "Mumbai Indians"
+      },
+      {
+        "first_innings_total": 218,
+        "batting_team": "Royal Challengers Bengaluru",
+        "bowling_team": "Chennai Super Kings"
+      },
+      {
+        "first_innings_total": 214,
+        "batting_team": "Punjab Kings",
+        "bowling_team": "Sunrisers Hyderabad"
+      },
+      {
+        "first_innings_total": 159,
+        "batting_team": "Sunrisers Hyderabad",
+        "bowling_team": "Kolkata Knight Riders"
+      },
+      {
+        "first_innings_total": 172,
+        "batting_team": "Royal Challengers Bengaluru",
+        "bowling_team": "Rajasthan Royals"
+      },
+      {
+        "first_innings_total": 175,
+        "batting_team": "Sunrisers Hyderabad",
+        "bowling_team": "Rajasthan Royals"
+      },
+      {
+        "first_innings_total": 113,
+        "batting_team": "Sunrisers Hyderabad",
+        "bowling_team": "Kolkata Knight Riders"
+      }
+    ]
+  },
+  "runsPerBall": {
+    "summary": {
+      "column": "batsman_runs",
+      "count": 260920,
+      "mean": 1.265,
+      "median": 1.0,
+      "mode": 0.0,
+      "std": 1.6393,
+      "iqr": 1.0,
+      "min": 0.0,
+      "max": 6.0,
+      "skewness": 1.5643,
+      "kurtosis": 1.5227,
+      "skew_label": "right skewed",
+      "normaltest_p": 0.0,
+      "normal_label": "not normal",
+      "iqr_outlier_count": 43749,
+      "z3_outlier_count": 0,
+      "log_transform_applied": false,
+      "sqrt_transform_applied": true
+    },
+    "distribution": [
+      {
+        "batsman_runs": 0,
+        "count": 103940,
+        "pct": 39.84
+      },
+      {
+        "batsman_runs": 1,
+        "count": 96778,
+        "pct": 37.09
+      },
+      {
+        "batsman_runs": 2,
+        "count": 16453,
+        "pct": 6.31
+      },
+      {
+        "batsman_runs": 3,
+        "count": 783,
+        "pct": 0.3
+      },
+      {
+        "batsman_runs": 4,
+        "count": 29850,
+        "pct": 11.44
+      },
+      {
+        "batsman_runs": 5,
+        "count": 65,
+        "pct": 0.02
+      },
+      {
+        "batsman_runs": 6,
+        "count": 13051,
+        "pct": 5.0
+      }
+    ]
+  }
+}

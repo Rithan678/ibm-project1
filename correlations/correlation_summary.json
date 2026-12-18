@@ -1,0 +1,1240 @@
+{
+  "numeric": {
+    "pearson": {
+      "result_margin": {
+        "result_margin": 1.0,
+        "target_runs": 0.3951,
+        "target_overs": 0.031,
+        "season_year": 0.0017
+      },
+      "target_runs": {
+        "result_margin": 0.3951,
+        "target_runs": 1.0,
+        "target_overs": 0.3424,
+        "season_year": 0.2481
+      },
+      "target_overs": {
+        "result_margin": 0.031,
+        "target_runs": 0.3424,
+        "target_overs": 1.0,
+        "season_year": 0.0668
+      },
+      "season_year": {
+        "result_margin": 0.0017,
+        "target_runs": 0.2481,
+        "target_overs": 0.0668,
+        "season_year": 1.0
+      }
+    },
+    "spearman": {
+      "result_margin": {
+        "result_margin": 1.0,
+        "target_runs": 0.3031,
+        "target_overs": -0.0168,
+        "season_year": -0.0315
+      },
+      "target_runs": {
+        "result_margin": 0.3031,
+        "target_runs": 1.0,
+        "target_overs": 0.204,
+        "season_year": 0.2446
+      },
+      "target_overs": {
+        "result_margin": -0.0168,
+        "target_runs": 0.204,
+        "target_overs": 1.0,
+        "season_year": 0.0651
+      },
+      "season_year": {
+        "result_margin": -0.0315,
+        "target_runs": 0.2446,
+        "target_overs": 0.0651,
+        "season_year": 1.0
+      }
+    },
+    "pearsonPairs": [
+      {
+        "left": "result_margin",
+        "right": "target_runs",
+        "r": 0.3951,
+        "p": 1.5856791577390616e-41,
+        "abs_r": 0.3951,
+        "strength": "weak"
+      },
+      {
+        "left": "target_runs",
+        "right": "target_overs",
+        "r": 0.3424,
+        "p": 5.940808341508801e-31,
+        "abs_r": 0.3424,
+        "strength": "weak"
+      },
+      {
+        "left": "target_runs",
+        "right": "season_year",
+        "r": 0.2481,
+        "p": 1.4707134456362056e-16,
+        "abs_r": 0.2481,
+        "strength": "weak"
+      },
+      {
+        "left": "target_overs",
+        "right": "season_year",
+        "r": 0.0668,
+        "p": 0.0284899784913967,
+        "abs_r": 0.0668,
+        "strength": "very weak"
+      },
+      {
+        "left": "result_margin",
+        "right": "target_overs",
+        "r": 0.031,
+        "p": 0.31013268527657056,
+        "abs_r": 0.031,
+        "strength": "very weak"
+      },
+      {
+        "left": "result_margin",
+        "right": "season_year",
+        "r": 0.0017,
+        "p": 0.9545512673854406,
+        "abs_r": 0.0017,
+        "strength": "very weak"
+      }
+    ],
+    "spearmanPairs": [
+      {
+        "left": "result_margin",
+        "right": "target_runs",
+        "r": 0.3031,
+        "p": 2.632424618493027e-24,
+        "abs_r": 0.3031,
+        "strength": "weak"
+      },
+      {
+        "left": "target_runs",
+        "right": "season_year",
+        "r": 0.2446,
+        "p": 3.983870900006939e-16,
+        "abs_r": 0.2446,
+        "strength": "weak"
+      },
+      {
+        "left": "target_runs",
+        "right": "target_overs",
+        "r": 0.204,
+        "p": 1.4416472463934652e-11,
+        "abs_r": 0.204,
+        "strength": "weak"
+      },
+      {
+        "left": "target_overs",
+        "right": "season_year",
+        "r": 0.0651,
+        "p": 0.03280450899277343,
+        "abs_r": 0.0651,
+        "strength": "very weak"
+      },
+      {
+        "left": "result_margin",
+        "right": "season_year",
+        "r": -0.0315,
+        "p": 0.30186983393263356,
+        "abs_r": 0.0315,
+        "strength": "very weak"
+      },
+      {
+        "left": "result_margin",
+        "right": "target_overs",
+        "r": -0.0168,
+        "p": 0.5829791754431225,
+        "abs_r": 0.0168,
+        "strength": "very weak"
+      }
+    ]
+  },
+  "numericVsCategory": [
+    {
+      "numeric": "result_margin",
+      "category": "toss_decision",
+      "groups": [
+        {
+          "toss_decision": "bat",
+          "count": 384,
+          "mean": 16.770833333333332,
+          "median": 8.0,
+          "std": 20.5166832282305
+        },
+        {
+          "toss_decision": "field",
+          "count": 692,
+          "mean": 17.53034682080925,
+          "median": 8.0,
+          "std": 22.47154053859369
+        }
+      ]
+    },
+    {
+      "numeric": "result_margin",
+      "category": "result",
+      "groups": [
+        {
+          "result": "runs",
+          "count": 498,
+          "mean": 30.104417670682732,
+          "median": 22.0,
+          "std": 26.739843980450626
+        },
+        {
+          "result": "wickets",
+          "count": 578,
+          "mean": 6.192041522491349,
+          "median": 6.0,
+          "std": 1.8457330017360327
+        }
+      ]
+    }
+  ],
+  "categoryVsCategory": {
+    "row": "toss_decision",
+    "column": "result",
+    "counts": {
+      "no result": {
+        "bat": 1,
+        "field": 4
+      },
+      "runs": {
+        "bat": 177,
+        "field": 321
+      },
+      "tie": {
+        "bat": 6,
+        "field": 8
+      },
+      "wickets": {
+        "bat": 207,
+        "field": 371
+      }
+    },
+    "rowPercent": {
+      "no result": {
+        "bat": 0.0026,
+        "field": 0.0057
+      },
+      "runs": {
+        "bat": 0.4527,
+        "field": 0.456
+      },
+      "tie": {
+        "bat": 0.0153,
+        "field": 0.0114
+      },
+      "wickets": {
+        "bat": 0.5294,
+        "field": 0.527
+      }
+    },
+    "chi2": 0.8578,
+    "p": 0.8355919010504029,
+    "cramers_v": 0.028,
+    "dof": 3
+  },
+  "batterStrikeRateAverage": {
+    "qualified_batters": 125,
+    "threshold_balls": 500,
+    "pearson_r": 0.3197,
+    "pearson_p": 0.0002793800400562876,
+    "spearman_r": 0.3569,
+    "spearman_p": 4.4005371441439905e-05,
+    "data": [
+      {
+        "batter": "V Kohli",
+        "balls": 6236,
+        "strike_rate": 128.51,
+        "average": 36.76
+      },
+      {
+        "batter": "S Dhawan",
+        "balls": 5483,
+        "strike_rate": 123.45,
+        "average": 34.89
+      },
+      {
+        "batter": "RG Sharma",
+        "balls": 5183,
+        "strike_rate": 127.92,
+        "average": 28.58
+      },
+      {
+        "batter": "DA Warner",
+        "balls": 4849,
+        "strike_rate": 135.43,
+        "average": 40.04
+      },
+      {
+        "batter": "SK Raina",
+        "balls": 4177,
+        "strike_rate": 132.54,
+        "average": 32.95
+      },
+      {
+        "batter": "MS Dhoni",
+        "balls": 3947,
+        "strike_rate": 132.84,
+        "average": 35.19
+      },
+      {
+        "batter": "RV Uthappa",
+        "balls": 3927,
+        "strike_rate": 126.15,
+        "average": 26.92
+      },
+      {
+        "batter": "AM Rahane",
+        "balls": 3858,
+        "strike_rate": 120.32,
+        "average": 29.76
+      },
+      {
+        "batter": "KD Karthik",
+        "balls": 3687,
+        "strike_rate": 131.35,
+        "average": 25.62
+      },
+      {
+        "batter": "KL Rahul",
+        "balls": 3578,
+        "strike_rate": 131.05,
+        "average": 44.24
+      },
+      {
+        "batter": "G Gambhir",
+        "balls": 3524,
+        "strike_rate": 119.67,
+        "average": 31.24
+      },
+      {
+        "batter": "CH Gayle",
+        "balls": 3516,
+        "strike_rate": 142.12,
+        "average": 39.04
+      },
+      {
+        "batter": "AT Rayudu",
+        "balls": 3490,
+        "strike_rate": 124.58,
+        "average": 28.61
+      },
+      {
+        "batter": "AB de Villiers",
+        "balls": 3487,
+        "strike_rate": 148.58,
+        "average": 41.45
+      },
+      {
+        "batter": "F du Plessis",
+        "balls": 3435,
+        "strike_rate": 133.07,
+        "average": 36.57
+      },
+      {
+        "batter": "MK Pandey",
+        "balls": 3288,
+        "strike_rate": 117.37,
+        "average": 29.02
+      },
+      {
+        "batter": "SV Samson",
+        "balls": 3270,
+        "strike_rate": 135.14,
+        "average": 31.12
+      },
+      {
+        "batter": "SR Watson",
+        "balls": 2892,
+        "strike_rate": 134.16,
+        "average": 30.79
+      },
+      {
+        "batter": "SS Iyer",
+        "balls": 2545,
+        "strike_rate": 123.03,
+        "average": 30.7
+      },
+      {
+        "batter": "SA Yadav",
+        "balls": 2522,
+        "strike_rate": 142.51,
+        "average": 32.09
+      },
+      {
+        "batter": "JC Buttler",
+        "balls": 2519,
+        "strike_rate": 142.24,
+        "average": 37.32
+      },
+      {
+        "batter": "KA Pollard",
+        "balls": 2447,
+        "strike_rate": 140.46,
+        "average": 26.64
+      },
+      {
+        "batter": "PA Patel",
+        "balls": 2442,
+        "strike_rate": 116.63,
+        "average": 22.43
+      },
+      {
+        "batter": "Shubman Gill",
+        "balls": 2432,
+        "strike_rate": 132.24,
+        "average": 37.4
+      },
+      {
+        "batter": "Q de Kock",
+        "balls": 2410,
+        "strike_rate": 131.12,
+        "average": 31.29
+      },
+      {
+        "batter": "RA Jadeja",
+        "balls": 2378,
+        "strike_rate": 124.43,
+        "average": 25.96
+      },
+      {
+        "batter": "WP Saha",
+        "balls": 2368,
+        "strike_rate": 123.9,
+        "average": 24.25
+      },
+      {
+        "batter": "YK Pathan",
+        "balls": 2334,
+        "strike_rate": 138.05,
+        "average": 29.03
+      },
+      {
+        "batter": "RR Pant",
+        "balls": 2296,
+        "strike_rate": 143.6,
+        "average": 34.34
+      },
+      {
+        "batter": "JH Kallis",
+        "balls": 2291,
+        "strike_rate": 105.94,
+        "average": 27.27
+      },
+      {
+        "batter": "BB McCullum",
+        "balls": 2272,
+        "strike_rate": 126.85,
+        "average": 27.19
+      },
+      {
+        "batter": "M Vijay",
+        "balls": 2208,
+        "strike_rate": 118.61,
+        "average": 27.0
+      },
+      {
+        "batter": "Yuvraj Singh",
+        "balls": 2207,
+        "strike_rate": 124.78,
+        "average": 25.27
+      },
+      {
+        "batter": "DA Miller",
+        "balls": 2171,
+        "strike_rate": 134.68,
+        "average": 34.81
+      },
+      {
+        "batter": "MA Agarwal",
+        "balls": 2081,
+        "strike_rate": 128.26,
+        "average": 23.01
+      },
+      {
+        "batter": "SR Tendulkar",
+        "balls": 2044,
+        "strike_rate": 114.19,
+        "average": 32.87
+      },
+      {
+        "batter": "N Rana",
+        "balls": 2015,
+        "strike_rate": 130.82,
+        "average": 28.04
+      },
+      {
+        "batter": "SPD Smith",
+        "balls": 1999,
+        "strike_rate": 124.81,
+        "average": 31.99
+      },
+      {
+        "batter": "Ishan Kishan",
+        "balls": 1991,
+        "strike_rate": 132.8,
+        "average": 29.05
+      },
+      {
+        "batter": "R Dravid",
+        "balls": 1918,
+        "strike_rate": 113.35,
+        "average": 28.23
+      },
+      {
+        "batter": "SE Marsh",
+        "balls": 1913,
+        "strike_rate": 130.11,
+        "average": 38.29
+      },
+      {
+        "batter": "GJ Maxwell",
+        "balls": 1842,
+        "strike_rate": 150.49,
+        "average": 24.97
+      },
+      {
+        "batter": "V Sehwag",
+        "balls": 1833,
+        "strike_rate": 148.83,
+        "average": 27.84
+      },
+      {
+        "batter": "HH Pandya",
+        "balls": 1814,
+        "strike_rate": 139.69,
+        "average": 28.47
+      },
+      {
+        "batter": "DR Smith",
+        "balls": 1803,
+        "strike_rate": 132.28,
+        "average": 29.44
+      },
+      {
+        "batter": "RD Gaikwad",
+        "balls": 1781,
+        "strike_rate": 133.63,
+        "average": 42.5
+      },
+      {
+        "batter": "KS Williamson",
+        "balls": 1734,
+        "strike_rate": 122.95,
+        "average": 36.14
+      },
+      {
+        "batter": "AJ Finch",
+        "balls": 1696,
+        "strike_rate": 123.35,
+        "average": 24.9
+      },
+      {
+        "batter": "JP Duminy",
+        "balls": 1680,
+        "strike_rate": 120.77,
+        "average": 41.41
+      },
+      {
+        "batter": "RA Tripathi",
+        "balls": 1650,
+        "strike_rate": 135.52,
+        "average": 27.6
+      },
+      {
+        "batter": "MEK Hussey",
+        "balls": 1648,
+        "strike_rate": 119.96,
+        "average": 38.02
+      },
+      {
+        "batter": "AC Gilchrist",
+        "balls": 1555,
+        "strike_rate": 133.05,
+        "average": 27.22
+      },
+      {
+        "batter": "DPMD Jayawardene",
+        "balls": 1522,
+        "strike_rate": 118.79,
+        "average": 28.25
+      },
+      {
+        "batter": "AD Russell",
+        "balls": 1515,
+        "strike_rate": 164.22,
+        "average": 29.62
+      },
+      {
+        "batter": "MK Tiwary",
+        "balls": 1489,
+        "strike_rate": 113.83,
+        "average": 27.79
+      },
+      {
+        "batter": "KC Sangakkara",
+        "balls": 1424,
+        "strike_rate": 118.47,
+        "average": 24.45
+      },
+      {
+        "batter": "Mandeep Singh",
+        "balls": 1418,
+        "strike_rate": 120.31,
+        "average": 20.07
+      },
+      {
+        "batter": "MP Stoinis",
+        "balls": 1366,
+        "strike_rate": 136.6,
+        "average": 27.85
+      },
+      {
+        "batter": "NV Ojha",
+        "balls": 1360,
+        "strike_rate": 114.26,
+        "average": 21.0
+      },
+      {
+        "batter": "SC Ganguly",
+        "balls": 1326,
+        "strike_rate": 101.73,
+        "average": 24.98
+      },
+      {
+        "batter": "D Padikkal",
+        "balls": 1323,
+        "strike_rate": 117.84,
+        "average": 24.75
+      },
+      {
+        "batter": "PP Shaw",
+        "balls": 1321,
+        "strike_rate": 143.22,
+        "average": 24.57
+      },
+      {
+        "batter": "AR Patel",
+        "balls": 1318,
+        "strike_rate": 125.42,
+        "average": 21.19
+      },
+      {
+        "batter": "SS Tiwary",
+        "balls": 1291,
+        "strike_rate": 115.72,
+        "average": 29.88
+      },
+      {
+        "batter": "KH Pandya",
+        "balls": 1287,
+        "strike_rate": 127.97,
+        "average": 22.26
+      },
+      {
+        "batter": "DJ Bravo",
+        "balls": 1247,
+        "strike_rate": 125.1,
+        "average": 22.61
+      },
+      {
+        "batter": "S Badrinath",
+        "balls": 1245,
+        "strike_rate": 115.74,
+        "average": 30.02
+      },
+      {
+        "batter": "KK Nair",
+        "balls": 1192,
+        "strike_rate": 125.5,
+        "average": 23.02
+      },
+      {
+        "batter": "EJG Morgan",
+        "balls": 1181,
+        "strike_rate": 119.05,
+        "average": 23.05
+      },
+      {
+        "batter": "DJ Hooda",
+        "balls": 1170,
+        "strike_rate": 125.3,
+        "average": 19.04
+      },
+      {
+        "batter": "BJ Hodge",
+        "balls": 1153,
+        "strike_rate": 121.42,
+        "average": 30.43
+      },
+      {
+        "batter": "N Pooran",
+        "balls": 1143,
+        "strike_rate": 154.77,
+        "average": 31.59
+      },
+      {
+        "batter": "JM Bairstow",
+        "balls": 1132,
+        "strike_rate": 140.37,
+        "average": 33.1
+      },
+      {
+        "batter": "DJ Hussey",
+        "balls": 1101,
+        "strike_rate": 120.07,
+        "average": 26.98
+      },
+      {
+        "batter": "YBK Jaiswal",
+        "balls": 1095,
+        "strike_rate": 146.76,
+        "average": 32.8
+      },
+      {
+        "batter": "S Dube",
+        "balls": 1077,
+        "strike_rate": 139.46,
+        "average": 30.04
+      },
+      {
+        "batter": "TM Dilshan",
+        "balls": 1047,
+        "strike_rate": 110.12,
+        "average": 28.12
+      },
+      {
+        "batter": "KM Jadhav",
+        "balls": 1012,
+        "strike_rate": 119.37,
+        "average": 22.37
+      },
+      {
+        "batter": "VR Iyer",
+        "balls": 1000,
+        "strike_rate": 132.6,
+        "average": 30.84
+      },
+      {
+        "batter": "IK Pathan",
+        "balls": 985,
+        "strike_rate": 116.75,
+        "average": 21.7
+      },
+      {
+        "batter": "SP Narine",
+        "balls": 984,
+        "strike_rate": 155.89,
+        "average": 18.26
+      },
+      {
+        "batter": "CA Lynn",
+        "balls": 974,
+        "strike_rate": 136.45,
+        "average": 34.08
+      },
+      {
+        "batter": "Abhishek Sharma",
+        "balls": 925,
+        "strike_rate": 148.86,
+        "average": 25.04
+      },
+      {
+        "batter": "R Parag",
+        "balls": 909,
+        "strike_rate": 129.04,
+        "average": 24.96
+      },
+      {
+        "batter": "V Shankar",
+        "balls": 890,
+        "strike_rate": 125.28,
+        "average": 25.93
+      },
+      {
+        "batter": "LMP Simmons",
+        "balls": 878,
+        "strike_rate": 122.89,
+        "average": 39.96
+      },
+      {
+        "batter": "Y Venugopal Rao",
+        "balls": 865,
+        "strike_rate": 113.87,
+        "average": 23.45
+      },
+      {
+        "batter": "M Vohra",
+        "balls": 863,
+        "strike_rate": 125.49,
+        "average": 22.56
+      },
+      {
+        "batter": "SO Hetmyer",
+        "balls": 854,
+        "strike_rate": 145.55,
+        "average": 31.08
+      },
+      {
+        "batter": "MM Ali",
+        "balls": 849,
+        "strike_rate": 136.87,
+        "average": 23.71
+      },
+      {
+        "batter": "LRPL Taylor",
+        "balls": 847,
+        "strike_rate": 120.07,
+        "average": 24.8
+      },
+      {
+        "batter": "ML Hayden",
+        "balls": 839,
+        "strike_rate": 131.94,
+        "average": 39.54
+      },
+      {
+        "batter": "HH Gibbs",
+        "balls": 837,
+        "strike_rate": 105.85,
+        "average": 27.69
+      },
+      {
+        "batter": "Tilak Varma",
+        "balls": 830,
+        "strike_rate": 139.28,
+        "average": 41.29
+      },
+      {
+        "batter": "MC Henriques",
+        "balls": 801,
+        "strike_rate": 124.84,
+        "average": 26.32
+      },
+      {
+        "batter": "R Tewatia",
+        "balls": 788,
+        "strike_rate": 128.55,
+        "average": 23.56
+      },
+      {
+        "batter": "AK Markram",
+        "balls": 787,
+        "strike_rate": 126.43,
+        "average": 30.15
+      },
+      {
+        "batter": "A Symonds",
+        "balls": 781,
+        "strike_rate": 124.71,
+        "average": 37.46
+      },
+      {
+        "batter": "CL White",
+        "balls": 774,
+        "strike_rate": 125.45,
+        "average": 27.74
+      },
+      {
+        "batter": "B Sai Sudharsan",
+        "balls": 770,
+        "strike_rate": 134.29,
+        "average": 49.24
+      },
+      {
+        "batter": "KP Pietersen",
+        "balls": 758,
+        "strike_rate": 132.06,
+        "average": 34.52
+      },
+      {
+        "batter": "MS Bisla",
+        "balls": 737,
+        "strike_rate": 108.28,
+        "average": 21.57
+      },
+      {
+        "batter": "BA Stokes",
+        "balls": 718,
+        "strike_rate": 130.22,
+        "average": 22.8
+      },
+      {
+        "batter": "JA Morkel",
+        "balls": 712,
+        "strike_rate": 136.94,
+        "average": 24.38
+      },
+      {
+        "batter": "STR Binny",
+        "balls": 700,
+        "strike_rate": 125.71,
+        "average": 20.0
+      },
+      {
+        "batter": "R Ashwin",
+        "balls": 698,
+        "strike_rate": 114.61,
+        "average": 13.56
+      },
+      {
+        "batter": "GC Smith",
+        "balls": 691,
+        "strike_rate": 106.95,
+        "average": 24.63
+      },
+      {
+        "batter": "SM Curran",
+        "balls": 673,
+        "strike_rate": 131.2,
+        "average": 24.53
+      },
+      {
+        "batter": "DP Conway",
+        "balls": 669,
+        "strike_rate": 138.12,
+        "average": 46.2
+      },
+      {
+        "batter": "Shakib Al Hasan",
+        "balls": 665,
+        "strike_rate": 119.55,
+        "average": 19.88
+      },
+      {
+        "batter": "RK Singh",
+        "balls": 654,
+        "strike_rate": 136.54,
+        "average": 30.79
+      },
+      {
+        "batter": "Harbhajan Singh",
+        "balls": 636,
+        "strike_rate": 130.97,
+        "average": 14.88
+      },
+      {
+        "batter": "H Klaasen",
+        "balls": 613,
+        "strike_rate": 161.99,
+        "average": 38.19
+      },
+      {
+        "batter": "LS Livingstone",
+        "balls": 609,
+        "strike_rate": 154.19,
+        "average": 28.45
+      },
+      {
+        "batter": "AD Mathews",
+        "balls": 599,
+        "strike_rate": 120.87,
+        "average": 23.35
+      },
+      {
+        "batter": "AM Nayar",
+        "balls": 588,
+        "strike_rate": 114.29,
+        "average": 17.23
+      },
+      {
+        "batter": "TL Suman",
+        "balls": 587,
+        "strike_rate": 115.16,
+        "average": 22.53
+      },
+      {
+        "batter": "PP Chawla",
+        "balls": 580,
+        "strike_rate": 107.59,
+        "average": 10.95
+      },
+      {
+        "batter": "ST Jayasuriya",
+        "balls": 573,
+        "strike_rate": 134.03,
+        "average": 26.48
+      },
+      {
+        "batter": "GJ Bailey",
+        "balls": 552,
+        "strike_rate": 120.11,
+        "average": 22.86
+      },
+      {
+        "batter": "RM Patidar",
+        "balls": 534,
+        "strike_rate": 149.63,
+        "average": 33.29
+      },
+      {
+        "batter": "MR Marsh",
+        "balls": 532,
+        "strike_rate": 125.0,
+        "average": 20.78
+      },
+      {
+        "batter": "P Simran Singh",
+        "balls": 528,
+        "strike_rate": 143.18,
+        "average": 21.6
+      },
+      {
+        "batter": "A Badoni",
+        "balls": 505,
+        "strike_rate": 125.54,
+        "average": 24.38
+      },
+      {
+        "batter": "JM Sharma",
+        "balls": 501,
+        "strike_rate": 145.71,
+        "average": 22.81
+      }
+    ]
+  },
+  "venueRelationships": {
+    "eligible_venues": 33,
+    "pearson_r": 0.2059,
+    "spearman_r": 0.2343,
+    "data": [
+      {
+        "venue": "Arun Jaitley Stadium, Delhi",
+        "matches": 16,
+        "average_score": 199.06,
+        "batting_first_win_pct": 56.25
+      },
+      {
+        "venue": "Eden Gardens, Kolkata",
+        "matches": 16,
+        "average_score": 195.62,
+        "batting_first_win_pct": 50.0
+      },
+      {
+        "venue": "Brabourne Stadium",
+        "matches": 10,
+        "average_score": 180.4,
+        "batting_first_win_pct": 60.0
+      },
+      {
+        "venue": "Sawai Mansingh Stadium, Jaipur",
+        "matches": 10,
+        "average_score": 179.5,
+        "batting_first_win_pct": 50.0
+      },
+      {
+        "venue": "Brabourne Stadium, Mumbai",
+        "matches": 17,
+        "average_score": 177.41,
+        "batting_first_win_pct": 47.06
+      },
+      {
+        "venue": "Narendra Modi Stadium, Ahmedabad",
+        "matches": 24,
+        "average_score": 175.75,
+        "batting_first_win_pct": 37.5
+      },
+      {
+        "venue": "Punjab Cricket Association IS Bindra Stadium",
+        "matches": 10,
+        "average_score": 175.6,
+        "batting_first_win_pct": 40.0
+      },
+      {
+        "venue": "M.Chinnaswamy Stadium",
+        "matches": 15,
+        "average_score": 173.93,
+        "batting_first_win_pct": 46.67
+      },
+      {
+        "venue": "M Chinnaswamy Stadium",
+        "matches": 79,
+        "average_score": 173.05,
+        "batting_first_win_pct": 43.04
+      },
+      {
+        "venue": "Maharashtra Cricket Association Stadium, Pune",
+        "matches": 13,
+        "average_score": 171.46,
+        "batting_first_win_pct": 76.92
+      },
+      {
+        "venue": "Dr DY Patil Sports Academy, Mumbai",
+        "matches": 20,
+        "average_score": 170.7,
+        "batting_first_win_pct": 50.0
+      },
+      {
+        "venue": "Wankhede Stadium",
+        "matches": 118,
+        "average_score": 170.25,
+        "batting_first_win_pct": 45.76
+      },
+      {
+        "venue": "Saurashtra Cricket Association Stadium",
+        "matches": 10,
+        "average_score": 168.9,
+        "batting_first_win_pct": 30.0
+      },
+      {
+        "venue": "Arun Jaitley Stadium",
+        "matches": 14,
+        "average_score": 168.29,
+        "batting_first_win_pct": 50.0
+      },
+      {
+        "venue": "Maharashtra Cricket Association Stadium",
+        "matches": 22,
+        "average_score": 166.41,
+        "batting_first_win_pct": 36.36
+      },
+      {
+        "venue": "MA Chidambaram Stadium, Chepauk",
+        "matches": 48,
+        "average_score": 166.02,
+        "batting_first_win_pct": 64.58
+      },
+      {
+        "venue": "Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",
+        "matches": 14,
+        "average_score": 165.43,
+        "batting_first_win_pct": 50.0
+      },
+      {
+        "venue": "MA Chidambaram Stadium, Chepauk, Chennai",
+        "matches": 28,
+        "average_score": 164.54,
+        "batting_first_win_pct": 50.0
+      },
+      {
+        "venue": "Dubai International Cricket Stadium",
+        "matches": 46,
+        "average_score": 163.76,
+        "batting_first_win_pct": 50.0
+      },
+      {
+        "venue": "Punjab Cricket Association Stadium, Mohali",
+        "matches": 46,
+        "average_score": 163.48,
+        "batting_first_win_pct": 43.48
+      },
+      {
+        "venue": "Sardar Patel Stadium, Motera",
+        "matches": 12,
+        "average_score": 163.17,
+        "batting_first_win_pct": 50.0
+      },
+      {
+        "venue": "Rajiv Gandhi International Stadium, Uppal",
+        "matches": 62,
+        "average_score": 162.9,
+        "batting_first_win_pct": 41.94
+      },
+      {
+        "venue": "Rajiv Gandhi International Stadium",
+        "matches": 15,
+        "average_score": 162.6,
+        "batting_first_win_pct": 53.33
+      },
+      {
+        "venue": "Feroz Shah Kotla",
+        "matches": 60,
+        "average_score": 161.63,
+        "batting_first_win_pct": 45.0
+      },
+      {
+        "venue": "Eden Gardens",
+        "matches": 77,
+        "average_score": 160.18,
+        "batting_first_win_pct": 38.96
+      },
+      {
+        "venue": "Sharjah Cricket Stadium",
+        "matches": 28,
+        "average_score": 159.04,
+        "batting_first_win_pct": 35.71
+      },
+      {
+        "venue": "Sheikh Zayed Stadium",
+        "matches": 29,
+        "average_score": 158.86,
+        "batting_first_win_pct": 44.83
+      },
+      {
+        "venue": "Sawai Mansingh Stadium",
+        "matches": 47,
+        "average_score": 157.68,
+        "batting_first_win_pct": 31.91
+      },
+      {
+        "venue": "Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium",
+        "matches": 13,
+        "average_score": 157.46,
+        "batting_first_win_pct": 46.15
+      },
+      {
+        "venue": "SuperSport Park",
+        "matches": 12,
+        "average_score": 154.83,
+        "batting_first_win_pct": 33.33
+      },
+      {
+        "venue": "Kingsmead",
+        "matches": 15,
+        "average_score": 152.0,
+        "batting_first_win_pct": 53.33
+      },
+      {
+        "venue": "Subrata Roy Sahara Stadium",
+        "matches": 16,
+        "average_score": 149.44,
+        "batting_first_win_pct": 62.5
+      },
+      {
+        "venue": "Dr DY Patil Sports Academy",
+        "matches": 17,
+        "average_score": 146.65,
+        "batting_first_win_pct": 41.18
+      }
+    ]
+  },
+  "pairPlotColumns": [
+    "result_margin",
+    "target_runs",
+    "target_overs",
+    "season_year"
+  ],
+  "multicollinearity": [],
+  "correlationCautions": [
+    {
+      "pair": "result_margin vs target_runs",
+      "line": "Correlation, not proof of cause, because the observed pattern may be influenced by season, team strength, venue, or result type."
+    },
+    {
+      "pair": "target_runs vs target_overs",
+      "line": "Correlation, not proof of cause, because the observed pattern may be influenced by season, team strength, venue, or result type."
+    },
+    {
+      "pair": "target_runs vs season_year",
+      "line": "Correlation, not proof of cause, because the observed pattern may be influenced by season, team strength, venue, or result type."
+    },
+    {
+      "pair": "target_overs vs season_year",
+      "line": "Correlation, not proof of cause, because the observed pattern may be influenced by season, team strength, venue, or result type."
+    },
+    {
+      "pair": "result_margin vs target_overs",
+      "line": "Correlation, not proof of cause, because the observed pattern may be influenced by season, team strength, venue, or result type."
+    },
+    {
+      "pair": "result_margin vs season_year",
+      "line": "Correlation, not proof of cause, because the observed pattern may be influenced by season, team strength, venue, or result type."
+    }
+  ]
+}

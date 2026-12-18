@@ -1,0 +1,18 @@
+{
+  "matches": {
+    "before_rows": 1095,
+    "after_rows": 1095,
+    "before_columns": 20,
+    "after_columns": 29,
+    "exact_duplicates_removed": 0,
+    "missing_winner_before": 5,
+    "missing_winner_after": 5
+  },
+  "deliveries": {
+    "before_rows": 260920,
+    "after_rows": 260920,
+    "before_columns": 17,
+    "after_columns": 28,
+    "exact_duplicates_removed": 0
+  }
+}

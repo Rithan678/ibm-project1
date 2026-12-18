@@ -1,0 +1,115 @@
+{
+  "generatedWith": "ydata-profiling",
+  "reports": {
+    "matches": {
+      "name": "matches",
+      "rows": 1095,
+      "columns": 20,
+      "html": "reports/matches_profiling.html",
+      "alerts": [
+        "[method] has a constant value",
+        "[city] is highly overall correlated with [team1]",
+        "[id] is highly overall correlated with [season]",
+        "[result] is highly overall correlated with [result_margin] and 1 other fields",
+        "[result_margin] is highly overall correlated with [result] and 1 other fields",
+        "[season] is highly overall correlated with [id]",
+        "[super_over] is highly overall correlated with [result] and 1 other fields",
+        "[team1] is highly overall correlated with [city]",
+        "[team2] is highly overall correlated with [toss_winner]",
+        "[toss_winner] is highly overall correlated with [team2]",
+        "[match_type] is highly imbalanced (0.8404076651139472)",
+        "[super_over] is highly imbalanced (0.9012610939771841)",
+        "[city] 51 (4.7%) missing values",
+        "[result_margin] 19 (1.7%) missing values",
+        "[method] 1074 (98.1%) missing values",
+        "[id] has unique values"
+      ],
+      "missingColumns": [
+        {
+          "column": "method",
+          "missing": 1074
+        },
+        {
+          "column": "city",
+          "missing": 51
+        },
+        {
+          "column": "result_margin",
+          "missing": 19
+        },
+        {
+          "column": "player_of_match",
+          "missing": 5
+        },
+        {
+          "column": "winner",
+          "missing": 5
+        },
+        {
+          "column": "target_runs",
+          "missing": 3
+        },
+        {
+          "column": "target_overs",
+          "missing": 3
+        }
+      ],
+      "exactDuplicateRows": 0
+    },
+    "deliveries": {
+      "name": "deliveries",
+      "rows": 260920,
+      "columns": 17,
+      "html": "reports/deliveries_profiling.html",
+      "alerts": [
+        "[extras_type] 246795 (94.6%) missing values",
+        "[player_dismissed] 247970 (95.0%) missing values",
+        "[dismissal_kind] 247970 (95.0%) missing values",
+        "[fielder] 251566 (96.4%) missing values",
+        "[over] has 13906 (5.3%) zeros",
+        "[batsman_runs] has 103940 (39.8%) zeros",
+        "[extra_runs] has 246795 (94.6%) zeros",
+        "[total_runs] has 90438 (34.7%) zeros",
+        "[is_wicket] has 247970 (95.0%) zeros"
+      ],
+      "missingColumns": [
+        {
+          "column": "fielder",
+          "missing": 251566
+        },
+        {
+          "column": "player_dismissed",
+          "missing": 247970
+        },
+        {
+          "column": "dismissal_kind",
+          "missing": 247970
+        },
+        {
+          "column": "extras_type",
+          "missing": 246795
+        }
+      ],
+      "exactDuplicateRows": 0
+    }
+  },
+  "comparison": {
+    "confirmedMatches": [
+      "method has substantial missingness (1074 rows, 98.08%).",
+      "city has 51 missing values (4.66%).",
+      "result_margin, player_of_match, winner, target_runs and target_overs also contain missing values.",
+      "No exact duplicate rows or duplicate match IDs were found."
+    ],
+    "confirmedDeliveries": [
+      "player_dismissed and dismissal_kind are absent on 247970 non-wicket rows.",
+      "fielder has 251566 missing values and is not required for every dismissal.",
+      "extras_type is absent on 246795 non-extra rows.",
+      "No exact duplicate rows or duplicate match_id, inning, over, ball ball keys were found."
+    ],
+    "contextNeeded": [
+      "Innings 3\u20136 are consistent with Super Overs and should not be classified as errors without match context.",
+      "Ball values above 6 usually represent wides/no-balls and should be treated as delivery notation, not ordinary legal-ball index values.",
+      "Repeated match_id values in deliveries are expected because each match has many balls."
+    ]
+  }
+}

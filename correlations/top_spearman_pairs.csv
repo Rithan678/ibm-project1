@@ -1,0 +1,7 @@
+left,right,r,p,abs_r,strength
+result_margin,target_runs,0.3031,2.632424618493027e-24,0.3031,weak
+target_runs,season_year,0.2446,3.983870900006939e-16,0.2446,weak
+target_runs,target_overs,0.204,1.4416472463934652e-11,0.204,weak
+target_overs,season_year,0.0651,0.03280450899277343,0.0651,very weak
+result_margin,season_year,-0.0315,0.30186983393263356,0.0315,very weak
+result_margin,target_overs,-0.0168,0.5829791754431225,0.0168,very weak
