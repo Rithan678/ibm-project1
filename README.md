@@ -21,6 +21,18 @@ streamlit run app.py
 
 Streamlit prints a local URL, usually `http://localhost:8501`.
 
+## Run the HTML browser dashboard
+
+The project also includes a separate frontend built with plain HTML, CSS, and JavaScript. From the project root:
+
+```bash
+cd frontend
+npm install
+npm run dev
+```
+
+Open the Vite URL, usually `http://localhost:5173`. The browser dashboard keeps the filters and analysis sections, and renders its charts in HTML/SVG. It does not use React or Streamlit.
+
 To recreate cleaned files and the cleaning log from the raw CSVs:
 
 ```bash
@@ -28,6 +40,13 @@ python clean_data.py
 ```
 
 The step-by-step analysis is in [`analysis.ipynb`](analysis.ipynb). The dashboard includes season/team filters, five KPIs, five charts, five numbered chart-backed insights, the cleaning log, a head-to-head matrix, and a descriptive pre/post-2023 scoring view.
+
+## Project presentation
+
+- PowerPoint: [`IPL_Project_Presentation.pptx`](IPL_Project_Presentation.pptx)
+- Editable source: [`project_presentation.md`](project_presentation.md)
+
+Before presenting, replace the marked placeholders with the registered email, genuine IBM Bob screenshots, a screenshot of the running app, and the public GitHub repository URL.
 
 ## Streamlit Community Cloud
 
@@ -50,4 +69,5 @@ To deploy, push this project to a GitHub repository, open [Streamlit Community C
 - Match and delivery rows have different units of analysis and should not be joined without the match identifier.
 - The supplied files do not record impact-player substitution usage. A before/after 2023 comparison cannot isolate the rule's effect.
 - Historical team totals depend on season coverage and should not be read as a season-adjusted measure of team quality.
+# ibm-project1
 # ibm-project1
