@@ -5,7 +5,7 @@ import shutil
 import pandas as pd
 
 BASE_DIR = Path(__file__).resolve().parent
-OUTPUT_FILE = BASE_DIR / "frontend" / "src" / "dashboardData.json"
+OUTPUT_FILE = BASE_DIR / "frontend" / "public" / "dashboardData.json"
 
 matches = pd.read_csv(BASE_DIR / "cleaned" / "matches_cleaned.csv", na_values=["", "NA", "NaN"])
 deliveries = pd.read_csv(BASE_DIR / "cleaned" / "deliveries_cleaned.csv", na_values=["", "NA", "NaN"])
